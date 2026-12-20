@@ -1,0 +1,2468 @@
+start,end,bytes,kind,what
+00:0000,0002,3,code,program
+00:0003,003f,61,empty,filler
+00:0040,0042,3,code,program
+00:0043,0047,5,empty,filler
+00:0048,004a,3,code,program
+00:004b,004f,5,empty,filler
+00:0050,0052,3,code,program
+00:0053,0057,5,empty,filler
+00:0058,0058,1,code,program
+00:0059,005f,7,empty,filler
+00:0060,0060,1,code,program
+00:0061,00ff,159,empty,filler
+00:0100,0103,4,code,program
+00:0104,014f,76,header,cartridge header
+00:0150,0312,451,code,program
+00:0313,035c,74,table,small tables
+00:035d,037c,32,table,screen shaking
+00:037d,038a,14,table,screen line routines
+00:038b,03cc,66,table,small tables
+00:03cd,0508,316,code,program
+00:0509,052c,36,uncalled code,back to normal speed
+00:052d,059c,112,code,program
+00:059d,05b9,29,uncalled code,copies a column
+00:05ba,0659,160,code,program
+00:065a,0672,25,uncalled code,a second random number routine
+00:0673,0768,246,code,program
+00:0769,0778,16,table,walking offsets
+00:0779,0cdc,1380,code,program
+00:0cdd,0cec,16,table,directions for wandering people
+00:0ced,11b9,1229,code,program
+00:11ba,11c8,15,uncalled code,stops all sound
+00:11c9,19c1,2041,code,program
+00:19c2,1a55,148,uncalled code,scrolls tiles by one pixel
+00:1a56,2590,2875,code,program
+00:2591,2594,4,table,small tables
+00:2595,37ed,4697,code,program
+00:37ee,37ee,1,uncalled code,a single return
+00:37ef,3bd9,1003,code,program
+00:3bda,3bda,1,uncalled code,a single return
+00:3bdb,3d2f,341,code,program
+00:3d30,3d4f,32,table,title screen colours and lines
+00:3d50,3fff,688,leftovers,end of bank 00 in an older build
+01:4000,4501,1282,code,program
+01:4502,4554,83,uncalled code,a sound command
+01:4555,47f3,671,code,program
+01:47f4,7fff,14348,table,music and sound effects
+02:4000,7fff,16384,table,music
+03:4000,7b88,15241,table,map tables
+03:7b89,7e40,696,table,looks
+03:7e41,7fff,447,table,map tables
+04:4000,417c,381,code,program
+04:417d,41a0,36,table,tables
+04:41a1,475d,1469,code,program
+04:475e,499d,576,graphics,small letters and numbers
+04:499e,4a31,148,table,element menu
+04:4a32,4c36,517,code,program
+04:4c37,4c42,12,table,battle transitions
+04:4c43,4d46,260,code,program
+04:4d47,567e,2360,table,battle transitions
+04:567f,5a0e,912,code,program
+04:5a0f,60a6,1688,graphics,battle display
+04:60a7,628c,486,code,program
+04:628d,690c,1664,graphics,battle display
+04:690d,6971,101,table,battle display
+04:6972,6b6f,510,code,program
+04:6b70,6c14,165,uncalled code,checks whether monsters overlap
+04:6c15,6d30,284,code,program
+04:6d31,6dff,207,uncalled code,checks whether monsters overlap
+04:6e00,707f,640,leftovers,older code
+04:7080,7fff,3968,empty,filler
+05:4000,4e48,3657,code,program
+05:4e49,7b85,11581,table,story events
+05:7b86,7fff,1146,table,sprites of the last credits picture
+06:4000,41f8,505,code,program
+06:41f9,41f9,1,uncalled code,a single return
+06:41fa,4656,1117,code,program
+06:4657,46b5,95,uncalled code,erases all three saves
+06:46b6,4803,334,uncalled code,an older valuables page
+06:4804,49b1,430,code,program
+06:49b2,49b2,1,uncalled code,a single return
+06:49b3,4e76,1220,code,program
+06:4e77,4ef2,124,uncalled code,an older valuables page
+06:4ef3,5432,1344,code,program
+06:5433,5547,277,uncalled code,an older valuables page
+06:5548,5916,975,code,program
+06:5917,592a,20,table,menu cursor
+06:592b,595a,48,table,tables
+06:595b,5a15,187,table,menus
+06:5a16,6ad5,4288,graphics,menus
+06:6ad6,7955,3712,map,menu screens
+06:7956,7995,64,palette,menus
+06:7996,79a1,12,text,names and menu text
+06:79a2,79a4,3,table,tables
+06:79a5,79af,11,text,names and menu text
+06:79b0,79b2,3,table,tables
+06:79b3,79bd,11,text,names and menu text
+06:79be,79c0,3,table,tables
+06:79c1,79cd,13,text,names and menu text
+06:79ce,79d0,3,table,tables
+06:79d1,79de,14,text,names and menu text
+06:79df,79e1,3,table,tables
+06:79e2,79e9,8,text,names and menu text
+06:79ea,79ec,3,table,tables
+06:79ed,79f7,11,text,names and menu text
+06:79f8,79fa,3,table,tables
+06:79fb,7a06,12,text,names and menu text
+06:7a07,7a09,3,table,tables
+06:7a0a,7a16,13,text,names and menu text
+06:7a17,7a19,3,table,tables
+06:7a1a,7a25,12,text,names and menu text
+06:7a26,7a28,3,table,tables
+06:7a29,7a35,13,text,names and menu text
+06:7a36,7a38,3,table,tables
+06:7a39,7a3f,7,text,names and menu text
+06:7a40,7a42,3,table,tables
+06:7a43,7a4f,13,text,names and menu text
+06:7a50,7a52,3,table,tables
+06:7a53,7a5f,13,text,names and menu text
+06:7a60,7a62,3,table,tables
+06:7a63,7a6f,13,text,names and menu text
+06:7a70,7a72,3,table,tables
+06:7a73,7a83,17,text,names and menu text
+06:7a84,7a86,3,table,tables
+06:7a87,7a8d,7,text,names and menu text
+06:7a8e,7a90,3,table,tables
+06:7a91,7a95,5,text,names and menu text
+06:7a96,7a98,3,table,tables
+06:7a99,7a9e,6,text,names and menu text
+06:7a9f,7aa1,3,table,tables
+06:7aa2,7aa7,6,text,names and menu text
+06:7aa8,7aaa,3,table,tables
+06:7aab,7ab1,7,text,names and menu text
+06:7ab2,7ab4,3,table,tables
+06:7ab5,7ab9,5,text,names and menu text
+06:7aba,7abc,3,table,tables
+06:7abd,7ac2,6,text,names and menu text
+06:7ac3,7ac5,3,table,tables
+06:7ac6,7acb,6,text,names and menu text
+06:7acc,7ace,3,table,tables
+06:7acf,7ad3,5,text,names and menu text
+06:7ad4,7ad6,3,table,tables
+06:7ad7,7ade,8,text,names and menu text
+06:7adf,7ae1,3,table,tables
+06:7ae2,7af3,18,text,names and menu text
+06:7af4,7af6,3,table,tables
+06:7af7,7b01,11,text,names and menu text
+06:7b02,7b04,3,table,tables
+06:7b05,7b10,12,text,names and menu text
+06:7b11,7b13,3,table,tables
+06:7b14,7b1d,10,text,names and menu text
+06:7b1e,7b20,3,table,tables
+06:7b21,7b2b,11,text,names and menu text
+06:7b2c,7b2e,3,table,tables
+06:7b2f,7b37,9,text,names and menu text
+06:7b38,7b3a,3,table,tables
+06:7b3b,7b45,11,text,names and menu text
+06:7b46,7b48,3,table,tables
+06:7b49,7b58,16,text,names and menu text
+06:7b59,7b5b,3,table,tables
+06:7b5c,7b6c,17,text,names and menu text
+06:7b6d,7b6f,3,table,tables
+06:7b70,7b80,17,text,names and menu text
+06:7b81,7b83,3,table,tables
+06:7b84,7b93,16,text,names and menu text
+06:7b94,7b96,3,table,tables
+06:7b97,7ba6,16,text,names and menu text
+06:7ba7,7ba9,3,table,tables
+06:7baa,7bba,17,text,names and menu text
+06:7bbb,7bbd,3,table,tables
+06:7bbe,7bd5,24,text,names and menu text
+06:7bd6,7bd8,3,table,tables
+06:7bd9,7be1,9,text,names and menu text
+06:7be2,7be4,3,table,tables
+06:7be5,7bed,9,text,names and menu text
+06:7bee,7bf0,3,table,tables
+06:7bf1,7bfb,11,text,names and menu text
+06:7bfc,7bfe,3,table,tables
+06:7bff,7c07,9,text,names and menu text
+06:7c08,7c0a,3,table,tables
+06:7c0b,7c16,12,text,names and menu text
+06:7c17,7c19,3,table,tables
+06:7c1a,7c26,13,text,names and menu text
+06:7c27,7c29,3,table,tables
+06:7c2a,7c38,15,text,names and menu text
+06:7c39,7c3b,3,table,tables
+06:7c3c,7c4a,15,text,names and menu text
+06:7c4b,7c4d,3,table,tables
+06:7c4e,7c5b,14,text,names and menu text
+06:7c5c,7c5e,3,table,tables
+06:7c5f,7c67,9,text,names and menu text
+06:7c68,7c6a,3,table,tables
+06:7c6b,7c99,47,text,names and menu text
+06:7c9a,7c9c,3,table,tables
+06:7c9d,7cc8,44,text,names and menu text
+06:7cc9,7ccb,3,table,tables
+06:7ccc,7cf8,45,text,names and menu text
+06:7cf9,7cfb,3,table,tables
+06:7cfc,7d26,43,text,names and menu text
+06:7d27,7d29,3,table,tables
+06:7d2a,7d5e,53,text,names and menu text
+06:7d5f,7d61,3,table,tables
+06:7d62,7d79,24,text,names and menu text
+06:7d7a,7d7c,3,table,tables
+06:7d7d,7da9,45,text,names and menu text
+06:7daa,7dac,3,table,tables
+06:7dad,7dda,46,text,names and menu text
+06:7ddb,7ddd,3,table,tables
+06:7dde,7e0b,46,text,names and menu text
+06:7e0c,7e0e,3,table,tables
+06:7e0f,7e3e,48,text,names and menu text
+06:7e3f,7e41,3,table,tables
+06:7e42,7e58,23,text,names and menu text
+06:7e59,7e5b,3,table,tables
+06:7e5c,7e7e,35,text,names and menu text
+06:7e7f,7e81,3,table,tables
+06:7e82,7ea6,37,text,names and menu text
+06:7ea7,7ea9,3,table,tables
+06:7eaa,7ec2,25,text,names and menu text
+06:7ec3,7ec5,3,table,tables
+06:7ec6,7ee8,35,text,names and menu text
+06:7ee9,7eeb,3,table,tables
+06:7eec,7efc,17,text,names and menu text
+06:7efd,7eff,3,table,tables
+06:7f00,7f11,18,text,names and menu text
+06:7f12,7f14,3,table,tables
+06:7f15,7f36,34,text,names and menu text
+06:7f37,7f39,3,table,tables
+06:7f3a,7f60,39,text,names and menu text
+06:7f61,7f63,3,table,tables
+06:7f64,7f84,33,text,names and menu text
+06:7f85,7f87,3,table,tables
+06:7f88,7fac,37,text,names and menu text
+06:7fad,7fff,83,table,tables
+07:4000,4006,7,code,program
+07:4007,4020,26,table,title screen steps
+07:4021,474d,1837,code,program
+07:474e,476d,32,table,fades
+07:476e,47bf,82,code,program
+07:47c0,47df,32,table,fades
+07:47e0,4891,178,code,program
+07:4892,48d8,71,table,tables
+07:48d9,48fc,36,table,title screen
+07:48fd,4fbc,1728,graphics,company logos
+07:4fbd,4ffc,64,palette,title screen
+07:4ffd,559c,1440,map,company logos
+07:559d,699c,5120,graphics,title screen
+07:699d,6a1c,128,palette,title screen
+07:6a1d,6fbc,1440,map,title screen
+07:6fbd,6ff0,52,map,LOAD and START
+07:6ff1,705c,108,table,title screen sprites
+07:705d,732c,720,table,order in which the screen is wiped
+07:732d,7e61,2869,text,opening story
+07:7e62,7fff,414,empty,filler
+08:4000,400f,16,palette,battle
+08:4010,4141,306,table,battle backgrounds
+08:4142,44da,921,code,program
+08:44db,4526,76,uncalled code,plans a walk
+08:4527,4d14,2030,table,monster records and battle groups
+08:4d15,5005,753,text,names and menu text
+08:5006,5cc9,3268,table,monster records and battle groups
+08:5cca,7e84,8635,animation,monsters
+08:7e85,7fff,379,empty,filler
+09:4000,417f,384,graphics,monsters
+09:4180,4187,8,palette,monsters
+09:4188,42c7,320,graphics,monsters
+09:42c8,42cf,8,palette,monsters
+09:42d0,460f,832,graphics,monsters
+09:4610,461f,16,palette,monsters
+09:4620,489f,640,graphics,monsters
+09:48a0,48a7,8,palette,monsters
+09:48a8,49e7,320,graphics,monsters
+09:49e8,49f7,16,palette,monsters
+09:49f8,4b37,320,graphics,monsters
+09:4b38,4b3f,8,palette,monsters
+09:4b40,4c7f,320,graphics,monsters
+09:4c80,4c87,8,palette,monsters
+09:4c88,5047,960,graphics,monsters
+09:5048,504f,8,palette,monsters
+09:5050,52cf,640,graphics,monsters
+09:52d0,52d7,8,palette,monsters
+09:52d8,57d7,1280,graphics,monsters
+09:57d8,57df,8,palette,monsters
+09:57e0,5cdf,1280,graphics,monsters
+09:5ce0,5ce7,8,palette,monsters
+09:5ce8,5fa7,704,graphics,monsters
+09:5fa8,5faf,8,palette,monsters
+09:5fb0,64af,1280,graphics,monsters
+09:64b0,64b7,8,palette,monsters
+09:64b8,6797,736,graphics,monsters
+09:6798,67a7,16,palette,monsters
+09:67a8,6967,448,graphics,monsters
+09:6968,6977,16,palette,monsters
+09:6978,6d77,1024,graphics,monsters
+09:6d78,6d7f,8,palette,monsters
+09:6d80,717f,1024,graphics,monsters
+09:7180,718f,16,palette,monsters
+09:7190,768f,1280,graphics,monsters
+09:7690,7697,8,palette,monsters
+09:7698,77d7,320,graphics,monsters
+09:77d8,77e7,16,palette,monsters
+09:77e8,7987,416,graphics,monsters
+09:7988,798f,8,palette,monsters
+09:7990,7d8f,1024,graphics,monsters
+09:7d90,7d97,8,palette,monsters
+09:7d98,7f17,384,graphics,monsters
+09:7f18,7f1f,8,palette,monsters
+09:7f20,7fff,224,table,tables
+0a:4000,43bf,960,graphics,monsters
+0a:43c0,43c7,8,palette,monsters
+0a:43c8,4507,320,graphics,monsters
+0a:4508,450f,8,palette,monsters
+0a:4510,48cf,960,graphics,monsters
+0a:48d0,48d7,8,palette,monsters
+0a:48d8,4a17,320,graphics,monsters
+0a:4a18,4a1f,8,palette,monsters
+0a:4a20,4b5f,320,graphics,monsters
+0a:4b60,4b67,8,palette,monsters
+0a:4b68,4ca7,320,graphics,monsters
+0a:4ca8,4caf,8,palette,monsters
+0a:4cb0,4e4f,416,graphics,monsters
+0a:4e50,4e57,8,palette,monsters
+0a:4e58,50f7,672,graphics,monsters
+0a:50f8,50ff,8,palette,monsters
+0a:5100,523f,320,graphics,monsters
+0a:5240,5247,8,palette,monsters
+0a:5248,5747,1280,graphics,monsters
+0a:5748,5757,16,palette,monsters
+0a:5758,5b17,960,graphics,monsters
+0a:5b18,5b27,16,palette,monsters
+0a:5b28,5cc7,416,graphics,monsters
+0a:5cc8,5ccf,8,palette,monsters
+0a:5cd0,5e0f,320,graphics,monsters
+0a:5e10,5e1f,16,palette,monsters
+0a:5e20,61df,960,graphics,monsters
+0a:61e0,61e7,8,palette,monsters
+0a:61e8,66e7,1280,graphics,monsters
+0a:66e8,66ef,8,palette,monsters
+0a:66f0,6aaf,960,graphics,monsters
+0a:6ab0,6abf,16,palette,monsters
+0a:6ac0,6e7f,960,graphics,monsters
+0a:6e80,6e87,8,palette,monsters
+0a:6e88,7247,960,graphics,monsters
+0a:7248,724f,8,palette,monsters
+0a:7250,742f,480,graphics,monsters
+0a:7430,7437,8,palette,monsters
+0a:7438,75d7,416,graphics,monsters
+0a:75d8,75df,8,palette,monsters
+0a:75e0,785f,640,graphics,monsters
+0a:7860,7867,8,palette,monsters
+0a:7868,7c27,960,graphics,monsters
+0a:7c28,7c2f,8,palette,monsters
+0a:7c30,7d6f,320,graphics,monsters
+0a:7d70,7d77,8,palette,monsters
+0a:7d78,7fff,648,table,tables
+0b:4000,43bf,960,graphics,monsters
+0b:43c0,43c7,8,palette,monsters
+0b:43c8,4787,960,graphics,monsters
+0b:4788,478f,8,palette,monsters
+0b:4790,48cf,320,graphics,monsters
+0b:48d0,48d7,8,palette,monsters
+0b:48d8,4ab7,480,graphics,monsters
+0b:4ab8,4abf,8,palette,monsters
+0b:4ac0,4d3f,640,graphics,monsters
+0b:4d40,4d4f,16,palette,monsters
+0b:4d50,4e0f,192,graphics,monsters
+0b:4e10,4e17,8,palette,monsters
+0b:4e18,4f57,320,graphics,monsters
+0b:4f58,4f5f,8,palette,monsters
+0b:4f60,545f,1280,graphics,monsters
+0b:5460,5467,8,palette,monsters
+0b:5468,5967,1280,graphics,monsters
+0b:5968,596f,8,palette,monsters
+0b:5970,5e6f,1280,graphics,monsters
+0b:5e70,5e77,8,palette,monsters
+0b:5e78,6377,1280,graphics,monsters
+0b:6378,637f,8,palette,monsters
+0b:6380,687f,1280,graphics,monsters
+0b:6880,6887,8,palette,monsters
+0b:6888,6d87,1280,graphics,monsters
+0b:6d88,6d8f,8,palette,monsters
+0b:6d90,728f,1280,graphics,monsters
+0b:7290,7297,8,palette,monsters
+0b:7298,7697,1024,graphics,monsters
+0b:7698,769f,8,palette,monsters
+0b:76a0,7b9f,1280,graphics,monsters
+0b:7ba0,7ba7,8,palette,monsters
+0b:7ba8,7fff,1112,table,tables
+0c:4000,45bf,1472,graphics,monsters
+0c:45c0,45c7,8,palette,monsters
+0c:45c8,48a7,736,graphics,monsters
+0c:48a8,48af,8,palette,monsters
+0c:48b0,4c6f,960,graphics,monsters
+0c:4c70,4c77,8,palette,monsters
+0c:4c78,5117,1184,graphics,monsters
+0c:5118,511f,8,palette,monsters
+0c:5120,551f,1024,graphics,monsters
+0c:5520,5527,8,palette,monsters
+0c:5528,5947,1056,graphics,monsters
+0c:5948,594f,8,palette,monsters
+0c:5950,60cf,1920,graphics,monsters
+0c:60d0,60df,16,palette,monsters
+0c:60e0,691f,2112,graphics,monsters
+0c:6920,6927,8,palette,monsters
+0c:6928,7067,1856,animation,monsters
+0c:7068,70c7,96,table,tables
+0c:70c8,7107,64,animation,monsters
+0c:7108,7167,96,table,tables
+0c:7168,7469,770,animation,monsters
+0c:746a,7757,750,table,tables
+0c:7758,786b,276,animation,monsters
+0c:786c,7883,24,table,tables
+0c:7884,79eb,360,animation,monsters
+0c:79ec,7a03,24,table,tables
+0c:7a04,7aab,168,animation,monsters
+0c:7aac,7fff,1364,table,tables
+0d:4000,42cf,720,map,battle background layouts
+0d:42d0,46cf,1024,graphics,battle backgrounds
+0d:46d0,470f,64,palette,battle backgrounds
+0d:4710,49df,720,map,battle background layouts
+0d:49e0,4ddf,1024,graphics,battle backgrounds
+0d:4de0,4e1f,64,palette,battle backgrounds
+0d:4e20,50ef,720,map,battle background layouts
+0d:50f0,54ef,1024,graphics,battle backgrounds
+0d:54f0,552f,64,palette,battle backgrounds
+0d:5530,57ff,720,map,battle background layouts
+0d:5800,5bff,1024,graphics,battle backgrounds
+0d:5c00,5c3f,64,palette,battle backgrounds
+0d:5c40,5f0f,720,map,battle background layouts
+0d:5f10,630f,1024,graphics,battle backgrounds
+0d:6310,634f,64,palette,battle backgrounds
+0d:6350,661f,720,map,battle background layouts
+0d:6620,6a1f,1024,graphics,battle backgrounds
+0d:6a20,6a5f,64,palette,battle backgrounds
+0d:6a60,6d2f,720,map,battle background layouts
+0d:6d30,712f,1024,graphics,battle backgrounds
+0d:7130,716f,64,palette,battle backgrounds
+0d:7170,743f,720,map,battle background layouts
+0d:7440,783f,1024,graphics,battle backgrounds
+0d:7840,787f,64,palette,battle backgrounds
+0d:7880,7b4f,720,map,battle background layouts
+0d:7b50,7f4f,1024,graphics,battle backgrounds
+0d:7f50,7f8f,64,palette,battle backgrounds
+0d:7f90,7fff,112,empty,filler
+0e:4000,42cf,720,map,battle background layouts
+0e:42d0,46cf,1024,graphics,battle backgrounds
+0e:46d0,470f,64,palette,battle backgrounds
+0e:4710,49df,720,map,battle background layouts
+0e:49e0,4ddf,1024,graphics,battle backgrounds
+0e:4de0,4e1f,64,palette,battle backgrounds
+0e:4e20,50ef,720,map,battle background layouts
+0e:50f0,54ef,1024,graphics,battle backgrounds
+0e:54f0,552f,64,palette,battle backgrounds
+0e:5530,57ff,720,map,battle background layouts
+0e:5800,5bff,1024,graphics,battle backgrounds
+0e:5c00,5c3f,64,palette,battle backgrounds
+0e:5c40,5f0f,720,map,battle background layouts
+0e:5f10,630f,1024,graphics,battle backgrounds
+0e:6310,634f,64,palette,battle backgrounds
+0e:6350,661f,720,map,battle background layouts
+0e:6620,6a1f,1024,graphics,battle backgrounds
+0e:6a20,6a5f,64,palette,battle backgrounds
+0e:6a60,6d2f,720,map,battle background layouts
+0e:6d30,712f,1024,graphics,battle backgrounds
+0e:7130,716f,64,palette,battle backgrounds
+0e:7170,743f,720,map,battle background layouts
+0e:7440,783f,1024,graphics,battle backgrounds
+0e:7840,787f,64,palette,battle backgrounds
+0e:7880,7b4f,720,map,battle background layouts
+0e:7b50,7f4f,1024,graphics,battle backgrounds
+0e:7f50,7f8f,64,palette,battle backgrounds
+0e:7f90,7fff,112,empty,filler
+0f:4000,4193,404,table,experience
+0f:4194,4213,128,graphics,battle display
+0f:4214,42c3,176,code,program
+0f:42c4,430a,71,uncalled code,a monster behaviour
+0f:430b,4899,1423,code,program
+0f:489a,489c,3,uncalled code,a jump
+0f:489d,48af,19,code,program
+0f:48b0,48b2,3,uncalled code,a jump
+0f:48b3,49ac,250,code,program
+0f:49ad,49b0,4,table,battle display
+0f:49b1,4d41,913,code,program
+0f:4d42,4d45,4,table,battle display
+0f:4d46,53d2,1677,code,program
+0f:53d3,540d,59,table,Brian's battle object
+0f:540e,5721,788,code,program
+0f:5722,5732,17,leftovers,the end of an older routine
+0f:5733,7fff,10445,empty,filler
+10:4000,40ad,174,table,spell paths
+10:40ae,40b9,12,table,spell menu
+10:40ba,40f9,64,table,spell paths
+10:40fa,43b5,700,table,spell paths and names
+10:43b6,4b9b,2022,code,program
+10:4b9c,4bb6,27,uncalled code,compares positions
+10:4bb7,58fb,3397,code,program
+10:58fc,590f,20,table,spell paths
+10:5910,5c1b,780,code,program
+10:5c1c,5c27,12,table,spell paths
+10:5c28,5e38,529,code,program
+10:5e39,5e3b,3,table,spell paths
+10:5e3c,6ccc,3729,code,program
+10:6ccd,77f7,2859,table,spell records
+10:77f8,79c1,458,leftovers,boss attacks from an older build
+10:79c2,7fff,1598,empty,filler
+11:4000,40f2,243,code,program
+11:40f3,4286,404,animation,boss attacks
+11:4287,4486,512,code,program
+11:4487,44f2,108,animation,boss attacks
+11:44f3,45e1,239,code,program
+11:45e2,45f9,24,table,boss attacks
+11:45fa,46d9,224,code,program
+11:46da,4789,176,animation,boss attacks
+11:478a,4aff,886,code,program
+11:4b00,4eb1,946,animation,boss attacks
+11:4eb2,503f,398,code,program
+11:5040,50b8,121,animation,boss attacks
+11:50b9,5235,381,code,program
+11:5236,5253,30,animation,boss attacks
+11:5254,5372,287,code,program
+11:5373,5392,32,animation,boss attacks
+11:5393,53aa,24,code,program
+11:53ab,53b2,8,table,boss attacks
+11:53b3,54e4,306,code,program
+11:54e5,54f2,14,uncalled code,a division
+11:54f3,55e7,245,code,program
+11:55e8,56d3,236,uncalled code,another way of flying
+11:56d4,57a5,210,code,program
+11:57a6,59a5,512,table,sine
+11:59a6,5fa6,1537,code,program
+11:5fa7,60ca,292,graphics,lottery
+11:60cb,6146,124,table,lottery
+11:6147,618e,72,code,program
+11:618f,61ce,64,palette,lottery
+11:61cf,6d0e,2880,leftovers,a copy of the menu graphics
+11:6d0f,6d15,7,code,program
+11:6d16,6d23,14,table,GAME OVER steps
+11:6d24,6f73,592,code,program
+11:6f74,6f93,32,table,fades
+11:6f94,6ff8,101,code,program
+11:6ff9,7018,32,table,fades
+11:7019,7057,63,code,program
+11:7058,77d7,1920,graphics,GAME OVER
+11:77d8,7c57,1152,map,GAME OVER
+11:7c58,7c97,64,palette,GAME OVER
+11:7c98,7fff,872,empty,filler
+12:4000,431b,796,table,spell paths
+12:431c,46f8,989,code,program
+12:46f9,477b,131,table,spell records
+12:477c,4ad3,856,table,boss attacks
+12:4ad4,4b5f,140,code,program
+12:4b60,4b67,8,table,boss attacks
+12:4b68,4e92,811,code,program
+12:4e93,4ea2,16,table,boss attacks
+12:4ea3,52a0,1022,code,program
+12:52a1,5360,192,table,boss attacks
+12:5361,5ab3,1875,code,program
+12:5ab4,7fff,9548,empty,filler
+13:4000,4041,66,animation,spells
+13:4042,40cd,140,table,tables
+13:40ce,42c9,508,animation,spells
+13:42ca,4309,64,table,tables
+13:430a,4951,1608,animation,spells
+13:4952,4bc7,630,table,tables
+13:4bc8,4ce3,284,animation,spells
+13:4ce4,4d23,64,table,tables
+13:4d24,4f7f,604,animation,spells
+13:4f80,4f87,8,table,tables
+13:4f88,507b,244,animation,spells
+13:507c,5117,156,table,tables
+13:5118,51fb,228,animation,spells
+13:51fc,5237,60,table,tables
+13:5238,5295,94,animation,spells
+13:5296,531d,136,table,tables
+13:531e,5341,36,animation,spells
+13:5342,53ff,190,table,tables
+13:5400,69ff,5632,graphics,numbers and spell effects
+13:6a00,6b89,394,table,tables
+13:6b8a,6bb1,40,palette,spells
+13:6bb2,6bb9,8,table,tables
+13:6bba,6bc1,8,palette,spells
+13:6bc2,6bc9,8,table,tables
+13:6bca,6bf1,40,palette,spells
+13:6bf2,6bf9,8,table,tables
+13:6bfa,6c21,40,palette,spells
+13:6c22,7fff,5086,table,tables
+14:4000,4017,24,text,dialogue and messages
+14:4018,401a,3,table,tables
+14:401b,4031,23,text,dialogue and messages
+14:4032,4034,3,table,tables
+14:4035,404b,23,text,dialogue and messages
+14:404c,404e,3,table,tables
+14:404f,4068,26,text,dialogue and messages
+14:4069,406b,3,table,tables
+14:406c,4086,27,text,dialogue and messages
+14:4087,4089,3,table,tables
+14:408a,409d,20,text,dialogue and messages
+14:409e,40a0,3,table,tables
+14:40a1,40b7,23,text,dialogue and messages
+14:40b8,40ba,3,table,tables
+14:40bb,40d2,24,text,dialogue and messages
+14:40d3,40d5,3,table,tables
+14:40d6,40d6,1,text,dialogue and messages
+14:40d7,40d9,3,table,tables
+14:40da,40f1,24,text,dialogue and messages
+14:40f2,40f4,3,table,tables
+14:40f5,410d,25,text,dialogue and messages
+14:410e,4110,3,table,tables
+14:4111,4123,19,text,dialogue and messages
+14:4124,4126,3,table,tables
+14:4127,413f,25,text,dialogue and messages
+14:4140,4142,3,table,tables
+14:4143,415b,25,text,dialogue and messages
+14:415c,415e,3,table,tables
+14:415f,4177,25,text,dialogue and messages
+14:4178,417a,3,table,tables
+14:417b,4195,27,text,dialogue and messages
+14:4196,4198,3,table,tables
+14:4199,41e2,74,text,dialogue and messages
+14:41e3,41e5,3,table,tables
+14:41e6,4201,28,text,dialogue and messages
+14:4202,4204,3,table,tables
+14:4205,457f,891,text,dialogue and messages
+14:4580,4582,3,table,tables
+14:4583,45af,45,text,dialogue and messages
+14:45b0,45b2,3,table,tables
+14:45b3,45cf,29,text,dialogue and messages
+14:45d0,45d2,3,table,tables
+14:45d3,45e2,16,text,dialogue and messages
+14:45e3,45e5,3,table,tables
+14:45e6,45f9,20,text,dialogue and messages
+14:45fa,45fc,3,table,tables
+14:45fd,4611,21,text,dialogue and messages
+14:4612,4614,3,table,tables
+14:4615,462b,23,text,dialogue and messages
+14:462c,463c,17,table,tables
+14:463d,46a5,105,text,dialogue and messages
+14:46a6,46ae,9,table,tables
+14:46af,46d4,38,text,dialogue and messages
+14:46d5,46dd,9,table,tables
+14:46de,4708,43,text,dialogue and messages
+14:4709,4711,9,table,tables
+14:4712,4784,115,text,dialogue and messages
+14:4785,478d,9,table,tables
+14:478e,47d8,75,text,dialogue and messages
+14:47d9,47e1,9,table,tables
+14:47e2,4800,31,text,dialogue and messages
+14:4801,4809,9,table,tables
+14:480a,482d,36,text,dialogue and messages
+14:482e,4836,9,table,tables
+14:4837,4855,31,text,dialogue and messages
+14:4856,485e,9,table,tables
+14:485f,48b0,82,text,dialogue and messages
+14:48b1,48b9,9,table,tables
+14:48ba,48f3,58,text,dialogue and messages
+14:48f4,48fc,9,table,tables
+14:48fd,493b,63,text,dialogue and messages
+14:493c,493e,3,table,tables
+14:493f,494e,16,text,dialogue and messages
+14:494f,4951,3,table,tables
+14:4952,4963,18,text,dialogue and messages
+14:4964,496c,9,table,tables
+14:496d,49aa,62,text,dialogue and messages
+14:49ab,49b3,9,table,tables
+14:49b4,49ce,27,text,dialogue and messages
+14:49cf,49d7,9,table,tables
+14:49d8,49ff,40,text,dialogue and messages
+14:4a00,4a08,9,table,tables
+14:4a09,4a2e,38,text,dialogue and messages
+14:4a2f,4a31,3,table,tables
+14:4a32,4b46,277,text,dialogue and messages
+14:4b47,4b49,3,table,tables
+14:4b4a,4b6e,37,text,dialogue and messages
+14:4b6f,4b71,3,table,tables
+14:4b72,4ba9,56,text,dialogue and messages
+14:4baa,4bac,3,table,tables
+14:4bad,4c23,119,text,dialogue and messages
+14:4c24,4c26,3,table,tables
+14:4c27,4c99,115,text,dialogue and messages
+14:4c9a,4c9c,3,table,tables
+14:4c9d,4cfb,95,text,dialogue and messages
+14:4cfc,4d04,9,table,tables
+14:4d05,4d3d,57,text,dialogue and messages
+14:4d3e,4d42,5,table,tables
+14:4d43,4d7b,57,text,dialogue and messages
+14:4d7c,4d7e,3,table,tables
+14:4d7f,4df2,116,text,dialogue and messages
+14:4df3,4df5,3,table,tables
+14:4df6,4f5d,360,text,dialogue and messages
+14:4f5e,4f60,3,table,tables
+14:4f61,5070,272,text,dialogue and messages
+14:5071,5073,3,table,tables
+14:5074,50e9,118,text,dialogue and messages
+14:50ea,50ec,3,table,tables
+14:50ed,50fe,18,text,dialogue and messages
+14:50ff,5101,3,table,tables
+14:5102,5172,113,text,dialogue and messages
+14:5173,5175,3,table,tables
+14:5176,51e0,107,text,dialogue and messages
+14:51e1,51e3,3,table,tables
+14:51e4,5254,113,text,dialogue and messages
+14:5255,5257,3,table,tables
+14:5258,52ea,147,text,dialogue and messages
+14:52eb,52ed,3,table,tables
+14:52ee,5318,43,text,dialogue and messages
+14:5319,531b,3,table,tables
+14:531c,5345,42,text,dialogue and messages
+14:5346,5348,3,table,tables
+14:5349,5381,57,text,dialogue and messages
+14:5382,5384,3,table,tables
+14:5385,53a8,36,text,dialogue and messages
+14:53a9,53ab,3,table,tables
+14:53ac,53cf,36,text,dialogue and messages
+14:53d0,53d2,3,table,tables
+14:53d3,5421,79,text,dialogue and messages
+14:5422,5424,3,table,tables
+14:5425,54e6,194,text,dialogue and messages
+14:54e7,54e9,3,table,tables
+14:54ea,552f,70,text,dialogue and messages
+14:5530,5532,3,table,tables
+14:5533,55ad,123,text,dialogue and messages
+14:55ae,55b2,5,table,tables
+14:55b3,55d2,32,text,dialogue and messages
+14:55d3,55d4,2,table,tables
+14:55d5,5610,60,text,dialogue and messages
+14:5611,5613,3,table,tables
+14:5614,5643,48,text,dialogue and messages
+14:5644,5646,3,table,tables
+14:5647,566e,40,text,dialogue and messages
+14:566f,5677,9,table,tables
+14:5678,56cd,86,text,dialogue and messages
+14:56ce,56d2,5,table,tables
+14:56d3,570e,60,text,dialogue and messages
+14:570f,5711,3,table,tables
+14:5712,575f,78,text,dialogue and messages
+14:5760,5762,3,table,tables
+14:5763,5834,210,text,dialogue and messages
+14:5835,5837,3,table,tables
+14:5838,58cf,152,text,dialogue and messages
+14:58d0,58d2,3,table,tables
+14:58d3,58f2,32,text,dialogue and messages
+14:58f3,58f5,3,table,tables
+14:58f6,5974,127,text,dialogue and messages
+14:5975,5977,3,table,tables
+14:5978,599e,39,text,dialogue and messages
+14:599f,59a7,9,table,tables
+14:59a8,59fa,83,text,dialogue and messages
+14:59fb,59fd,3,table,tables
+14:59fe,5a4d,80,text,dialogue and messages
+14:5a4e,5a56,9,table,tables
+14:5a57,5a9b,69,text,dialogue and messages
+14:5a9c,5a9e,3,table,tables
+14:5a9f,5ada,60,text,dialogue and messages
+14:5adb,5ae3,9,table,tables
+14:5ae4,5b35,82,text,dialogue and messages
+14:5b36,5b38,3,table,tables
+14:5b39,5b9d,101,text,dialogue and messages
+14:5b9e,5ba6,9,table,tables
+14:5ba7,5c18,114,text,dialogue and messages
+14:5c19,5c1b,3,table,tables
+14:5c1c,5cab,144,text,dialogue and messages
+14:5cac,5cae,3,table,tables
+14:5caf,5d2b,125,text,dialogue and messages
+14:5d2c,5d34,9,table,tables
+14:5d35,5dff,203,text,dialogue and messages
+14:5e00,5e02,3,table,tables
+14:5e03,5e29,39,text,dialogue and messages
+14:5e2a,5e32,9,table,tables
+14:5e33,5e83,81,text,dialogue and messages
+14:5e84,5e88,5,table,tables
+14:5e89,5ecb,67,text,dialogue and messages
+14:5ecc,5ed4,9,table,tables
+14:5ed5,5f5c,136,text,dialogue and messages
+14:5f5d,5f5f,3,table,tables
+14:5f60,5f9f,64,text,dialogue and messages
+14:5fa0,5fa8,9,table,tables
+14:5fa9,6019,113,text,dialogue and messages
+14:601a,601c,3,table,tables
+14:601d,603e,34,text,dialogue and messages
+14:603f,6047,9,table,tables
+14:6048,612b,228,text,dialogue and messages
+14:612c,612e,3,table,tables
+14:612f,61b3,133,text,dialogue and messages
+14:61b4,61bc,9,table,tables
+14:61bd,6221,101,text,dialogue and messages
+14:6222,6226,5,table,tables
+14:6227,6298,114,text,dialogue and messages
+14:6299,629b,3,table,tables
+14:629c,62f2,87,text,dialogue and messages
+14:62f3,62f7,5,table,tables
+14:62f8,6318,33,text,dialogue and messages
+14:6319,631a,2,table,tables
+14:631b,6354,58,text,dialogue and messages
+14:6355,6357,3,table,tables
+14:6358,637b,36,text,dialogue and messages
+14:637c,6384,9,table,tables
+14:6385,6418,148,text,dialogue and messages
+14:6419,641b,3,table,tables
+14:641c,6465,74,text,dialogue and messages
+14:6466,646e,9,table,tables
+14:646f,6505,151,text,dialogue and messages
+14:6506,650a,5,table,tables
+14:650b,656c,98,text,dialogue and messages
+14:656d,6575,9,table,tables
+14:6576,65e3,110,text,dialogue and messages
+14:65e4,65ec,9,table,tables
+14:65ed,662e,66,text,dialogue and messages
+14:662f,6637,9,table,tables
+14:6638,6695,94,text,dialogue and messages
+14:6696,669e,9,table,tables
+14:669f,66de,64,text,dialogue and messages
+14:66df,66e7,9,table,tables
+14:66e8,6737,80,text,dialogue and messages
+14:6738,6740,9,table,tables
+14:6741,67c7,135,text,dialogue and messages
+14:67c8,67d0,9,table,tables
+14:67d1,67f0,32,text,dialogue and messages
+14:67f1,67f3,3,table,tables
+14:67f4,6811,30,text,dialogue and messages
+14:6812,681a,9,table,tables
+14:681b,6838,30,text,dialogue and messages
+14:6839,683b,3,table,tables
+14:683c,698e,339,text,dialogue and messages
+14:698f,6997,9,table,tables
+14:6998,69af,24,text,dialogue and messages
+14:69b0,69b2,3,table,tables
+14:69b3,69cf,29,text,dialogue and messages
+14:69d0,69d8,9,table,tables
+14:69d9,6a20,72,text,dialogue and messages
+14:6a21,6a23,3,table,tables
+14:6a24,6a70,77,text,dialogue and messages
+14:6a71,6a79,9,table,tables
+14:6a7a,6a90,23,text,dialogue and messages
+14:6a91,6a93,3,table,tables
+14:6a94,6ae9,86,text,dialogue and messages
+14:6aea,6af2,9,table,tables
+14:6af3,6b10,30,text,dialogue and messages
+14:6b11,6b13,3,table,tables
+14:6b14,6b3a,39,text,dialogue and messages
+14:6b3b,6b43,9,table,tables
+14:6b44,6bb0,109,text,dialogue and messages
+14:6bb1,6bb3,3,table,tables
+14:6bb4,6c01,78,text,dialogue and messages
+14:6c02,6c0a,9,table,tables
+14:6c0b,6c2c,34,text,dialogue and messages
+14:6c2d,6c2f,3,table,tables
+14:6c30,6c91,98,text,dialogue and messages
+14:6c92,6c94,3,table,tables
+14:6c95,6de4,336,text,dialogue and messages
+14:6de5,6de7,3,table,tables
+14:6de8,6e3c,85,text,dialogue and messages
+14:6e3d,6e41,5,table,tables
+14:6e42,6e6c,43,text,dialogue and messages
+14:6e6d,6e6e,2,table,tables
+14:6e6f,6e83,21,text,dialogue and messages
+14:6e84,6e86,3,table,tables
+14:6e87,6eab,37,text,dialogue and messages
+14:6eac,6eae,3,table,tables
+14:6eaf,6f5f,177,text,dialogue and messages
+14:6f60,6f62,3,table,tables
+14:6f63,6fd5,115,text,dialogue and messages
+14:6fd6,6fd8,3,table,tables
+14:6fd9,70bf,231,text,dialogue and messages
+14:70c0,70c2,3,table,tables
+14:70c3,7166,164,text,dialogue and messages
+14:7167,7169,3,table,tables
+14:716a,72b0,327,text,dialogue and messages
+14:72b1,72b3,3,table,tables
+14:72b4,7380,205,text,dialogue and messages
+14:7381,7383,3,table,tables
+14:7384,73f0,109,text,dialogue and messages
+14:73f1,73f3,3,table,tables
+14:73f4,7458,101,text,dialogue and messages
+14:7459,745b,3,table,tables
+14:745c,74a1,70,text,dialogue and messages
+14:74a2,74a4,3,table,tables
+14:74a5,7539,149,text,dialogue and messages
+14:753a,753c,3,table,tables
+14:753d,7598,92,text,dialogue and messages
+14:7599,759b,3,table,tables
+14:759c,767b,224,text,dialogue and messages
+14:767c,767e,3,table,tables
+14:767f,7754,214,text,dialogue and messages
+14:7755,775d,9,table,tables
+14:775e,77b2,85,text,dialogue and messages
+14:77b3,77b7,5,table,tables
+14:77b8,77e1,42,text,dialogue and messages
+14:77e2,77e4,3,table,tables
+14:77e5,783f,91,text,dialogue and messages
+14:7840,7844,5,table,tables
+14:7845,7867,35,text,dialogue and messages
+14:7868,7869,2,table,tables
+14:786a,7888,31,text,dialogue and messages
+14:7889,788b,3,table,tables
+14:788c,78ac,33,text,dialogue and messages
+14:78ad,78b5,9,table,tables
+14:78b6,794f,154,text,dialogue and messages
+14:7950,7954,5,table,tables
+14:7955,799c,72,text,dialogue and messages
+14:799d,799f,3,table,tables
+14:79a0,7a27,136,text,dialogue and messages
+14:7a28,7a2c,5,table,tables
+14:7a2d,7a55,41,text,dialogue and messages
+14:7a56,7a57,2,table,tables
+14:7a58,7ab9,98,text,dialogue and messages
+14:7aba,7abc,3,table,tables
+14:7abd,7ad5,25,text,dialogue and messages
+14:7ad6,7ad8,3,table,tables
+14:7ad9,7b57,127,text,dialogue and messages
+14:7b58,7b5c,5,table,tables
+14:7b5d,7b8a,46,text,dialogue and messages
+14:7b8b,7b8c,2,table,tables
+14:7b8d,7bd8,76,text,dialogue and messages
+14:7bd9,7bdb,3,table,tables
+14:7bdc,7bff,36,text,dialogue and messages
+14:7c00,7c0e,15,table,tables
+14:7c0f,7c38,42,text,dialogue and messages
+14:7c39,7c3b,3,table,tables
+14:7c3c,7cd7,156,text,dialogue and messages
+14:7cd8,7cdb,4,table,tables
+14:7cdc,7d22,71,text,dialogue and messages
+14:7d23,7fff,733,table,tables
+15:4000,4005,6,table,tables
+15:4006,40f1,236,text,dialogue and messages
+15:40f2,40f4,3,table,tables
+15:40f5,4167,115,text,dialogue and messages
+15:4168,4170,9,table,tables
+15:4171,4266,246,text,dialogue and messages
+15:4267,4269,3,table,tables
+15:426a,42e7,126,text,dialogue and messages
+15:42e8,42f0,9,table,tables
+15:42f1,4423,307,text,dialogue and messages
+15:4424,4426,3,table,tables
+15:4427,4497,113,text,dialogue and messages
+15:4498,44a0,9,table,tables
+15:44a1,45a3,259,text,dialogue and messages
+15:45a4,45a6,3,table,tables
+15:45a7,4605,95,text,dialogue and messages
+15:4606,460e,9,table,tables
+15:460f,46ad,159,text,dialogue and messages
+15:46ae,46b0,3,table,tables
+15:46b1,4752,162,text,dialogue and messages
+15:4753,475b,9,table,tables
+15:475c,478f,52,text,dialogue and messages
+15:4790,4798,9,table,tables
+15:4799,47eb,83,text,dialogue and messages
+15:47ec,47f0,5,table,tables
+15:47f1,487d,141,text,dialogue and messages
+15:487e,4886,9,table,tables
+15:4887,48bf,57,text,dialogue and messages
+15:48c0,48c2,3,table,tables
+15:48c3,4912,80,text,dialogue and messages
+15:4913,491b,9,table,tables
+15:491c,495f,68,text,dialogue and messages
+15:4960,4962,3,table,tables
+15:4963,49b3,81,text,dialogue and messages
+15:49b4,49bc,9,table,tables
+15:49bd,4a6d,177,text,dialogue and messages
+15:4a6e,4a70,3,table,tables
+15:4a71,4add,109,text,dialogue and messages
+15:4ade,4ae6,9,table,tables
+15:4ae7,4b87,161,text,dialogue and messages
+15:4b88,4b8a,3,table,tables
+15:4b8b,4bf9,111,text,dialogue and messages
+15:4bfa,4c02,9,table,tables
+15:4c03,4c6a,104,text,dialogue and messages
+15:4c6b,4c6f,5,table,tables
+15:4c70,4cd4,101,text,dialogue and messages
+15:4cd5,4cdd,9,table,tables
+15:4cde,4d1f,66,text,dialogue and messages
+15:4d20,4d22,3,table,tables
+15:4d23,4d9c,122,text,dialogue and messages
+15:4d9d,4da1,5,table,tables
+15:4da2,4ddf,62,text,dialogue and messages
+15:4de0,4de1,2,table,tables
+15:4de2,4e16,53,text,dialogue and messages
+15:4e17,4e19,3,table,tables
+15:4e1a,4e39,32,text,dialogue and messages
+15:4e3a,4e3c,3,table,tables
+15:4e3d,4f7e,322,text,dialogue and messages
+15:4f7f,4f81,3,table,tables
+15:4f82,4fd2,81,text,dialogue and messages
+15:4fd3,4fd5,3,table,tables
+15:4fd6,4fef,26,text,dialogue and messages
+15:4ff0,4ff2,3,table,tables
+15:4ff3,504a,88,text,dialogue and messages
+15:504b,504f,5,table,tables
+15:5050,5051,2,text,dialogue and messages
+15:5052,5053,2,table,tables
+15:5054,5055,2,text,dialogue and messages
+15:5056,505b,6,table,tables
+15:505c,50c0,101,text,dialogue and messages
+15:50c1,50c3,3,table,tables
+15:50c4,519d,218,text,dialogue and messages
+15:519e,51a2,5,table,tables
+15:51a3,51e5,67,text,dialogue and messages
+15:51e6,51e7,2,table,tables
+15:51e8,5205,30,text,dialogue and messages
+15:5206,5208,3,table,tables
+15:5209,5226,30,text,dialogue and messages
+15:5227,5229,3,table,tables
+15:522a,52a1,120,text,dialogue and messages
+15:52a2,52a4,3,table,tables
+15:52a5,53c0,284,text,dialogue and messages
+15:53c1,53c3,3,table,tables
+15:53c4,5432,111,text,dialogue and messages
+15:5433,5435,3,table,tables
+15:5436,54aa,117,text,dialogue and messages
+15:54ab,54b3,9,table,tables
+15:54b4,54f6,67,text,dialogue and messages
+15:54f7,54f9,3,table,tables
+15:54fa,5534,59,text,dialogue and messages
+15:5535,5537,3,table,tables
+15:5538,55cb,148,text,dialogue and messages
+15:55cc,55d4,9,table,tables
+15:55d5,5642,110,text,dialogue and messages
+15:5643,5645,3,table,tables
+15:5646,568e,73,text,dialogue and messages
+15:568f,5691,3,table,tables
+15:5692,56f2,97,text,dialogue and messages
+15:56f3,56fb,9,table,tables
+15:56fc,57a1,166,text,dialogue and messages
+15:57a2,57a4,3,table,tables
+15:57a5,57eb,71,text,dialogue and messages
+15:57ec,57ee,3,table,tables
+15:57ef,5879,139,text,dialogue and messages
+15:587a,5882,9,table,tables
+15:5883,58b6,52,text,dialogue and messages
+15:58b7,58b9,3,table,tables
+15:58ba,58d8,31,text,dialogue and messages
+15:58d9,58db,3,table,tables
+15:58dc,5920,69,text,dialogue and messages
+15:5921,5923,3,table,tables
+15:5924,596e,75,text,dialogue and messages
+15:596f,5977,9,table,tables
+15:5978,59e9,114,text,dialogue and messages
+15:59ea,59ee,5,table,tables
+15:59ef,5a2f,65,text,dialogue and messages
+15:5a30,5a32,3,table,tables
+15:5a33,5a79,71,text,dialogue and messages
+15:5a7a,5a7e,5,table,tables
+15:5a7f,5ab5,55,text,dialogue and messages
+15:5ab6,5ab7,2,table,tables
+15:5ab8,5aec,53,text,dialogue and messages
+15:5aed,5aef,3,table,tables
+15:5af0,5b31,66,text,dialogue and messages
+15:5b32,5b34,3,table,tables
+15:5b35,5b7f,75,text,dialogue and messages
+15:5b80,5b88,9,table,tables
+15:5b89,5bc7,63,text,dialogue and messages
+15:5bc8,5bcc,5,table,tables
+15:5bcd,5c0b,63,text,dialogue and messages
+15:5c0c,5c0e,3,table,tables
+15:5c0f,5c6e,96,text,dialogue and messages
+15:5c6f,5c77,9,table,tables
+15:5c78,5d85,270,text,dialogue and messages
+15:5d86,5d88,3,table,tables
+15:5d89,5e6b,227,text,dialogue and messages
+15:5e6c,5e74,9,table,tables
+15:5e75,5f55,225,text,dialogue and messages
+15:5f56,5f58,3,table,tables
+15:5f59,5fec,148,text,dialogue and messages
+15:5fed,5fef,3,table,tables
+15:5ff0,604d,94,text,dialogue and messages
+15:604e,6056,9,table,tables
+15:6057,613f,233,text,dialogue and messages
+15:6140,6142,3,table,tables
+15:6143,6166,36,text,dialogue and messages
+15:6167,616f,9,table,tables
+15:6170,6205,150,text,dialogue and messages
+15:6206,6208,3,table,tables
+15:6209,62a8,160,text,dialogue and messages
+15:62a9,62ab,3,table,tables
+15:62ac,6319,110,text,dialogue and messages
+15:631a,631c,3,table,tables
+15:631d,636b,79,text,dialogue and messages
+15:636c,6374,9,table,tables
+15:6375,63d3,95,text,dialogue and messages
+15:63d4,63d6,3,table,tables
+15:63d7,6440,106,text,dialogue and messages
+15:6441,6449,9,table,tables
+15:644a,6475,44,text,dialogue and messages
+15:6476,6478,3,table,tables
+15:6479,64dc,100,text,dialogue and messages
+15:64dd,64df,3,table,tables
+15:64e0,655b,124,text,dialogue and messages
+15:655c,655e,3,table,tables
+15:655f,6653,245,text,dialogue and messages
+15:6654,6656,3,table,tables
+15:6657,66aa,84,text,dialogue and messages
+15:66ab,66af,5,table,tables
+15:66b0,66f6,71,text,dialogue and messages
+15:66f7,66f8,2,table,tables
+15:66f9,6736,62,text,dialogue and messages
+15:6737,6739,3,table,tables
+15:673a,676c,51,text,dialogue and messages
+15:676d,676f,3,table,tables
+15:6770,684a,219,text,dialogue and messages
+15:684b,684d,3,table,tables
+15:684e,68b7,106,text,dialogue and messages
+15:68b8,68ba,3,table,tables
+15:68bb,6905,75,text,dialogue and messages
+15:6906,690a,5,table,tables
+15:690b,6958,78,text,dialogue and messages
+15:6959,695a,2,table,tables
+15:695b,6991,55,text,dialogue and messages
+15:6992,6994,3,table,tables
+15:6995,69c9,53,text,dialogue and messages
+15:69ca,69d2,9,table,tables
+15:69d3,69f6,36,text,dialogue and messages
+15:69f7,69fb,5,table,tables
+15:69fc,6a2c,49,text,dialogue and messages
+15:6a2d,6a2f,3,table,tables
+15:6a30,6ae9,186,text,dialogue and messages
+15:6aea,6aec,3,table,tables
+15:6aed,6b32,70,text,dialogue and messages
+15:6b33,6b35,3,table,tables
+15:6b36,6b68,51,text,dialogue and messages
+15:6b69,6b6d,5,table,tables
+15:6b6e,6ba3,54,text,dialogue and messages
+15:6ba4,6ba5,2,table,tables
+15:6ba6,6be5,64,text,dialogue and messages
+15:6be6,6be8,3,table,tables
+15:6be9,6c0c,36,text,dialogue and messages
+15:6c0d,6c0f,3,table,tables
+15:6c10,6d13,260,text,dialogue and messages
+15:6d14,6d16,3,table,tables
+15:6d17,6db6,160,text,dialogue and messages
+15:6db7,6db9,3,table,tables
+15:6dba,6e1d,100,text,dialogue and messages
+15:6e1e,6e20,3,table,tables
+15:6e21,6ed1,177,text,dialogue and messages
+15:6ed2,6ed4,3,table,tables
+15:6ed5,6f6f,155,text,dialogue and messages
+15:6f70,6f72,3,table,tables
+15:6f73,7005,147,text,dialogue and messages
+15:7006,7008,3,table,tables
+15:7009,70a7,159,text,dialogue and messages
+15:70a8,70b0,9,table,tables
+15:70b1,7104,84,text,dialogue and messages
+15:7105,7109,5,table,tables
+15:710a,7157,78,text,dialogue and messages
+15:7158,7160,9,table,tables
+15:7161,71b1,81,text,dialogue and messages
+15:71b2,71b4,3,table,tables
+15:71b5,71cd,25,text,dialogue and messages
+15:71ce,71d6,9,table,tables
+15:71d7,7237,97,text,dialogue and messages
+15:7238,723a,3,table,tables
+15:723b,7279,63,text,dialogue and messages
+15:727a,7282,9,table,tables
+15:7283,72d1,79,text,dialogue and messages
+15:72d2,72d4,3,table,tables
+15:72d5,7361,141,text,dialogue and messages
+15:7362,7364,3,table,tables
+15:7365,7453,239,text,dialogue and messages
+15:7454,7456,3,table,tables
+15:7457,74a6,80,text,dialogue and messages
+15:74a7,74a9,3,table,tables
+15:74aa,7509,96,text,dialogue and messages
+15:750a,750e,5,table,tables
+15:750f,7530,34,text,dialogue and messages
+15:7531,7532,2,table,tables
+15:7533,754d,27,text,dialogue and messages
+15:754e,7550,3,table,tables
+15:7551,756d,29,text,dialogue and messages
+15:756e,7570,3,table,tables
+15:7571,762a,186,text,dialogue and messages
+15:762b,763f,21,table,tables
+15:7640,767a,59,text,dialogue and messages
+15:767b,7683,9,table,tables
+15:7684,7727,164,text,dialogue and messages
+15:7728,772a,3,table,tables
+15:772b,77d9,175,text,dialogue and messages
+15:77da,77e3,10,table,tables
+15:77e4,781e,59,text,dialogue and messages
+15:781f,7821,3,table,tables
+15:7822,788c,107,text,dialogue and messages
+15:788d,7896,10,table,tables
+15:7897,78d1,59,text,dialogue and messages
+15:78d2,7fff,1838,table,tables
+16:4000,4037,56,text,dialogue and messages
+16:4038,403a,3,table,tables
+16:403b,4055,27,text,dialogue and messages
+16:4056,4058,3,table,tables
+16:4059,407f,39,text,dialogue and messages
+16:4080,4082,3,table,tables
+16:4083,40d1,79,text,dialogue and messages
+16:40d2,40d4,3,table,tables
+16:40d5,40fb,39,text,dialogue and messages
+16:40fc,40fe,3,table,tables
+16:40ff,4139,59,text,dialogue and messages
+16:413a,413c,3,table,tables
+16:413d,41a8,108,text,dialogue and messages
+16:41a9,41ab,3,table,tables
+16:41ac,41bc,17,text,dialogue and messages
+16:41bd,41bf,3,table,tables
+16:41c0,4236,119,text,dialogue and messages
+16:4237,4239,3,table,tables
+16:423a,434b,274,text,dialogue and messages
+16:434c,434e,3,table,tables
+16:434f,43aa,92,text,dialogue and messages
+16:43ab,43ad,3,table,tables
+16:43ae,4418,107,text,dialogue and messages
+16:4419,441b,3,table,tables
+16:441c,4438,29,text,dialogue and messages
+16:4439,443b,3,table,tables
+16:443c,4484,73,text,dialogue and messages
+16:4485,4487,3,table,tables
+16:4488,4548,193,text,dialogue and messages
+16:4549,454b,3,table,tables
+16:454c,456e,35,text,dialogue and messages
+16:456f,4571,3,table,tables
+16:4572,4675,260,text,dialogue and messages
+16:4676,4678,3,table,tables
+16:4679,4688,16,text,dialogue and messages
+16:4689,468b,3,table,tables
+16:468c,4752,199,text,dialogue and messages
+16:4753,4755,3,table,tables
+16:4756,479a,69,text,dialogue and messages
+16:479b,479d,3,table,tables
+16:479e,47b5,24,text,dialogue and messages
+16:47b6,47b8,3,table,tables
+16:47b9,482d,117,text,dialogue and messages
+16:482e,4830,3,table,tables
+16:4831,486a,58,text,dialogue and messages
+16:486b,486d,3,table,tables
+16:486e,4892,37,text,dialogue and messages
+16:4893,4895,3,table,tables
+16:4896,4a19,388,text,dialogue and messages
+16:4a1a,4a1c,3,table,tables
+16:4a1d,4a66,74,text,dialogue and messages
+16:4a67,4a69,3,table,tables
+16:4a6a,4ac1,88,text,dialogue and messages
+16:4ac2,4ac4,3,table,tables
+16:4ac5,4b28,100,text,dialogue and messages
+16:4b29,4b2b,3,table,tables
+16:4b2c,4baf,132,text,dialogue and messages
+16:4bb0,4bb2,3,table,tables
+16:4bb3,4bf1,63,text,dialogue and messages
+16:4bf2,4bf4,3,table,tables
+16:4bf5,4c6f,123,text,dialogue and messages
+16:4c70,4c72,3,table,tables
+16:4c73,4ca7,53,text,dialogue and messages
+16:4ca8,4caa,3,table,tables
+16:4cab,4cd3,41,text,dialogue and messages
+16:4cd4,4cd6,3,table,tables
+16:4cd7,4d10,58,text,dialogue and messages
+16:4d11,4d13,3,table,tables
+16:4d14,4d7f,108,text,dialogue and messages
+16:4d80,4d82,3,table,tables
+16:4d83,4dc2,64,text,dialogue and messages
+16:4dc3,4dc5,3,table,tables
+16:4dc6,4e06,65,text,dialogue and messages
+16:4e07,4e09,3,table,tables
+16:4e0a,4e21,24,text,dialogue and messages
+16:4e22,4e24,3,table,tables
+16:4e25,4e8f,107,text,dialogue and messages
+16:4e90,4e92,3,table,tables
+16:4e93,4eb7,37,text,dialogue and messages
+16:4eb8,4eba,3,table,tables
+16:4ebb,4f13,89,text,dialogue and messages
+16:4f14,4f16,3,table,tables
+16:4f17,4f3e,40,text,dialogue and messages
+16:4f3f,4f41,3,table,tables
+16:4f42,4f82,65,text,dialogue and messages
+16:4f83,4f85,3,table,tables
+16:4f86,4f96,17,text,dialogue and messages
+16:4f97,4f99,3,table,tables
+16:4f9a,4fa6,13,text,dialogue and messages
+16:4fa7,4fa9,3,table,tables
+16:4faa,502c,131,text,dialogue and messages
+16:502d,502f,3,table,tables
+16:5030,5055,38,text,dialogue and messages
+16:5056,5058,3,table,tables
+16:5059,5157,255,text,dialogue and messages
+16:5158,515a,3,table,tables
+16:515b,526b,273,text,dialogue and messages
+16:526c,526e,3,table,tables
+16:526f,52b3,69,text,dialogue and messages
+16:52b4,52b6,3,table,tables
+16:52b7,52d1,27,text,dialogue and messages
+16:52d2,52d4,3,table,tables
+16:52d5,531d,73,text,dialogue and messages
+16:531e,5320,3,table,tables
+16:5321,5369,73,text,dialogue and messages
+16:536a,536c,3,table,tables
+16:536d,53bf,83,text,dialogue and messages
+16:53c0,53c2,3,table,tables
+16:53c3,546e,172,text,dialogue and messages
+16:546f,5471,3,table,tables
+16:5472,54ad,60,text,dialogue and messages
+16:54ae,54b0,3,table,tables
+16:54b1,54eb,59,text,dialogue and messages
+16:54ec,54ee,3,table,tables
+16:54ef,5527,57,text,dialogue and messages
+16:5528,552a,3,table,tables
+16:552b,5570,70,text,dialogue and messages
+16:5571,5573,3,table,tables
+16:5574,5587,20,text,dialogue and messages
+16:5588,558a,3,table,tables
+16:558b,55c0,54,text,dialogue and messages
+16:55c1,55c3,3,table,tables
+16:55c4,5683,192,text,dialogue and messages
+16:5684,5688,5,table,tables
+16:5689,56a2,26,text,dialogue and messages
+16:56a3,56a6,4,table,tables
+16:56a7,56f1,75,text,dialogue and messages
+16:56f2,56f4,3,table,tables
+16:56f5,5802,270,text,dialogue and messages
+16:5803,5805,3,table,tables
+16:5806,582e,41,text,dialogue and messages
+16:582f,5831,3,table,tables
+16:5832,5842,17,text,dialogue and messages
+16:5843,5845,3,table,tables
+16:5846,588b,70,text,dialogue and messages
+16:588c,588e,3,table,tables
+16:588f,58a1,19,text,dialogue and messages
+16:58a2,58a4,3,table,tables
+16:58a5,5913,111,text,dialogue and messages
+16:5914,5916,3,table,tables
+16:5917,5933,29,text,dialogue and messages
+16:5934,5936,3,table,tables
+16:5937,59af,121,text,dialogue and messages
+16:59b0,59b2,3,table,tables
+16:59b3,59ca,24,text,dialogue and messages
+16:59cb,59cd,3,table,tables
+16:59ce,59ed,32,text,dialogue and messages
+16:59ee,59f0,3,table,tables
+16:59f1,5a69,121,text,dialogue and messages
+16:5a6a,5a6c,3,table,tables
+16:5a6d,5ad7,107,text,dialogue and messages
+16:5ad8,5ada,3,table,tables
+16:5adb,5b4b,113,text,dialogue and messages
+16:5b4c,5b4e,3,table,tables
+16:5b4f,5baf,97,text,dialogue and messages
+16:5bb0,5bb4,5,table,tables
+16:5bb5,5bb5,1,text,dialogue and messages
+16:5bb6,5bb8,3,table,tables
+16:5bb9,5bf3,59,text,dialogue and messages
+16:5bf4,5bf6,3,table,tables
+16:5bf7,5c42,76,text,dialogue and messages
+16:5c43,5c45,3,table,tables
+16:5c46,5c5a,21,text,dialogue and messages
+16:5c5b,5c5d,3,table,tables
+16:5c5e,5cc1,100,text,dialogue and messages
+16:5cc2,5cc4,3,table,tables
+16:5cc5,5cfd,57,text,dialogue and messages
+16:5cfe,5d00,3,table,tables
+16:5d01,5d9f,159,text,dialogue and messages
+16:5da0,5da2,3,table,tables
+16:5da3,5e43,161,text,dialogue and messages
+16:5e44,5e46,3,table,tables
+16:5e47,5efe,184,text,dialogue and messages
+16:5eff,5f01,3,table,tables
+16:5f02,5fa6,165,text,dialogue and messages
+16:5fa7,5fab,5,table,tables
+16:5fac,6092,231,text,dialogue and messages
+16:6093,6095,3,table,tables
+16:6096,6151,188,text,dialogue and messages
+16:6152,6154,3,table,tables
+16:6155,61f9,165,text,dialogue and messages
+16:61fa,61fc,3,table,tables
+16:61fd,6244,72,text,dialogue and messages
+16:6245,6247,3,table,tables
+16:6248,62d9,146,text,dialogue and messages
+16:62da,62dc,3,table,tables
+16:62dd,63a9,205,text,dialogue and messages
+16:63aa,63ac,3,table,tables
+16:63ad,63ee,66,text,dialogue and messages
+16:63ef,63f1,3,table,tables
+16:63f2,6486,149,text,dialogue and messages
+16:6487,648b,5,table,tables
+16:648c,64f8,109,text,dialogue and messages
+16:64f9,64fb,3,table,tables
+16:64fc,6604,265,text,dialogue and messages
+16:6605,6607,3,table,tables
+16:6608,6731,298,text,dialogue and messages
+16:6732,6734,3,table,tables
+16:6735,675e,42,text,dialogue and messages
+16:675f,6761,3,table,tables
+16:6762,67d9,120,text,dialogue and messages
+16:67da,67dc,3,table,tables
+16:67dd,67f6,26,text,dialogue and messages
+16:67f7,67f9,3,table,tables
+16:67fa,6834,59,text,dialogue and messages
+16:6835,6837,3,table,tables
+16:6838,685c,37,text,dialogue and messages
+16:685d,685f,3,table,tables
+16:6860,68fb,156,text,dialogue and messages
+16:68fc,68fe,3,table,tables
+16:68ff,694a,76,text,dialogue and messages
+16:694b,694d,3,table,tables
+16:694e,69e3,150,text,dialogue and messages
+16:69e4,69e6,3,table,tables
+16:69e7,6a3a,84,text,dialogue and messages
+16:6a3b,6a3d,3,table,tables
+16:6a3e,6a9f,98,text,dialogue and messages
+16:6aa0,6aa2,3,table,tables
+16:6aa3,6aea,72,text,dialogue and messages
+16:6aeb,6aed,3,table,tables
+16:6aee,6b57,106,text,dialogue and messages
+16:6b58,6b5a,3,table,tables
+16:6b5b,6c0d,179,text,dialogue and messages
+16:6c0e,6c10,3,table,tables
+16:6c11,6c2b,27,text,dialogue and messages
+16:6c2c,6c2e,3,table,tables
+16:6c2f,6c84,86,text,dialogue and messages
+16:6c85,6c87,3,table,tables
+16:6c88,6cb1,42,text,dialogue and messages
+16:6cb2,6cb4,3,table,tables
+16:6cb5,6cf3,63,text,dialogue and messages
+16:6cf4,6cf6,3,table,tables
+16:6cf7,6dc0,202,text,dialogue and messages
+16:6dc1,6dc5,5,table,tables
+16:6dc6,6e27,98,text,dialogue and messages
+16:6e28,6e2a,3,table,tables
+16:6e2b,6ebe,148,text,dialogue and messages
+16:6ebf,6ec1,3,table,tables
+16:6ec2,6f8f,206,text,dialogue and messages
+16:6f90,6f92,3,table,tables
+16:6f93,6ffe,108,text,dialogue and messages
+16:6fff,7001,3,table,tables
+16:7002,701c,27,text,dialogue and messages
+16:701d,701f,3,table,tables
+16:7020,7063,68,text,dialogue and messages
+16:7064,7066,3,table,tables
+16:7067,70c8,98,text,dialogue and messages
+16:70c9,70cb,3,table,tables
+16:70cc,7147,124,text,dialogue and messages
+16:7148,714a,3,table,tables
+16:714b,7199,79,text,dialogue and messages
+16:719a,719c,3,table,tables
+16:719d,7378,476,text,dialogue and messages
+16:7379,737b,3,table,tables
+16:737c,73c6,75,text,dialogue and messages
+16:73c7,73c9,3,table,tables
+16:73ca,73f3,42,text,dialogue and messages
+16:73f4,73f6,3,table,tables
+16:73f7,7549,339,text,dialogue and messages
+16:754a,754c,3,table,tables
+16:754d,75ac,96,text,dialogue and messages
+16:75ad,75af,3,table,tables
+16:75b0,7660,177,text,dialogue and messages
+16:7661,7fff,2463,table,tables
+17:4000,40b8,185,text,dialogue and messages
+17:40b9,40bb,3,table,tables
+17:40bc,40d1,22,text,dialogue and messages
+17:40d2,40d4,3,table,tables
+17:40d5,4116,66,text,dialogue and messages
+17:4117,4119,3,table,tables
+17:411a,4189,112,text,dialogue and messages
+17:418a,418c,3,table,tables
+17:418d,41ea,94,text,dialogue and messages
+17:41eb,41ed,3,table,tables
+17:41ee,4231,68,text,dialogue and messages
+17:4232,4234,3,table,tables
+17:4235,4244,16,text,dialogue and messages
+17:4245,4247,3,table,tables
+17:4248,4287,64,text,dialogue and messages
+17:4288,428a,3,table,tables
+17:428b,42db,81,text,dialogue and messages
+17:42dc,42de,3,table,tables
+17:42df,42fc,30,text,dialogue and messages
+17:42fd,42ff,3,table,tables
+17:4300,4439,314,text,dialogue and messages
+17:443a,443c,3,table,tables
+17:443d,4461,37,text,dialogue and messages
+17:4462,4464,3,table,tables
+17:4465,45a5,321,text,dialogue and messages
+17:45a6,45a8,3,table,tables
+17:45a9,45ba,18,text,dialogue and messages
+17:45bb,45bd,3,table,tables
+17:45be,45d2,21,text,dialogue and messages
+17:45d3,45d5,3,table,tables
+17:45d6,4602,45,text,dialogue and messages
+17:4603,4605,3,table,tables
+17:4606,461d,24,text,dialogue and messages
+17:461e,4620,3,table,tables
+17:4621,4633,19,text,dialogue and messages
+17:4634,4636,3,table,tables
+17:4637,4657,33,text,dialogue and messages
+17:4658,465a,3,table,tables
+17:465b,46a9,79,text,dialogue and messages
+17:46aa,46ac,3,table,tables
+17:46ad,46f1,69,text,dialogue and messages
+17:46f2,46f4,3,table,tables
+17:46f5,4714,32,text,dialogue and messages
+17:4715,4717,3,table,tables
+17:4718,47cf,184,text,dialogue and messages
+17:47d0,47d2,3,table,tables
+17:47d3,47e2,16,text,dialogue and messages
+17:47e3,47e5,3,table,tables
+17:47e6,47f6,17,text,dialogue and messages
+17:47f7,47f9,3,table,tables
+17:47fa,4846,77,text,dialogue and messages
+17:4847,4849,3,table,tables
+17:484a,4861,24,text,dialogue and messages
+17:4862,4864,3,table,tables
+17:4865,4883,31,text,dialogue and messages
+17:4884,4886,3,table,tables
+17:4887,48ac,38,text,dialogue and messages
+17:48ad,48af,3,table,tables
+17:48b0,48d9,42,text,dialogue and messages
+17:48da,48dc,3,table,tables
+17:48dd,4909,45,text,dialogue and messages
+17:490a,490c,3,table,tables
+17:490d,4922,22,text,dialogue and messages
+17:4923,4925,3,table,tables
+17:4926,4948,35,text,dialogue and messages
+17:4949,494b,3,table,tables
+17:494c,4960,21,text,dialogue and messages
+17:4961,4963,3,table,tables
+17:4964,49a0,61,text,dialogue and messages
+17:49a1,49a3,3,table,tables
+17:49a4,49b2,15,text,dialogue and messages
+17:49b3,49b5,3,table,tables
+17:49b6,49fa,69,text,dialogue and messages
+17:49fb,49fd,3,table,tables
+17:49fe,4a18,27,text,dialogue and messages
+17:4a19,4a1b,3,table,tables
+17:4a1c,4a5a,63,text,dialogue and messages
+17:4a5b,4a5d,3,table,tables
+17:4a5e,4aa4,71,text,dialogue and messages
+17:4aa5,4aa7,3,table,tables
+17:4aa8,4ae5,62,text,dialogue and messages
+17:4ae6,4ae8,3,table,tables
+17:4ae9,4b54,108,text,dialogue and messages
+17:4b55,4b57,3,table,tables
+17:4b58,4ba6,79,text,dialogue and messages
+17:4ba7,4ba9,3,table,tables
+17:4baa,4bcd,36,text,dialogue and messages
+17:4bce,4bd0,3,table,tables
+17:4bd1,4c21,81,text,dialogue and messages
+17:4c22,4c24,3,table,tables
+17:4c25,4c5c,56,text,dialogue and messages
+17:4c5d,4c5f,3,table,tables
+17:4c60,4c77,24,text,dialogue and messages
+17:4c78,4c7a,3,table,tables
+17:4c7b,4cb5,59,text,dialogue and messages
+17:4cb6,4cb8,3,table,tables
+17:4cb9,4d01,73,text,dialogue and messages
+17:4d02,4d04,3,table,tables
+17:4d05,4d26,34,text,dialogue and messages
+17:4d27,4d29,3,table,tables
+17:4d2a,4d6e,69,text,dialogue and messages
+17:4d6f,4d71,3,table,tables
+17:4d72,4d83,18,text,dialogue and messages
+17:4d84,4d86,3,table,tables
+17:4d87,4f31,427,text,dialogue and messages
+17:4f32,4f34,3,table,tables
+17:4f35,4f75,65,text,dialogue and messages
+17:4f76,4f78,3,table,tables
+17:4f79,5144,460,text,dialogue and messages
+17:5145,5147,3,table,tables
+17:5148,5181,58,text,dialogue and messages
+17:5182,5184,3,table,tables
+17:5185,52b7,307,text,dialogue and messages
+17:52b8,52ba,3,table,tables
+17:52bb,53fc,322,text,dialogue and messages
+17:53fd,53ff,3,table,tables
+17:5400,544d,78,text,dialogue and messages
+17:544e,5450,3,table,tables
+17:5451,5493,67,text,dialogue and messages
+17:5494,5496,3,table,tables
+17:5497,54fe,104,text,dialogue and messages
+17:54ff,5501,3,table,tables
+17:5502,554d,76,text,dialogue and messages
+17:554e,5550,3,table,tables
+17:5551,55ea,154,text,dialogue and messages
+17:55eb,55ed,3,table,tables
+17:55ee,5629,60,text,dialogue and messages
+17:562a,562c,3,table,tables
+17:562d,566c,64,text,dialogue and messages
+17:566d,566f,3,table,tables
+17:5670,56b0,65,text,dialogue and messages
+17:56b1,56b3,3,table,tables
+17:56b4,56f4,65,text,dialogue and messages
+17:56f5,56f7,3,table,tables
+17:56f8,572b,52,text,dialogue and messages
+17:572c,572e,3,table,tables
+17:572f,57a4,118,text,dialogue and messages
+17:57a5,57a7,3,table,tables
+17:57a8,57ce,39,text,dialogue and messages
+17:57cf,57d1,3,table,tables
+17:57d2,5805,52,text,dialogue and messages
+17:5806,5808,3,table,tables
+17:5809,5851,73,text,dialogue and messages
+17:5852,5854,3,table,tables
+17:5855,58a8,84,text,dialogue and messages
+17:58a9,58ab,3,table,tables
+17:58ac,5935,138,text,dialogue and messages
+17:5936,5938,3,table,tables
+17:5939,5983,75,text,dialogue and messages
+17:5984,5986,3,table,tables
+17:5987,59e0,90,text,dialogue and messages
+17:59e1,59e3,3,table,tables
+17:59e4,5a4a,103,text,dialogue and messages
+17:5a4b,5a4d,3,table,tables
+17:5a4e,5aeb,158,text,dialogue and messages
+17:5aec,5aee,3,table,tables
+17:5aef,5b0b,29,text,dialogue and messages
+17:5b0c,5b0e,3,table,tables
+17:5b0f,5b34,38,text,dialogue and messages
+17:5b35,5b37,3,table,tables
+17:5b38,5b7e,71,text,dialogue and messages
+17:5b7f,5b81,3,table,tables
+17:5b82,5b9d,28,text,dialogue and messages
+17:5b9e,5ba0,3,table,tables
+17:5ba1,5bdf,63,text,dialogue and messages
+17:5be0,5be2,3,table,tables
+17:5be3,5c45,99,text,dialogue and messages
+17:5c46,5c48,3,table,tables
+17:5c49,5cb7,111,text,dialogue and messages
+17:5cb8,5cba,3,table,tables
+17:5cbb,5cd4,26,text,dialogue and messages
+17:5cd5,5cd7,3,table,tables
+17:5cd8,5d1e,71,text,dialogue and messages
+17:5d1f,5d21,3,table,tables
+17:5d22,5d91,112,text,dialogue and messages
+17:5d92,5d94,3,table,tables
+17:5d95,5de5,81,text,dialogue and messages
+17:5de6,5de8,3,table,tables
+17:5de9,5e0f,39,text,dialogue and messages
+17:5e10,5e12,3,table,tables
+17:5e13,5f08,246,text,dialogue and messages
+17:5f09,5f0b,3,table,tables
+17:5f0c,5f2b,32,text,dialogue and messages
+17:5f2c,5f2e,3,table,tables
+17:5f2f,5f4e,32,text,dialogue and messages
+17:5f4f,5f51,3,table,tables
+17:5f52,5f84,51,text,dialogue and messages
+17:5f85,5f87,3,table,tables
+17:5f88,5f9e,23,text,dialogue and messages
+17:5f9f,5fa1,3,table,tables
+17:5fa2,5fe0,63,text,dialogue and messages
+17:5fe1,5fe3,3,table,tables
+17:5fe4,607a,151,text,dialogue and messages
+17:607b,607d,3,table,tables
+17:607e,60b8,59,text,dialogue and messages
+17:60b9,60bb,3,table,tables
+17:60bc,6153,152,text,dialogue and messages
+17:6154,6156,3,table,tables
+17:6157,618b,53,text,dialogue and messages
+17:618c,618e,3,table,tables
+17:618f,623f,177,text,dialogue and messages
+17:6240,6242,3,table,tables
+17:6243,6260,30,text,dialogue and messages
+17:6261,6263,3,table,tables
+17:6264,62dd,122,text,dialogue and messages
+17:62de,62e0,3,table,tables
+17:62e1,6314,52,text,dialogue and messages
+17:6315,6317,3,table,tables
+17:6318,6350,57,text,dialogue and messages
+17:6351,6353,3,table,tables
+17:6354,6578,549,text,dialogue and messages
+17:6579,657b,3,table,tables
+17:657c,65cf,84,text,dialogue and messages
+17:65d0,65d2,3,table,tables
+17:65d3,660c,58,text,dialogue and messages
+17:660d,660f,3,table,tables
+17:6610,6650,65,text,dialogue and messages
+17:6651,6653,3,table,tables
+17:6654,67ea,407,text,dialogue and messages
+17:67eb,67ed,3,table,tables
+17:67ee,682a,61,text,dialogue and messages
+17:682b,682d,3,table,tables
+17:682e,6867,58,text,dialogue and messages
+17:6868,686a,3,table,tables
+17:686b,6939,207,text,dialogue and messages
+17:693a,693c,3,table,tables
+17:693d,6a3d,257,text,dialogue and messages
+17:6a3e,6a42,5,table,tables
+17:6a43,6a8a,72,text,dialogue and messages
+17:6a8b,6a8c,2,table,tables
+17:6a8d,6aad,33,text,dialogue and messages
+17:6aae,6ab0,3,table,tables
+17:6ab1,6adc,44,text,dialogue and messages
+17:6add,6adf,3,table,tables
+17:6ae0,6c42,355,text,dialogue and messages
+17:6c43,6c45,3,table,tables
+17:6c46,6d14,207,text,dialogue and messages
+17:6d15,6d17,3,table,tables
+17:6d18,6d2e,23,text,dialogue and messages
+17:6d2f,6d31,3,table,tables
+17:6d32,6d4b,26,text,dialogue and messages
+17:6d4c,6d4e,3,table,tables
+17:6d4f,6d96,72,text,dialogue and messages
+17:6d97,6d99,3,table,tables
+17:6d9a,6f4f,438,text,dialogue and messages
+17:6f50,6f52,3,table,tables
+17:6f53,6f69,23,text,dialogue and messages
+17:6f6a,6f6c,3,table,tables
+17:6f6d,6f80,20,text,dialogue and messages
+17:6f81,6f83,3,table,tables
+17:6f84,6fab,40,text,dialogue and messages
+17:6fac,6fae,3,table,tables
+17:6faf,7023,117,text,dialogue and messages
+17:7024,7026,3,table,tables
+17:7027,7044,30,text,dialogue and messages
+17:7045,7047,3,table,tables
+17:7048,7088,65,text,dialogue and messages
+17:7089,708b,3,table,tables
+17:708c,70c3,56,text,dialogue and messages
+17:70c4,70c6,3,table,tables
+17:70c7,71b1,235,text,dialogue and messages
+17:71b2,71b4,3,table,tables
+17:71b5,71c8,20,text,dialogue and messages
+17:71c9,71ca,2,table,tables
+17:71cb,71cb,1,text,dialogue and messages
+17:71cc,71ce,3,table,tables
+17:71cf,71f9,43,text,dialogue and messages
+17:71fa,71fb,2,table,tables
+17:71fc,71fc,1,text,dialogue and messages
+17:71fd,71ff,3,table,tables
+17:7200,721d,30,text,dialogue and messages
+17:721e,721f,2,table,tables
+17:7220,7220,1,text,dialogue and messages
+17:7221,7223,3,table,tables
+17:7224,723f,28,text,dialogue and messages
+17:7240,7241,2,table,tables
+17:7242,7242,1,text,dialogue and messages
+17:7243,7245,3,table,tables
+17:7246,7259,20,text,dialogue and messages
+17:725a,725b,2,table,tables
+17:725c,725c,1,text,dialogue and messages
+17:725d,725f,3,table,tables
+17:7260,7273,20,text,dialogue and messages
+17:7274,7275,2,table,tables
+17:7276,7276,1,text,dialogue and messages
+17:7277,7279,3,table,tables
+17:727a,728d,20,text,dialogue and messages
+17:728e,728f,2,table,tables
+17:7290,7290,1,text,dialogue and messages
+17:7291,7293,3,table,tables
+17:7294,72c0,45,text,dialogue and messages
+17:72c1,72c2,2,table,tables
+17:72c3,72c3,1,text,dialogue and messages
+17:72c4,72c6,3,table,tables
+17:72c7,72f3,45,text,dialogue and messages
+17:72f4,72f5,2,table,tables
+17:72f6,72f6,1,text,dialogue and messages
+17:72f7,72f9,3,table,tables
+17:72fa,7314,27,text,dialogue and messages
+17:7315,7316,2,table,tables
+17:7317,7317,1,text,dialogue and messages
+17:7318,731a,3,table,tables
+17:731b,732e,20,text,dialogue and messages
+17:732f,7330,2,table,tables
+17:7331,7331,1,text,dialogue and messages
+17:7332,7334,3,table,tables
+17:7335,7348,20,text,dialogue and messages
+17:7349,734a,2,table,tables
+17:734b,734b,1,text,dialogue and messages
+17:734c,734e,3,table,tables
+17:734f,7369,27,text,dialogue and messages
+17:736a,736b,2,table,tables
+17:736c,736c,1,text,dialogue and messages
+17:736d,736f,3,table,tables
+17:7370,7383,20,text,dialogue and messages
+17:7384,7385,2,table,tables
+17:7386,7386,1,text,dialogue and messages
+17:7387,7389,3,table,tables
+17:738a,739d,20,text,dialogue and messages
+17:739e,739f,2,table,tables
+17:73a0,73a0,1,text,dialogue and messages
+17:73a1,73a3,3,table,tables
+17:73a4,73c7,36,text,dialogue and messages
+17:73c8,73c9,2,table,tables
+17:73ca,73ca,1,text,dialogue and messages
+17:73cb,73cd,3,table,tables
+17:73ce,73ef,34,text,dialogue and messages
+17:73f0,73f1,2,table,tables
+17:73f2,73f2,1,text,dialogue and messages
+17:73f3,7fff,3085,table,tables
+18:4000,4000,1,text,dialogue and messages
+18:4001,4003,3,table,tables
+18:4004,40a0,157,text,dialogue and messages
+18:40a1,40a5,5,table,tables
+18:40a6,40f5,80,text,dialogue and messages
+18:40f6,40f8,3,table,tables
+18:40f9,411c,36,text,dialogue and messages
+18:411d,411f,3,table,tables
+18:4120,4165,70,text,dialogue and messages
+18:4166,416a,5,table,tables
+18:416b,41dd,115,text,dialogue and messages
+18:41de,41e0,3,table,tables
+18:41e1,420d,45,text,dialogue and messages
+18:420e,4210,3,table,tables
+18:4211,4241,49,text,dialogue and messages
+18:4242,4246,5,table,tables
+18:4247,4280,58,text,dialogue and messages
+18:4281,4285,5,table,tables
+18:4286,430f,138,text,dialogue and messages
+18:4310,4312,3,table,tables
+18:4313,4349,55,text,dialogue and messages
+18:434a,434c,3,table,tables
+18:434d,43bb,111,text,dialogue and messages
+18:43bc,43be,3,table,tables
+18:43bf,441a,92,text,dialogue and messages
+18:441b,441d,3,table,tables
+18:441e,4434,23,text,dialogue and messages
+18:4435,4437,3,table,tables
+18:4438,4480,73,text,dialogue and messages
+18:4481,4483,3,table,tables
+18:4484,44b1,46,text,dialogue and messages
+18:44b2,44b4,3,table,tables
+18:44b5,44e5,49,text,dialogue and messages
+18:44e6,44e8,3,table,tables
+18:44e9,451d,53,text,dialogue and messages
+18:451e,4520,3,table,tables
+18:4521,452c,12,text,dialogue and messages
+18:452d,452f,3,table,tables
+18:4530,455d,46,text,dialogue and messages
+18:455e,4560,3,table,tables
+18:4561,458e,46,text,dialogue and messages
+18:458f,4591,3,table,tables
+18:4592,45be,45,text,dialogue and messages
+18:45bf,45c1,3,table,tables
+18:45c2,45f1,48,text,dialogue and messages
+18:45f2,45f4,3,table,tables
+18:45f5,460b,23,text,dialogue and messages
+18:460c,460e,3,table,tables
+18:460f,4628,26,text,dialogue and messages
+18:4629,462b,3,table,tables
+18:462c,4643,24,text,dialogue and messages
+18:4644,4646,3,table,tables
+18:4647,465e,24,text,dialogue and messages
+18:465f,4661,3,table,tables
+18:4662,467c,27,text,dialogue and messages
+18:467d,467f,3,table,tables
+18:4680,4698,25,text,dialogue and messages
+18:4699,469b,3,table,tables
+18:469c,46b5,26,text,dialogue and messages
+18:46b6,46b8,3,table,tables
+18:46b9,46d3,27,text,dialogue and messages
+18:46d4,46d6,3,table,tables
+18:46d7,46f1,27,text,dialogue and messages
+18:46f2,46f4,3,table,tables
+18:46f5,470a,22,text,dialogue and messages
+18:470b,470d,3,table,tables
+18:470e,4f0d,2048,map,layouts
+18:4f0e,570d,2048,map,colour layouts
+18:570e,5f0d,2048,map,collision
+18:5f0e,5fd0,195,text,item names in battle
+18:5fd1,631d,845,code,program
+18:631e,63bd,160,graphics,item window
+18:63be,6431,116,table,item window
+18:6432,675a,809,leftovers,older code and graphics
+18:675b,7fff,6309,empty,filler
+19:4000,7bff,15360,graphics,characters on maps
+19:7c00,7fff,1024,table,tables
+1a:4000,4cff,3328,graphics,characters on maps
+1a:4d00,5423,1828,palette,people
+1a:5424,5c33,2064,animation,people
+1a:5c34,5c4d,26,animation,Brian in battle
+1a:5c4e,5c5f,18,table,spell menu
+1a:5c60,5e5f,512,graphics,spell menu
+1a:5e60,5eff,160,map,spell menu
+1a:5f00,60cd,462,code,program
+1a:60ce,7fff,7986,empty,filler
+1b:4000,7fff,16384,table,tables
+1c:4000,7fff,16384,table,tables
+1d:4000,4b1f,2848,graphics,map tiles
+1d:4b20,4b5f,64,palette,maps
+1d:4b60,4f5f,1024,map,layouts
+1d:4f60,535f,1024,map,colour layouts
+1d:5360,5e7f,2848,graphics,map tiles
+1d:5e80,5ebf,64,palette,maps
+1d:5ec0,62bf,1024,map,layouts
+1d:62c0,66bf,1024,map,colour layouts
+1d:66c0,71df,2848,graphics,map tiles
+1d:71e0,721f,64,palette,maps
+1d:7220,761f,1024,map,layouts
+1d:7620,7a1f,1024,map,colour layouts
+1d:7a20,7fff,1504,empty,filler
+1e:4000,4b1f,2848,graphics,map tiles
+1e:4b20,4b5f,64,palette,maps
+1e:4b60,4f5f,1024,map,layouts
+1e:4f60,535f,1024,map,colour layouts
+1e:5360,575f,1024,map,layouts
+1e:5760,5b5f,1024,map,colour layouts
+1e:5b60,667f,2848,graphics,map tiles
+1e:6680,66bf,64,palette,maps
+1e:66c0,6abf,1024,map,layouts
+1e:6ac0,6ebf,1024,map,colour layouts
+1e:6ec0,72bf,1024,map,layouts
+1e:72c0,76bf,1024,map,colour layouts
+1e:76c0,7fff,2368,leftovers,older palettes and rooms
+1f:4000,4b1f,2848,graphics,map tiles
+1f:4b20,4b5f,64,leftovers,older room palettes
+1f:4b60,4f5f,1024,map,layouts
+1f:4f60,535f,1024,leftovers,older room colours
+1f:5360,5e7f,2848,graphics,map tiles
+1f:5e80,5ebf,64,leftovers,older room palettes
+1f:5ec0,62bf,1024,map,layouts
+1f:62c0,66bf,1024,leftovers,older room colours
+1f:66c0,71df,2848,graphics,map tiles
+1f:71e0,721f,64,palette,maps
+1f:7220,761f,1024,map,layouts
+1f:7620,7a1f,1024,map,colour layouts
+1f:7a20,7fff,1504,empty,filler
+20:4000,4b1f,2848,graphics,map tiles
+20:4b20,4b5f,64,leftovers,older room palettes
+20:4b60,4f5f,1024,map,layouts
+20:4f60,535f,1024,leftovers,older room colours
+20:5360,575f,1024,map,layouts
+20:5760,5b5f,1024,leftovers,older room colours
+20:5b60,5f5f,1024,map,layouts
+20:5f60,635f,1024,leftovers,older room colours
+20:6360,675f,1024,map,layouts
+20:6760,6b5f,1024,map,colour layouts
+20:6b60,767f,2848,graphics,map tiles
+20:7680,76bf,64,leftovers,older room palettes
+20:76c0,7abf,1024,map,layouts
+20:7ac0,7fff,1344,leftovers,remains of another bank
+21:4000,4b1f,2848,graphics,map tiles
+21:4b20,4b5f,64,leftovers,older room palettes
+21:4b60,4f5f,1024,map,layouts
+21:4f60,535f,1024,map,colour layouts
+21:5360,5e7f,2848,graphics,map tiles
+21:5e80,5ebf,64,palette,maps
+21:5ec0,62bf,1024,map,layouts
+21:62c0,66bf,1024,map,colour layouts
+21:66c0,6abf,1024,map,layouts
+21:6ac0,6ebf,1024,map,colour layouts
+21:6ec0,72bf,1024,map,layouts
+21:72c0,76bf,1024,map,colour layouts
+21:76c0,7abf,1024,map,layouts
+21:7ac0,7ebf,1024,map,colour layouts
+21:7ec0,7fff,320,empty,filler
+22:4000,4b1f,2848,graphics,map tiles
+22:4b20,4b5f,64,palette,maps
+22:4b60,4f5f,1024,map,layouts
+22:4f60,535f,1024,map,colour layouts
+22:5360,5e7f,2848,graphics,map tiles
+22:5e80,5ebf,64,leftovers,older room palettes
+22:5ec0,62bf,1024,map,layouts
+22:62c0,66bf,1024,leftovers,older room colours
+22:66c0,6abf,1024,map,layouts
+22:6ac0,6ebf,1024,leftovers,older room colours
+22:6ec0,79af,2800,graphics,font
+22:79b0,7bef,576,table,tables
+22:7bf0,7fff,1040,empty,filler
+23:4000,4021,34,table,tables
+23:4022,408b,106,code,program
+23:408c,4091,6,table,moving map tiles
+23:4092,4164,211,code,program
+23:4165,41dc,120,table,moving map tiles
+23:41dd,420f,51,code,program
+23:4210,4215,6,table,moving map tiles
+23:4216,427f,106,code,program
+23:4280,4285,6,table,moving map tiles
+23:4286,42ac,39,code,program
+23:42ad,42b2,6,table,moving map tiles
+23:42b3,433f,141,code,program
+23:4340,4342,3,table,moving map tiles
+23:4343,43a8,102,graphics,moving map tiles
+23:43a9,7fff,15447,empty,filler
+24:4000,4232,563,uncalled code,Super Game Boy support
+24:4233,43bf,397,uncalled code,Super Game Boy commands
+24:43c0,6c1f,10336,leftovers,Super Game Boy border
+24:6c20,6d9b,380,code,program
+24:6d9c,6dbb,32,table,battle effects
+24:6dbc,6de8,45,code,program
+24:6de9,6e18,48,table,battle effects
+24:6e19,6e68,80,code,program
+24:6e69,6ea8,64,table,battle effects
+24:6ea9,70fc,596,code,program
+24:70fd,712d,49,table,battle effects
+24:712e,71ea,189,code,program
+24:71eb,71f4,10,table,battle effects
+24:71f5,7205,17,code,program
+24:7206,720d,8,uncalled code,a small copy loop
+24:720e,7fff,3570,empty,filler
+25:4000,4b1f,2848,graphics,map tiles
+25:4b20,4b5f,64,palette,maps
+25:4b60,5b5f,4096,map,layouts
+25:5b60,6b5f,4096,map,colour layouts
+25:6b60,7b5f,4096,map,collision
+25:7b60,7f5f,1024,map,colour layouts
+25:7f60,7f9f,64,palette,maps
+25:7fa0,7fff,96,empty,filler
+26:4000,63ff,9216,map,collision
+26:6400,67ff,1024,map,colour layouts
+26:6800,683f,64,palette,maps
+26:6840,6c3f,1024,map,colour layouts
+26:6c40,6c7f,64,palette,maps
+26:6c80,707f,1024,map,colour layouts
+26:7080,70bf,64,palette,maps
+26:70c0,74bf,1024,map,colour layouts
+26:74c0,74ff,64,palette,maps
+26:7500,78ff,1024,map,colour layouts
+26:7900,793f,64,palette,maps
+26:7940,7d3f,1024,map,colour layouts
+26:7d40,7fff,704,empty,filler
+27:4000,6c7f,11392,graphics,map tiles
+27:6c80,6eff,640,palette,maps
+27:6f00,72ff,1024,map,layouts
+27:7300,76ff,1024,map,colour layouts
+27:7700,7eff,2048,map,collision
+27:7f00,7fff,256,empty,filler
+28:4000,4fff,4096,map,layouts
+28:5000,5fff,4096,map,colour layouts
+28:6000,6fff,4096,map,collision
+28:7000,73ff,1024,map,layouts
+28:7400,77ff,1024,map,colour layouts
+28:7800,7bff,1024,map,collision
+28:7c00,7fff,1024,empty,filler
+29:4000,4fff,4096,map,layouts
+29:5000,5fff,4096,map,colour layouts
+29:6000,6fff,4096,map,collision
+29:7000,73ff,1024,map,layouts
+29:7400,77ff,1024,map,colour layouts
+29:7800,7bff,1024,map,collision
+29:7c00,7fff,1024,empty,filler
+2a:4000,43ff,1024,map,layouts
+2a:4400,47ff,1024,map,colour layouts
+2a:4800,4fff,2048,map,collision
+2a:5000,53ff,1024,map,layouts
+2a:5400,57ff,1024,map,colour layouts
+2a:5800,5fff,2048,map,collision
+2a:6000,63ff,1024,map,layouts
+2a:6400,67ff,1024,map,colour layouts
+2a:6800,6bff,1024,map,collision
+2a:6c00,6fff,1024,map,layouts
+2a:7000,73ff,1024,map,colour layouts
+2a:7400,77ff,1024,map,collision
+2a:7800,7fff,2048,empty,filler
+2b:4000,43ff,1024,map,layouts
+2b:4400,47ff,1024,map,colour layouts
+2b:4800,4bff,1024,map,collision
+2b:4c00,4fff,1024,map,layouts
+2b:5000,53ff,1024,map,colour layouts
+2b:5400,57ff,1024,map,collision
+2b:5800,5bff,1024,map,layouts
+2b:5c00,5fff,1024,map,colour layouts
+2b:6000,63ff,1024,map,collision
+2b:6400,67ff,1024,map,layouts
+2b:6800,6bff,1024,map,colour layouts
+2b:6c00,6fff,1024,map,collision
+2b:7000,73ff,1024,map,layouts
+2b:7400,77ff,1024,map,colour layouts
+2b:7800,7fff,2048,map,collision
+2c:4000,47ff,2048,map,collision
+2c:4800,531f,2848,graphics,map tiles
+2c:5320,535f,64,palette,maps
+2c:5360,575f,1024,map,colour layouts
+2c:5760,579f,64,palette,maps
+2c:57a0,5b9f,1024,map,colour layouts
+2c:5ba0,5bdf,64,palette,maps
+2c:5be0,5fdf,1024,map,colour layouts
+2c:5fe0,601f,64,palette,maps
+2c:6020,641f,1024,map,colour layouts
+2c:6420,645f,64,palette,maps
+2c:6460,685f,1024,map,colour layouts
+2c:6860,689f,64,palette,maps
+2c:68a0,6c9f,1024,map,colour layouts
+2c:6ca0,6cdf,64,palette,maps
+2c:6ce0,70df,1024,map,colour layouts
+2c:70e0,711f,64,palette,maps
+2c:7120,791f,2048,map,colour layouts
+2c:7920,795f,64,palette,maps
+2c:7960,7d5f,1024,map,colour layouts
+2c:7d60,7d9f,64,palette,maps
+2c:7da0,7fff,608,empty,filler
+2d:4000,7fff,16384,map,layouts
+2e:4000,7fff,16384,map,colour layouts
+2f:4000,7fff,16384,map,collision
+30:4000,4b1f,2848,graphics,map tiles
+30:4b20,4b5f,64,palette,maps
+30:4b60,5b5f,4096,map,layouts
+30:5b60,6b5f,4096,map,colour layouts
+30:6b60,7f5f,5120,map,collision
+30:7f60,7fff,160,empty,filler
+31:4000,63ff,9216,map,collision
+31:6400,67ff,1024,map,layouts
+31:6800,6bff,1024,map,colour layouts
+31:6c00,6fff,1024,map,collision
+31:7000,73ff,1024,map,layouts
+31:7400,77ff,1024,map,colour layouts
+31:7800,7bff,1024,map,collision
+31:7c00,7fff,1024,map,layouts
+32:4000,4fff,4096,map,layouts
+32:5000,5fff,4096,map,colour layouts
+32:6000,6fff,4096,map,collision
+32:7000,7fff,4096,map,layouts
+33:4000,4fff,4096,map,colour layouts
+33:5000,5fff,4096,map,collision
+33:6000,63ff,1024,map,colour layouts
+33:6400,67ff,1024,map,collision
+33:6800,6bff,1024,map,layouts
+33:6c00,6fff,1024,map,colour layouts
+33:7000,73ff,1024,map,collision
+33:7400,77ff,1024,map,layouts
+33:7800,7bff,1024,map,colour layouts
+33:7c00,7fff,1024,map,collision
+34:4000,43ff,1024,map,layouts
+34:4400,47ff,1024,map,colour layouts
+34:4800,4bff,1024,map,collision
+34:4c00,4fff,1024,map,layouts
+34:5000,53ff,1024,map,colour layouts
+34:5400,57ff,1024,map,collision
+34:5800,5bff,1024,map,layouts
+34:5c00,5fff,1024,map,colour layouts
+34:6000,63ff,1024,map,collision
+34:6400,67ff,1024,map,layouts
+34:6800,6bff,1024,map,colour layouts
+34:6c00,6fff,1024,map,collision
+34:7000,73ff,1024,map,layouts
+34:7400,77ff,1024,map,colour layouts
+34:7800,7bff,1024,map,collision
+34:7c00,7ebf,704,palette,maps
+34:7ec0,7fff,320,empty,filler
+35:4000,779f,14240,graphics,map tiles
+35:77a0,7b9f,1024,map,layouts
+35:7ba0,7f9f,1024,map,colour layouts
+35:7fa0,7fff,96,empty,filler
+36:4000,4fff,4096,map,layouts
+36:5000,5fff,4096,map,colour layouts
+36:6000,6fff,4096,map,collision
+36:7000,7fff,4096,map,layouts
+37:4000,4fff,4096,map,colour layouts
+37:5000,5fff,4096,map,collision
+37:6000,6fff,4096,map,layouts
+37:7000,7fff,4096,map,colour layouts
+38:4000,53ff,5120,map,collision
+38:5400,57ff,1024,map,layouts
+38:5800,5bff,1024,map,colour layouts
+38:5c00,63ff,2048,map,collision
+38:6400,6f1f,2848,graphics,map tiles
+38:6f20,6f5f,64,palette,maps
+38:6f60,7f5f,4096,map,collision
+38:7f60,7fff,160,empty,filler
+39:4000,7fff,16384,map,layouts
+3a:4000,7fff,16384,map,colour layouts
+3b:4000,7fff,16384,map,collision
+3c:4000,4b1f,2848,graphics,map tiles
+3c:4b20,4b5f,64,palette,maps
+3c:4b60,4f5f,1024,map,collision
+3c:4f60,4f9f,64,palette,maps
+3c:4fa0,5f9f,4096,map,layouts
+3c:5fa0,6f9f,4096,map,colour layouts
+3c:6fa0,7f9f,4096,map,collision
+3c:7fa0,7fff,96,empty,filler
+3d:4000,7fff,16384,map,layouts
+3e:4000,7fff,16384,map,colour layouts
+3f:4000,7fff,16384,map,collision
+40:4000,4b1f,2848,graphics,map tiles
+40:4b20,7b1f,12288,map,collision
+40:7b20,7b5f,64,palette,maps
+40:7b60,7f5f,1024,map,collision
+40:7f60,7fff,160,leftovers,remains of another bank
+41:4000,4b1f,2848,graphics,map tiles
+41:4b20,5b1f,4096,map,layouts
+41:5b20,6b1f,4096,map,colour layouts
+41:6b20,7b1f,4096,map,collision
+41:7b20,7b5f,64,palette,maps
+41:7b60,7f5f,1024,map,collision
+41:7f60,7fff,160,leftovers,remains of another bank
+42:4000,4fff,4096,map,layouts
+42:5000,5fff,4096,map,colour layouts
+42:6000,6fff,4096,map,collision
+42:7000,7fff,4096,map,layouts
+43:4000,4fff,4096,map,colour layouts
+43:5000,5fff,4096,map,collision
+43:6000,6fff,4096,map,layouts
+43:7000,7fff,4096,map,colour layouts
+44:4000,4fff,4096,map,collision
+44:5000,5fff,4096,map,layouts
+44:6000,6fff,4096,map,colour layouts
+44:7000,7fff,4096,map,collision
+45:4000,4fff,4096,map,layouts
+45:5000,5fff,4096,map,colour layouts
+45:6000,6fff,4096,map,collision
+45:7000,7fff,4096,map,layouts
+46:4000,4fff,4096,map,colour layouts
+46:5000,5fff,4096,map,collision
+46:6000,6fff,4096,map,layouts
+46:7000,7fff,4096,map,colour layouts
+47:4000,4fff,4096,map,collision
+47:5000,5fff,4096,map,layouts
+47:6000,6fff,4096,map,colour layouts
+47:7000,7fff,4096,map,collision
+48:4000,4b1f,2848,graphics,map tiles
+48:4b20,5b1f,4096,map,layouts
+48:5b20,6b1f,4096,map,colour layouts
+48:6b20,7f1f,5120,map,collision
+48:7f20,7fff,224,leftovers,remains of another bank
+49:4000,53ff,5120,map,collision
+49:5400,57ff,1024,map,layouts
+49:5800,5bff,1024,map,colour layouts
+49:5c00,5fff,1024,map,collision
+49:6000,63ff,1024,map,layouts
+49:6400,67ff,1024,map,colour layouts
+49:6800,7fff,6144,map,collision
+4a:4000,4b1f,2848,graphics,map tiles
+4a:4b20,4b5f,64,palette,maps
+4a:4b60,5b5f,4096,map,layouts
+4a:5b60,6b5f,4096,map,colour layouts
+4a:6b60,7f5f,5120,map,collision
+4a:7f60,7fff,160,leftovers,remains of another bank
+4b:4000,6fff,12288,map,collision
+4b:7000,7b1f,2848,graphics,map tiles
+4b:7b20,7b5f,64,palette,maps
+4b:7b60,7f5f,1024,map,collision
+4b:7f60,7fff,160,empty,filler
+4c:4000,7fff,16384,map,layouts
+4d:4000,7fff,16384,map,colour layouts
+4e:4000,7fff,16384,map,collision
+4f:4000,5fff,8192,map,layouts
+4f:6000,7fff,8192,map,colour layouts
+50:4000,5fff,8192,map,collision
+50:6000,6b1f,2848,graphics,map tiles
+50:6b20,6b5f,64,palette,maps
+50:6b60,767f,2848,graphics,map tiles
+50:7680,76bf,64,palette,maps
+50:76c0,7ebf,2048,map,collision
+50:7ec0,7fff,320,leftovers,remains of another bank
+51:4000,5fff,8192,map,layouts
+51:6000,7fff,8192,map,colour layouts
+52:4000,5fff,8192,map,collision
+52:6000,6fff,4096,map,layouts
+52:7000,7fff,4096,map,colour layouts
+53:4000,4fff,4096,map,collision
+53:5000,6fff,8192,map,layouts
+53:7000,7b1f,2848,graphics,map tiles
+53:7b20,7b5f,64,palette,maps
+53:7b60,7fff,1184,leftovers,remains of another bank
+54:4000,5fff,8192,map,colour layouts
+54:6000,7fff,8192,map,collision
+55:4000,7fff,16384,map,layouts
+56:4000,7fff,16384,map,colour layouts
+57:4000,7fff,16384,map,collision
+58:4000,43ff,1024,map,layouts
+58:4400,47ff,1024,map,colour layouts
+58:4800,4bff,1024,map,collision
+58:4c00,4fff,1024,map,layouts
+58:5000,53ff,1024,map,colour layouts
+58:5400,57ff,1024,map,collision
+58:5800,5bff,1024,map,layouts
+58:5c00,5fff,1024,map,colour layouts
+58:6000,63ff,1024,map,collision
+58:6400,67ff,1024,map,layouts
+58:6800,6bff,1024,map,colour layouts
+58:6c00,6fff,1024,map,collision
+58:7000,73ff,1024,map,layouts
+58:7400,77ff,1024,map,colour layouts
+58:7800,7bff,1024,map,collision
+58:7c00,7fff,1024,leftovers,remains of another bank
+59:4000,47ff,2048,leftovers,remains of another bank
+59:4800,57ff,4096,map,layouts
+59:5800,67ff,4096,map,colour layouts
+59:6800,77ff,4096,map,collision
+59:7800,7fff,2048,leftovers,remains of another bank
+5a:4000,779f,14240,graphics,map tiles
+5a:77a0,7fff,2144,leftovers,remains of another bank
+5b:4000,413f,320,palette,maps
+5b:4140,4c5f,2848,graphics,map tiles
+5b:4c60,4c9f,64,palette,maps
+5b:4ca0,57ff,2912,leftovers,an older tile set
+5b:5800,631f,2848,graphics,map tiles
+5b:6320,635f,64,palette,maps
+5b:6360,6e7f,2848,graphics,map tiles
+5b:6e80,6ebf,64,palette,maps
+5b:6ec0,7ebf,4096,map,collision
+5b:7ec0,7fff,320,leftovers,remains of another bank
+5c:4000,47ff,2048,map,layouts
+5c:4800,4fff,2048,map,colour layouts
+5c:5000,5bff,3072,map,collision
+5c:5c00,63ff,2048,map,layouts
+5c:6400,6bff,2048,map,colour layouts
+5c:6c00,77ff,3072,map,collision
+5c:7800,7fff,2048,leftovers,remains of another bank
+5d:4000,4fff,4096,map,layouts
+5d:5000,5fff,4096,map,colour layouts
+5d:6000,6fff,4096,map,collision
+5d:7000,73ff,1024,map,layouts
+5d:7400,77ff,1024,map,colour layouts
+5d:7800,7bff,1024,map,collision
+5d:7c00,7fff,1024,leftovers,remains of another bank
+5e:4000,4fff,4096,map,layouts
+5e:5000,5fff,4096,map,colour layouts
+5e:6000,6fff,4096,map,collision
+5e:7000,73ff,1024,map,layouts
+5e:7400,77ff,1024,map,colour layouts
+5e:7800,7bff,1024,map,collision
+5e:7c00,7fff,1024,leftovers,remains of another bank
+5f:4000,43ff,1024,map,layouts
+5f:4400,47ff,1024,map,colour layouts
+5f:4800,4bff,1024,map,collision
+5f:4c00,571f,2848,graphics,map tiles
+5f:5720,575f,64,palette,maps
+5f:5760,627f,2848,graphics,map tiles
+5f:6280,62bf,64,palette,maps
+5f:62c0,78ff,5696,graphics,map tiles
+5f:7900,793f,64,palette,maps
+5f:7940,7fff,1728,leftovers,remains of another bank
+60:4000,6fff,12288,map,collision
+60:7000,73ff,1024,map,layouts
+60:7400,7f1f,2848,graphics,map tiles
+60:7f20,7f5f,64,palette,maps
+60:7f60,7fff,160,empty,filler
+61:4000,43ff,1024,map,collision
+61:4400,4f1f,2848,graphics,map tiles
+61:4f20,4f5f,64,palette,maps
+61:4f60,535f,1024,map,layouts
+61:5360,575f,1024,map,colour layouts
+61:5760,5b5f,1024,map,collision
+61:5b60,7cbf,8544,graphics,map tiles
+61:7cc0,7f3f,640,palette,maps
+61:7f40,7fff,192,leftovers,remains of another bank
+62:4000,43ff,1024,map,layouts
+62:4400,47ff,1024,map,colour layouts
+62:4800,4bff,1024,map,collision
+62:4c00,4fff,1024,map,layouts
+62:5000,53ff,1024,map,colour layouts
+62:5400,57ff,1024,map,collision
+62:5800,5bff,1024,map,layouts
+62:5c00,5fff,1024,map,colour layouts
+62:6000,63ff,1024,map,collision
+62:6400,67ff,1024,map,layouts
+62:6800,6bff,1024,map,colour layouts
+62:6c00,6fff,1024,map,collision
+62:7000,73ff,1024,map,layouts
+62:7400,77ff,1024,map,colour layouts
+62:7800,7fff,2048,map,collision
+63:4000,47ff,2048,map,collision
+63:4800,4bff,1024,map,layouts
+63:4c00,4fff,1024,map,colour layouts
+63:5000,53ff,1024,map,collision
+63:5400,57ff,1024,map,layouts
+63:5800,5bff,1024,map,colour layouts
+63:5c00,63ff,2048,map,collision
+63:6400,67ff,1024,map,layouts
+63:6800,6bff,1024,map,colour layouts
+63:6c00,6fff,1024,map,collision
+63:7000,73ff,1024,map,layouts
+63:7400,77ff,1024,map,colour layouts
+63:7800,7bff,1024,map,collision
+63:7c00,7fff,1024,map,layouts
+64:4000,43ff,1024,map,colour layouts
+64:4400,47ff,1024,map,collision
+64:4800,4bff,1024,map,layouts
+64:4c00,4fff,1024,map,colour layouts
+64:5000,53ff,1024,map,collision
+64:5400,57ff,1024,map,layouts
+64:5800,5bff,1024,map,colour layouts
+64:5c00,6bff,4096,map,collision
+64:6c00,771f,2848,graphics,map tiles
+64:7720,775f,64,palette,maps
+64:7760,7f5f,2048,map,collision
+64:7f60,7fff,160,leftovers,remains of another bank
+65:4000,7fff,16384,map,layouts
+66:4000,7fff,16384,map,colour layouts
+67:4000,7fff,16384,map,collision
+68:4000,7fff,16384,map,layouts
+69:4000,7fff,16384,map,colour layouts
+6a:4000,7fff,16384,map,collision
+6b:4000,4b1f,2848,graphics,map tiles
+6b:4b20,4b5f,64,palette,maps
+6b:4b60,5b5f,4096,map,layouts
+6b:5b60,6b5f,4096,map,colour layouts
+6b:6b60,7b5f,4096,map,collision
+6b:7b60,7fff,1184,leftovers,remains of another bank
+6c:4000,4b1f,2848,graphics,map tiles
+6c:4b20,4b5f,64,palette,maps
+6c:4b60,5b5f,4096,map,layouts
+6c:5b60,6b5f,4096,map,colour layouts
+6c:6b60,7f5f,5120,map,collision
+6c:7f60,7fff,160,empty,filler
+6d:4000,57ff,6144,map,collision
+6d:5800,631f,2848,graphics,map tiles
+6d:6320,635f,64,palette,maps
+6d:6360,6e7f,2848,graphics,map tiles
+6d:6e80,6ebf,64,palette,maps
+6d:6ec0,76bf,2048,map,layouts
+6d:76c0,7ebf,2048,map,colour layouts
+6d:7ec0,7fff,320,leftovers,remains of another bank
+6e:4000,4b1f,2848,graphics,map tiles
+6e:4b20,4b5f,64,palette,maps
+6e:4b60,535f,2048,map,layouts
+6e:5360,5b5f,2048,map,colour layouts
+6e:5b60,635f,2048,map,collision
+6e:6360,6e7f,2848,graphics,map tiles
+6e:6e80,6ebf,64,palette,maps
+6e:6ec0,72bf,1024,map,layouts
+6e:72c0,76bf,1024,map,colour layouts
+6e:76c0,7abf,1024,map,collision
+6e:7ac0,7fff,1344,empty,filler
+6f:4000,7fff,16384,map,layouts
+70:4000,7fff,16384,map,colour layouts
+71:4000,7fff,16384,map,collision
+72:4000,4b1f,2848,graphics,map tiles
+72:4b20,4b5f,64,palette,maps
+72:4b60,5b5f,4096,map,layouts
+72:5b60,6b5f,4096,map,colour layouts
+72:6b60,7b5f,4096,map,collision
+72:7b60,7fff,1184,empty,filler
+73:4000,4b1f,2848,graphics,map tiles
+73:4b20,4b5f,64,palette,maps
+73:4b60,5b5f,4096,map,layouts
+73:5b60,6b5f,4096,map,colour layouts
+73:6b60,7b5f,4096,map,collision
+73:7b60,7fff,1184,leftovers,remains of another bank
+74:4000,4b1f,2848,graphics,map tiles
+74:4b20,4b5f,64,palette,maps
+74:4b60,4f5f,1024,map,layouts
+74:4f60,535f,1024,map,colour layouts
+74:5360,575f,1024,map,collision
+74:5760,627f,2848,graphics,map tiles
+74:6280,62bf,64,palette,maps
+74:62c0,6abf,2048,map,layouts
+74:6ac0,72bf,2048,map,colour layouts
+74:72c0,7abf,2048,map,collision
+74:7ac0,7fff,1344,leftovers,remains of another bank
+75:4000,4b1f,2848,graphics,map tiles
+75:4b20,4b5f,64,palette,maps
+75:4b60,5b5f,4096,map,layouts
+75:5b60,6b5f,4096,map,colour layouts
+75:6b60,7b5f,4096,map,collision
+75:7b60,7fff,1184,empty,filler
+76:4000,4b1f,2848,graphics,map tiles
+76:4b20,4b5f,64,palette,maps
+76:4b60,4f5f,1024,map,layouts
+76:4f60,535f,1024,map,colour layouts
+76:5360,575f,1024,map,collision
+76:5760,579f,64,palette,maps
+76:57a0,679f,4096,map,colour layouts
+76:67a0,779f,4096,map,collision
+76:77a0,77df,64,palette,maps
+76:77e0,7bdf,1024,map,colour layouts
+76:7be0,7fdf,1024,map,collision
+76:7fe0,7fff,32,leftovers,remains of another bank
+77:4000,43ff,1024,map,layouts
+77:4400,47ff,1024,map,colour layouts
+77:4800,4bff,1024,map,layouts
+77:4c00,4fff,1024,map,colour layouts
+77:5000,53ff,1024,map,layouts
+77:5400,57ff,1024,map,colour layouts
+77:5800,5bff,1024,map,collision
+77:5c00,5fff,1024,map,layouts
+77:6000,63ff,1024,map,colour layouts
+77:6400,67ff,1024,map,collision
+77:6800,731f,2848,graphics,map tiles
+77:7320,735f,64,palette,maps
+77:7360,7e7f,2848,graphics,map tiles
+77:7e80,7ebf,64,palette,maps
+77:7ec0,7fff,320,leftovers,remains of another bank
+78:4000,4b1f,2848,graphics,map tiles
+78:4b20,4b5f,64,palette,maps
+78:4b60,567f,2848,graphics,map tiles
+78:5680,56bf,64,palette,maps
+78:56c0,76bf,8192,map,collision
+78:76c0,7fff,2368,leftovers,remains of another bank
+79:4000,7fff,16384,map,layouts
+7a:4000,7fff,16384,map,colour layouts
+7b:4000,7fff,16384,map,collision
+7c:4000,7fff,16384,map,layouts
+7d:4000,7fff,16384,map,colour layouts
+7e:4000,7fff,16384,map,collision
+7f:4000,461a,1563,code,program
+7f:461b,47c2,424,uncalled code,an older dissolve effect
+7f:47c3,4c76,1204,code,program
+7f:4c77,5006,912,table,credits and dissolving
+7f:5007,5406,1024,map,colour layouts
+7f:5407,7406,8192,map,collision
+7f:7407,7fff,3065,graphics,last credits picture

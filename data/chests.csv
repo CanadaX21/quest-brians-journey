@@ -1,0 +1,82 @@
+map,x,y,number,item
+7,20,15,01,fresh bread
+13,3,13,02,honey bread
+24,19,9,03,dew drop
+25,10,14,04,spirit gemstones
+25,20,14,05,dew drop
+44,7,18,06,dew drop
+44,21,18,07,dew drop
+44,23,18,08,spirit gemstones
+45,18,12,09,fresh bread
+45,20,12,0a,fresh bread
+45,22,12,0b,dew drop
+51,9,10,0c,healing potion
+51,17,10,0d,replica
+51,21,10,0e,heroes drink
+52,21,4,0f,honey bread
+52,26,4,10,replica
+55,6,39,11,dew drop
+56,6,39,11,spirit gemstones
+58,20,17,12,replica
+71,11,18,13,spirit gemstones
+71,19,12,14,heroes drink
+72,11,18,15,fresh bread
+73,19,12,16,fresh bread
+83,24,17,17,healing potion
+89,9,14,18,spirit gemstones
+98,20,13,19,silver amulet
+107,8,19,1a,healing potion
+107,12,19,1b,mint leaves
+108,21,9,1c,honey bread
+120,41,6,1e,healing potion
+120,65,56,1f,heroes drink
+120,92,91,20,honey bread
+120,24,52,21,spirit gemstones
+120,49,34,22,silent flute
+122,3,120,23,healing potion
+122,41,83,24,dew drop
+122,24,20,25,spirit gemstones
+123,4,29,26,replica
+124,22,112,27,dew drop
+124,38,70,28,silver amulet
+124,16,25,29,healing potion
+125,91,73,2a,dragon's potion
+125,68,81,2b,healing potion
+125,90,44,2c,giant's shoes
+125,7,8,2d,replica
+125,100,39,2e,dragon's potion
+127,19,22,2f,dragon's potion
+127,21,22,30,mint leaves
+127,23,22,31,healing potion
+133,6,9,32,spirit gemstones
+143,14,15,3e,spirit gemstones
+143,16,15,3f,dragon's potion
+143,18,13,40,celine's bell
+143,18,11,41,spirit light
+143,16,9,42,replica
+143,14,9,43,healing potion
+143,12,11,44,giant's shoes
+143,12,13,45,spirit gemstones
+144,15,8,47,golden amulet
+151,16,9,33,healing potion
+151,21,12,34,giant's shoes
+151,9,17,35,spirit gemstones
+164,20,17,36,giant's shoes
+167,3,13,37,spirit light
+167,3,15,38,silver amulet
+167,12,15,39,giant's shoes
+167,18,15,3a,dragon's potion
+167,27,13,3b,spirit gemstones
+167,27,15,3c,celine's bell
+168,9,22,3d,heroes drink
+180,66,120,48,spirit gemstones
+180,73,120,49,healing potion
+180,114,95,4a,heroes drink
+180,12,63,4b,healing potion
+180,53,20,4c,mint leaves
+199,14,10,4d,spirit gemstones
+204,41,6,1e,healing potion
+204,65,56,1f,heroes drink
+204,92,91,20,honey bread
+204,24,52,21,spirit gemstones
+204,49,34,22,silent flute

@@ -1,0 +1,38 @@
+number,plays,used_by,seconds,channels,address
+01,choosing something,code 00:288c; code 06:4093; code 06:41f1; code 06:45d4; code 06:5880; code 07:44b8; code 07:44c8; code 10:4dd7,0.32,square 2,01:6e83
+02,moving the cursor,code 00:27f2; code 00:280d; code 04:44fe; code 06:4074; code 06:4163; code 06:4247; code 06:4263; code 06:4486; code 06:4582; code 06:460a; code 06:4620; code 06:470b; code 06:478f; code 06:47ad; code 06:486a; code 06:4902; code 06:4920; code 07:448a; code 18:609f; code 18:60d8; code 18:60e8,0.10,square 2,01:6e9b
+03,,code 06:40b2; code 06:4206; code 06:4226; code 06:45f3; code 06:4771; code 06:49bc; code 06:589d; code 10:4ca8; code 10:4cb0,0.17,square 2,01:6eb0
+04,,code 00:08db,0.13,drums,01:6ec4
+05,,event 01; event 03; event 04; event 0b; event 0c; event 0d; event 10; event 12; event 15; event 16; code 0f:5247; code 10:5957; code 11:4355,0.89,drums,01:6ed2
+06,,event 11; code 10:5637; code 11:4679; code 11:4f69; code 11:503a,0.37,drums,01:6ee0
+07,getting an item,event 17; event 18; code 00:278e; code 00:2a8b; code 00:2aaa; code 00:34d4,0.50,square 2,01:6eee
+08,,code 0f:55a8,0.30,square 2,01:6f09
+09,,event 00; event 03; event 0b; event 11,0.13,drums,01:6f25
+0a,,code 0f:5211,0.17,drums,01:6f33
+0b,,event 03; spells; boss attacks; code 11:42f9; code 24:7013; code 24:7085; code 24:71c2,0.54,drums,01:6f41
+0c,,spells; boss attacks; code 10:5710; code 10:5a9b; code 11:40d0,0.54,drums,01:6f4f
+0d,,spells; boss attacks,0.70,drums,01:6f5d
+0e,,event 00; spells; boss attacks; code 11:526d; code 11:536d,0.40,drums,01:6f6b
+0f,,event 08; event 0b; event 0e; event 11; event 12; event 15; event 17; spells; boss attacks; code 06:44e1; code 10:6b2c; code 10:6b86; code 10:6be0; code 11:5230,0.75,square 1,01:6f79
+10,,event 03; event 11; boss attacks; code 11:4fc6,0.62,drums,01:6f99
+11,,no use found,0.50,wave,01:6fa7
+12,,spells,0.30,square 2,01:6fbc
+13,,event 11; code 06:46ae,0.25,drums,01:6fd3
+14,,code 04:43e8; code 04:44a0; code 11:450c; code 11:45dc; code 11:51d6,0.64,drums,01:6fe1
+15,"a battle begins, or magical travel in events 08, 0e and 15",event 08; event 0e; event 15; code 00:12d2,1.07,"square 1, square 2",01:6fef
+16,not allowed,code 00:1bde; code 04:444a; code 06:41d6; code 06:41fa; code 06:4431; code 06:44e7; code 06:474b; code 06:48b1; code 06:4994; code 06:5846; code 10:47d9; code 10:4816; code 10:4bef; code 10:4c43; code 10:4d25; code 10:4dbd; code 18:6071,0.25,square 2,01:7045
+17,,event 00; code 00:34f1,1.74,"square 1, square 2",01:7058
+18,resting at an inn or healer,event 00; code 00:26a9,2.24,"square 1, square 2",01:70a0
+19,,code 00:3424,5.79,"square 1, square 2",01:70fa
+1a,,spells; code 06:4426; code 10:4763; code 10:479e,0.30,square 2,01:7140
+1b,,event 05; event 07; event 08; event 09; event 0c; event 11; event 19; shared scene 0; shared scene 1; code 11:43be; code 12:4c9b; code 12:5483; code 12:577f; code 12:5911; code 24:6ca6,1.00,drums,01:715a
+1c,,event 05; event 19,1.00,square 2,01:7168
+1d,,event 11; code 11:46bf; code 11:492a,0.40,drums,01:719c
+1e,,code 00:1c01; code 00:1c2e; code 00:1e31; code 04:4759,0.20,drums,01:71aa
+1f,,event 08; shared scene 0; shared scene 1,1.27,drums,01:71b8
+20,,event 00; event 11; boss attacks,0.60,drums,01:71c6
+21,,code 04:43f6; code 04:4457; code 06:45a0; code 06:4745; code 06:48ab; code 06:49ac; code 06:5840,0.55,square 2,01:71d4
+22,,spells,0.72,square 2,01:71ed
+23,,no use found,10.25,drums,01:720b
+24,,no use found,0.40,drums,01:7219
+25,,no use found,1.61,drums,01:7227

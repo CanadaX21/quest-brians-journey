@@ -1,0 +1,187 @@
+map,slot,name,x,y,look,hidden_after_flag,text,first_words
+0,0,edgar,53,56,18,,14:46a9,are you going onpatrol today?
+0,1,amanda,43,28,22,,14:4788,some suspiciouscharacters are
+0,2,sandra,46,28,22,,14:470c,i saw a suspiciousman lurking about
+0,3,pete,40,8,1b,,14:4859,"water, fire, earthand wind. they are"
+0,4,billy,40,11,1a,,14:4804,"come on, show mesome magic."
+0,5,todd,36,8,1a,,14:4831,"i'm a spirittamer, too!"
+0,6,frank,36,10,1a,,14:47dc,can you see thespirit?
+0,7,kain,60,29,18,,14:46d8,"wow, this year wehad a bumper crop."
+0,8,sheep,51,37,29,,14:493f,baa-a-a.
+0,9,sheep,57,40,29,,14:4952,baa-a-a-a.
+1,0,ingram,15,12,21,,14:49d2,"ah, is thereanything you want?"
+2,0,elspet,12,14,1d,,14:4967,"nowadays, everyoneis talking about"
+4,0,katie,20,15,1b,,14:48b4,is there reallysuch a thing as
+5,0,holly,18,16,22,,14:4a03,have you seenbilly and frank?
+6,0,ralph,12,14,1c,,14:48f7,it is said thereare monsters in
+7,0,edgar,15,14,2d,01,14:46a9,are you going onpatrol today?
+8,0,agnes,17,12,19,,14:49ae,oh!may i help you?
+11,0,horse,19,14,2a,,14:50ed,neigh-h-h.
+11,1,bart,11,14,06,01,14:463d,i am going out fora while.  what a
+11,2,horse,13,14,2a,01,14:50ed,neigh-h-h.
+12,0,marmaduke,35,55,1f,,14:4c9d,"so brian, you aregoing on a quest?"
+13,0,pat,8,18,1f,,14:4cff,i baked thisfresh bread.
+14,0,cerius,14,12,07,,14:4a32,"so, grand abbottis sending you on"
+16,0,fergus,16,13,1f,,14:5074,i can't believeyou are going on
+21,0,gelis,17,18,1f,,14:4f61,there is a visibletrace like smoke
+23,0,grand abbott,15,10,0f,,14:4d7f,after leaving themonastery go to
+24,0,auden,13,13,1f,,14:4bad,the spirit hidesin many places.
+24,1,gylmyne,15,19,1f,,14:4c27,"when you find thetreasure box,"
+27,0,marion,15,14,1d,,14:5763,it's rare to see atraveler.  it has
+28,0,curtis,13,15,1c,,14:58f6,beyond this aredondoran  and
+29,0,rufus,45,8,18,,14:59a2,they say that thebandits of connor
+29,1,katherin,28,5,22,,14:5caf,do you knowprincess flora?
+29,2,elena,28,7,22,,14:5ecf,the king is alsotroubled by the
+30,0,annabell,20,16,22,,14:5d2f,dondoran is apottery town.
+31,0,claire,11,14,1b,,14:5fa3,papa and mama saywe cannot play
+34,0,walter,9,14,1c,,14:6042,have you heardabout the forest
+35,0,clay,12,14,18,,14:5ba1,i am a potterymaker. i can't get
+36,0,thom,15,12,21,,14:61b7,you must be aspirit monk from
+37,0,maggie,19,11,1d,,14:6469,this is a tavern.i won't be able to
+37,1,mable,15,15,24,,14:5e2d,"oh, how cute!would you like to"
+37,2,rocks,8,11,18,,14:5ade,we cannot go tothe forest to dig
+37,3,davy,8,15,18,,14:5a51,the bandits areoccupying the
+38,0,gilbert,17,12,25,,14:629c,welcome to ourtown of dondoran .
+39,0,steve,25,11,18,,14:637f,i've just arrivedin dondoran  after
+40,0,grant,28,49,1e,,14:65e7,it is said thatthere are rumors
+40,1,cristole,34,49,1e,,14:6570,please pray thatmiss flora's
+40,2,hew,28,11,1e,,14:6699,the husband ofprincess flora
+42,0,scottfort,10,7,08,,14:6815,please save flora.
+42,1,felzen,7,10,1e,,14:673b,getting rid ofbandits and
+43,0,scottfort,10,9,08,,14:6815,please save flora.
+43,1,felzen,7,10,1e,,14:673b,getting rid ofbandits and
+45,0,kate,14,9,22,,14:6c05,please saveprincess flora!
+48,0,pasart,8,13,1e,,14:66e2,is it the righttime to even have
+49,0,gibson,22,11,1e,,14:6632,that tomboyprincess is
+58,0,shannon,15,14,04,04,14:6c95,"good afternoon, myname is shannon."
+59,0,eret,31,182,2e,,14:7571,i want to sing atlimelin castle.
+60,0,teruma,17,12,22,,14:6de8,welcome to the innby the lake.  will
+60,1,morague,19,16,25,,15:7571,you are the firstguest we have had
+60,2,shannon,11,13,04,05,14:6eaf,we meet again.beyond this lake
+61,0,arkart,26,11,18,,14:6f63,i stayed here allthis time because
+62,0,morague,123,51,2e,,15:7684,that's too bad.the wind has
+63,0,morague,123,51,2e,,15:7684,that's too bad.the wind has
+64,0,efna,18,17,22,,14:79a0,it has been a longtime since someone
+64,1,morague,9,15,25,,15:767e,that's too bad.the wind has
+65,0,jeff,12,15,18,,15:416b,boy! you want togo beyond this
+65,1,lloyd,19,16,18,,15:4000,this place leadsto windward
+66,0,dorothy,15,15,19,,14:7ad9,"if you go pastcull hazard, there"
+67,0,kevin,52,16,18,,15:4916,a fellow spirittamer disappeared
+67,1,rick,13,10,18,,15:4881,hey! have you seena man with
+67,2,oscar,35,24,18,,15:49b7,"we travel here andthere, but we came"
+68,0,micah,18,16,1c,,15:42eb,windward forestwas a place where
+68,1,byson,12,16,1d,,15:4609,the wind doesn'tmerely blow. it
+69,0,hector,21,16,1d,,15:4756,we cannot makebread without
+69,1,gelus,9,14,1c,,15:449b,we only haveretired spirit
+70,0,tilly,19,16,19,,15:4ae1,"four travelerscame to this town,"
+76,0,leonardo,15,16,05,0b,15:4f82,you were too late.he feared me and
+77,0,rysha,17,12,1d,,15:4cd8,"with the windsubsiding,"
+77,1,shannon,11,13,04,0b,15:4e3d,you have finallymade it all the
+78,0,leonardo,14,10,05,0a,16:5f02,you are the spiritmonk from melrode?
+79,0,anette,15,12,1d,,15:4bfd,"oh, what a cutespirit monk! let"
+90,0,ellis,27,32,19,,14:745c,"limelin is a finetown, but it is"
+90,1,leonitis,25,32,18,,14:70c3,are you on the wayof a quest?  it is
+90,2,russel,53,39,25,,14:7384,my wife wants tomake our daughter
+90,3,leila,27,36,0e,,14:7c03,brian. i reallywant to thank you.
+91,0,margeret,10,14,1b,,14:753d,i am going to takemy singing lesson.
+91,1,camelia,12,16,22,,14:74a5,we are having ourmargaret take
+92,0,rosa,19,15,19,,14:73f4,there is a spirittamer here called
+92,1,olden,21,17,18,,14:6fd9,larapool isblessed with
+94,0,glion,10,13,1c,,14:759c,there is a cavecalled blue cave
+95,0,alexandir,20,11,18,,14:77e5,"hey, young boy!this is an inn."
+95,1,galita,13,14,24,,14:78b0,we cannot acceptunaccompanied
+95,2,shannon,25,15,04,09,14:72b4,we meet again. anevil stone is
+95,3,donovan,8,16,1e,,14:767f,i escaped fromgreenoch. i wonder
+96,0,naltese,25,13,18,,14:716a,i also traveledmany places.
+97,0,jiryo,15,12,18,,14:7758,"hi, young monk!you travel alone."
+101,0,jade,33,55,18,,15:54ae,in a mountainoutside of
+101,1,nick,33,58,18,,15:52a5,a spirit monk camethe other day. he
+101,2,sheldon,9,33,21,,15:55cf,have you heardabout fargo? he
+101,3,elgin,59,40,1a,,15:56f6,"hey, did you knowthat a killer was"
+101,4,roy,57,39,1a,,15:587d,they say fargo isa killer. it is
+102,0,talco,22,18,18,,15:5b35,i heard there is adreamlike town in
+105,0,elle,14,16,22,,15:5692,"we are a noblefamily, but our"
+106,0,tina,10,14,24,,15:5c0f,there are manyexpensive items in
+107,0,dolgo,13,14,21,,15:522a,limelin is a bigand stately town.
+109,0,opal,11,14,22,,15:53c4,prince williamseems to like my
+109,1,coral,21,18,1b,,15:5436,my mother wants tosee me marry the
+110,0,amber,16,11,19,,15:5538,there are only thenobility in this
+112,0,,15,12,02,,18:4004,there's no lotteryin this whole wideworld other than
+113,0,canny,17,12,18,,15:5a33,are you tired? iwill let you rest
+113,1,shannon,9,18,04,10,15:655f,this is a verybeautiful town.
+115,0,ring,15,12,18,,15:5b83,travel must betiring. i'll give
+116,0,roach,21,11,18,,15:58dc,hello! this is atavern.  i must
+116,1,cindy,18,15,24,,15:5924,you're still alittle child.
+116,2,dio,7,15,18,,15:57ef,carmagh is acountry founded by
+116,3,rhett,11,18,21,,15:5972,i am a travelingsalesman. sales
+132,0,kiliac,37,9,01,,15:4fd6,what do you want?
+133,0,borden,8,13,28,,15:4ff3,you can sleepanytime
+133,1,macren,20,10,28,,15:505c,"hey, little monk,welcome aboard!"
+137,0,colleen,14,16,09,,16:6cb5,"brian, pleasebring back the"
+137,1,kiliac,19,17,01,,16:6c2f,good boy! you area spirit tamer
+140,0,edgar,18,13,0d,,14:5102,i really missbart. he used
+140,1,edgar,21,15,2b,,14:5102,i really missbart. he used
+145,0,ian,11,22,1e,,15:64e0,welcome to limelincastle.  this is
+148,0,zafa,12,7,1e,,15:62ac,"you are a spiritmonk, i presume?"
+148,1,balu,18,7,1e,,15:631d,are you the spiritmonk?  it can't be
+149,0,damon,11,18,1e,,15:6444,what should we do?fargo has escaped.
+150,0,jared,20,12,1e,,15:636f,we had fargoimprisoned so
+154,0,zing,9,19,1e,,15:5ff0,this is thecapitol of
+156,0,deanna,15,8,0a,,15:5c72,welcome to thisplace.  i have
+156,1,lenbil,11,11,20,,15:6051,you know aboutfargo? we'd like
+156,2,linton,19,11,20,,15:616a,i've heard therumors.  its power
+157,0,william,14,12,0b,,15:5e6f,my mothersucceeded
+159,0,morague,13,8,2e,,15:772b,we were justplanning to set
+160,0,sabastian,14,15,1c,,15:50c4,"my little monk,do you know the"
+160,1,morague,20,17,25,,15:7822,this is theferryboat to
+163,0,gelson,15,15,18,,15:6657,"oh, you were lostin the desert. you"
+164,0,walt,13,15,1e,,15:6770,i ran away frombrannoch because i
+166,0,bation,17,12,1c,,15:684e,are you atraveler?  if you
+169,0,edward,17,12,18,,15:7457,are you the spiritmonk from melrode?
+169,1,shannon,14,18,04,11,15:7365,the king ofbrannoch has razed
+170,0,zonne,5,12,1d,,15:727d,king beigis razedthe town. i am
+174,0,ryure,12,14,18,,15:715b,i should haveescaped sooner.
+174,1,janat,19,15,19,,15:71d1,why is ryuresuch a pitiful
+175,0,stewart,17,12,18,,15:6aed,why do you comehere when a war is
+176,0,kolles,22,10,18,,15:6a30,monster.likesubjects are
+177,0,tom,15,12,1c,,15:69cd,i will give youblack wings.
+178,0,vilgue,9,9,1e,,15:6e21,its going to bedifficult to
+178,1,roddy,17,15,1e,,15:7009,come to think ofit' i also saw a
+178,2,morris,19,22,1e,,15:70ab,"hey, kid!  i'llgive you heroes"
+179,0,tinvel,15,15,1e,,15:6c10,"about a month ago,a fearsome spirit"
+179,1,hersh,19,22,1e,,15:6d17,are you going tobrannoch castle?
+179,2,andrew,9,9,1e,,15:6f73,"my whole life,alas, is coming to"
+179,3,valens,22,12,1e,,15:6ed5,"having beeninjured, i no"
+181,0,nepty,8,11,16,0d,16:6cf7,"who came throughthe fissure? what,"
+183,0,shannon,15,24,04,17,16:6cf7,(placeholder text)
+183,1,flora,11,30,00,17,16:6cf7,(placeholder text)
+183,2,kiliac,7,30,01,17,16:6cf7,(placeholder text)
+193,0,shannon,15,10,04,18,16:6cf7,(placeholder text)
+193,1,flora,17,24,00,18,16:6cf7,(placeholder text)
+193,2,kiliac,13,24,01,18,16:6cf7,(placeholder text)
+201,0,edgar,53,56,18,,14:46a9,are you going onpatrol today?
+201,1,amanda,43,28,22,,14:4788,some suspiciouscharacters are
+201,2,sandra,46,28,22,,14:470c,i saw a suspiciousman lurking about
+201,3,pete,40,8,1b,,14:4859,"water, fire, earthand wind. they are"
+201,4,billy,40,11,1a,,14:4804,"come on, show mesome magic."
+201,5,todd,36,8,1a,,14:4831,"i'm a spirittamer, too!"
+201,6,frank,36,10,1a,,14:47dc,can you see thespirit?
+201,7,kain,60,29,18,,14:46d8,"wow, this year wehad a bumper crop."
+201,8,sheep,51,37,29,,14:493f,baa-a-a.
+201,9,sheep,57,40,29,,14:4952,baa-a-a-a.
+202,0,kevin,52,16,18,,15:4916,a fellow spirittamer disappeared
+202,1,rick,13,10,18,,15:4881,hey! have you seena man with
+202,2,oscar,35,24,18,,15:49b7,"we travel here andthere, but we came"
+203,0,grant,28,49,1e,,14:65e7,it is said thatthere are rumors
+203,1,cristole,34,49,1e,,14:6570,please pray thatmiss flora's
+203,2,hew,31,10,1e,,14:6699,the husband ofprincess flora
+206,0,edgar,53,56,18,,14:46a9,are you going onpatrol today?
+206,1,amanda,43,28,22,,14:4788,some suspiciouscharacters are
+206,2,sandra,46,28,22,,14:470c,i saw a suspiciousman lurking about
+206,3,pete,40,8,1b,,14:4859,"water, fire, earthand wind. they are"
+206,4,billy,40,11,1a,,14:4804,"come on, show mesome magic."
+206,5,todd,36,8,1a,,14:4831,"i'm a spirittamer, too!"
+206,6,frank,36,10,1a,,14:47dc,can you see thespirit?
+206,7,kain,60,29,18,,14:46d8,"wow, this year wehad a bumper crop."
+206,8,sheep,51,37,29,,14:493f,baa-a-a.
+206,9,sheep,57,40,29,,14:4952,baa-a-a-a.

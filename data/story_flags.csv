@@ -1,0 +1,26 @@
+flag,set_by,map_swaps,people_gone,people_with_new_lines
+00,"event 00, event 1a, event 1b, event 1c, event 1e",,,
+01,event 01,map 10 becomes the normal version (was 200),edgar on map 7; bart on map 11; horse on map 11,
+02,event 02,map 206 (Melrode) becomes the normal version (was 201),,agnes on map 8 (Melrode); amanda on map 0 (Melrode); amanda on map 201 (Melrode); amanda on map 206 (Melrode); billy on map 0 (Melrode); billy on map 201 (Melrode); billy on map 206 (Melrode); edgar on map 0 (Melrode); edgar on map 201 (Melrode); edgar on map 206 (Melrode); edgar on map 7 (Melrode); elspet on map 2 (Melrode); frank on map 0 (Melrode); frank on map 201 (Melrode); frank on map 206 (Melrode); holly on map 5 (Melrode); ingram on map 1 (Melrode); kain on map 0 (Melrode); kain on map 201 (Melrode); kain on map 206 (Melrode); katie on map 4 (Melrode); pete on map 0 (Melrode); pete on map 201 (Melrode); pete on map 206 (Melrode); ralph on map 6 (Melrode); sandra on map 0 (Melrode); sandra on map 201 (Melrode); sandra on map 206 (Melrode); todd on map 0 (Melrode); todd on map 201 (Melrode); todd on map 206 (Melrode)
+03,event 03,map 40 (Dondoran) becomes the normal version (was 203),,cristole on map 203; cristole on map 40 (Dondoran); felzen on map 42; felzen on map 43 (Dondoran); gibson on map 49 (Dondoran); grant on map 203; grant on map 40 (Dondoran); hew on map 203; hew on map 40 (Dondoran); pasart on map 48 (Dondoran)
+04,event 04,map 55 becomes the normal version (was 56); map 43 (Dondoran) becomes the normal version (was 42),shannon on map 58,annabell on map 30 (Dondoran); claire on map 31 (Dondoran); clay on map 35 (Dondoran); cristole on map 203; cristole on map 40 (Dondoran); davy on map 37 (Dondoran); elena on map 29 (Dondoran); felzen on map 42; felzen on map 43 (Dondoran); gibson on map 49 (Dondoran); grant on map 203; grant on map 40 (Dondoran); hew on map 203; hew on map 40 (Dondoran); kate on map 45 (Dondoran); pasart on map 48 (Dondoran); rocks on map 37 (Dondoran); rufus on map 29 (Dondoran); scottfort on map 42; scottfort on map 43 (Dondoran); steve on map 39 (Dondoran); walter on map 34 (Dondoran)
+05,event 05,,shannon on map 60,morague on map 60
+06,"event 06, event 07",,,leila on map 90 (Larapool)
+07,event 07,map 100 becomes the normal version (was 99),,leila on map 90 (Larapool)
+08,event 08,map 120 becomes the normal version (was 204),,
+09,event 09,,shannon on map 95,
+0a,event 0a,map 67 (Normoon) becomes the normal version (was 202),leonardo on map 78,
+0b,event 0b,map 62 becomes the normal version (was 63),leonardo on map 76; shannon on map 77,byson on map 68 (Normoon); gelus on map 69 (Normoon); hector on map 69 (Normoon); jeff on map 65; kevin on map 202 (Normoon); kevin on map 67 (Normoon); lloyd on map 65; micah on map 68 (Normoon); oscar on map 202 (Normoon); oscar on map 67 (Normoon); rick on map 202 (Normoon); rick on map 67 (Normoon); rysha on map 77 (Normoon); tilly on map 70 (Normoon)
+0c,event 0c,,,
+0d,event 0d,,nepty on map 181,morague on map 64
+0e,event 0e,,,
+0f,event 0f,,,
+10,event 10,,shannon on map 113,damon on map 149 (Limelin); deanna on map 156 (Limelin); elgin on map 101 (Limelin); jade on map 101 (Limelin); jared on map 150 (Limelin); lenbil on map 156 (Limelin); linton on map 156 (Limelin); roy on map 101 (Limelin); sheldon on map 101 (Limelin); william on map 157 (Limelin)
+11,event 11,map 205 (Brannoch) becomes the normal version (was 172); map 206 (Melrode) becomes the normal version (was 0),shannon on map 169,zonne on map 170
+12,event 12,,,
+13,event 13,,,
+14,event 14,,,
+15,event 15,,,janat on map 174 (Brannoch); ryure on map 174 (Brannoch)
+16,event 16,,,
+17,event 17,,shannon on map 183; flora on map 183; kiliac on map 183,
+18,event 18,,shannon on map 193; flora on map 193; kiliac on map 193,

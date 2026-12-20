@@ -1,0 +1,32 @@
+event,address,starts,maps,battles,gets,sets_flags,first_words
+00,05:4e92,,24 18 14,,,00,"brian: it's here again. today, we will get you."
+01,05:5157,"step on a marker on map 7 (Melrode) at 15,20, once flag 00 is set",,tim,,01,"tim: the powers of the great spirit. on a dark night in the deep woods, there is an unfath"
+02,05:5184,"step on a marker on map 12 at 30,59, once flag 01 is set",22,,,02,pat: cerius is waiting.
+03,05:525d,"step on a marker on map 45 (Dondoran) at 18,26, once flag 02 is set",40,"kobold, goblin, kobold",,03 03,"kate: princess flora, itis not too early to go to a matchmaker at age 14."
+04,05:554a,"step on a marker on map 52 at 15,29, once flag 03 is set",43,solvaring,earth orb,04,solvaring: i was also once a spirit tamer...i was exiled when myplan to create a massive a
+05,05:55d8,talk to morague on map 60 when you say yes and flag 05 is clear,59 62 135 134,kiliac,,05,colleen: are you also a spirit tamer? my father is one of you.
+06,05:5872,talk to leila on map 90 (Larapool) when flag 06 is clear,,,,06,leila: aren't you a spirit tamer? would you please go to the crystal valley for a mermaid 
+07,05:5878,talk to leila on map 90 (Larapool) when flag 06 is set and flag 07 is clear; the conversation in event 06 when you say yes,98,,,06 07,leila: i will open the path to crystal valley. the cave is deep and full of monsters. but 
+08,05:58c0,"step on a marker on map 180 at 6,19, once flag 07 is set",139 90,,,08,brian: it's a dead end. what shall i do?
+09,05:5a70,"step on a marker on map 121 at 40,12, once flag 08 is set",,"dragon, dragon, dragon, dragon, dragon",,09,"dragon: so, you are the spirit tamer from melrode. you know the power of the eletale? but "
+0a,05:5ab4,talk to leonardo on map 78 (Normoon),,leonardo,,0a,"leonardo: you're very good. do you know about zelse, the spirit monk living in the north t"
+0b,05:5ad5,"step on a marker on map 84 at 34,51, once flag 0a is set",139 132,zelse,wind jade,0b,"zelse: don't stand in my way, little monk! i was the one chosen for the [wind jade]. iwill"
+0c,05:5c7d,"step on a marker on map 133 at 15,22, once flag 0b is set",62 136,winged sunfish,,0c,kiliac: i see something. be careful!
+0d,05:5dde,talk to nepty on map 181,,nepty,water jewel,0d,"brian: yes, this is the [water jewel]. i must hurry to where everyone is waiting."
+0e,05:5df4,"step on a marker on map 137 at 12,22, once flag 0d is set",141 90,,,0e,"kiliac: so, this is the [water jewel]. i would like to takeit with me, but i know colleen "
+0f,05:5f2f,"step on a marker on map 123 at 34,40, once flag 0e is set",,lavaar,,0f,"lavaar: it's been a long time, brian. i have been cursed, and cannot even die. this is bec"
+10,05:5fb7,"step on a marker on map 124 at 42,30, once flag 0f is set",,fargo,fire ruby,10,"fargo: welcome, little boy! all of the orbs will be in my hands if i kill you. i won't han"
+11,05:5ff2,"step on a marker on map 130 at 28,21, once flag 10 is set; step on a marker on map 165 at 9,18, once flag 10 is set",130 129 127 197 195 196 131 140 0,lavaar; lavaar,,11,"beigis: listen, warriors! following ancient customs, a devastation of molten steel and fir"
+12,05:6546,"step on a marker on map 144 at 15,25, once flag 11 is set",,shilf,,12,"shilf: i am shilf, the protector of the mirror. if you want this mirror, you will have to "
+13,05:6631,"step on a marker on map 35 (Dondoran) at 15,20, once flag 12 is set",,,,13,brian: i've heard that you might be able to repair this.
+14,05:66c9,"step on a marker on map 121 at 40,14, once flag 13 is set",,"dragon, dragon, dragon, dragon, dragon",,14,"dragon: we meet again, young spirit monk. what is your request?"
+15,05:6762,"step on a marker on map 35 (Dondoran) at 15,19, once flag 14 is set",29 62 132 136 127,guilty,,15,"clay: then, you got the dragon scale? okay, just wait a while."
+16,05:6b21,"step on a marker on map 126 at 9,15, once flag 15 is set",,beigis,,16,"beigis: so, guilty was useless in the face of a true spirit tamer. but i mastery over thep"
+17,05:6c6a,"step on a marker on map 183 at 7,29, once flag 16 is set",184,,eletale book,17,"shannon: do you think, you've found that beigis is not so powerful after all? mammon need "
+18,05:6cf1,"step on a marker on map 193 at 15,22, once flag 17 is set",,,dark gaol key,18,shannon: you will come to the ending if you move beyond this point. my role ends here also
+19,05:6d60,"step on a marker on map 194 at 12,18, once flag 18 is set",193 194 196 207 198 67 101 168 172 62 136 132 90 29 40 0 195,"mammon, mammon, mammon",,,"mammon: ha, ha, ha, ha, ha, ha,....brian! i've been waiting.it's been a thousand years sin"
+1a,05:76da,talk to morague on map 60 when you say yes and flag 05 is set,59 62,,,00,
+1b,05:7792,talk to morague on map 64 when flag 0d is set and you say yes; talk to morague on map 159 when you say yes,62 159,,,00,
+1c,05:7846,talk to morague on map 160 when you say yes,159 62 59,,,00,
+1d,05:6fa3,,67 101 168 172 62 136 132 90 29 40 0 198 195,,,,imagineer staff
+1e,05:4e87,,,,,00,

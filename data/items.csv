@@ -1,0 +1,32 @@
+number,name,kind,effect
+01,spirit light,item,restores all HP
+02,fresh bread,item,restores 50 HP
+03,honey bread,item,restores 100 HP
+04,healing potion,item,restores 300 HP
+05,dragon's potion,item,restores all MP
+06,dew drop,item,restores 50 MP
+07,mint leaves,item,restores 100 MP
+08,heroes drink,item,restores 300 MP
+09,secret potion,item,restores all HP and MP
+0a,silent flute,item,"in battle, works like the spell silence lv2 (no MP, no level needed): stops the target casting for 2-5 turns"
+0b,celine's bell,item,"in battle, works like the spell restriction lv2 (no MP, no level needed): stops the target moving or acting for 2-5 turns"
+0c,replica,item,"in battle, works like the spell escape (no MP, no level needed): ends the battle (not scripted ones)"
+0d,giant's shoes,item,"in battle, works like the spell wind walk (no MP, no level needed): lets you move as far as you like for 3-6 turns"
+0e,silver amulet,item,"in battle, works like the spell spirit armor lv1 (no MP, no level needed): raises your defence by 25% for 4-11 turns"
+0f,golden amulet,item,"in battle, works like the spell spirit armor lv2 (no MP, no level needed): raises your defence by 50% for 4-11 turns"
+10,white wings,key item,takes you to melrode (map 206); used up
+11,yellow wings,key item,takes you to dondoran (map 29); used up
+12,blue wings,key item,takes you to larapool (map 90); used up
+13,green wings,key item,takes you to normoon (map 67); used up
+14,red wings,key item,takes you to limelin (map 101); used up
+15,black wings,key item,takes you to brannoch (map 205); used up
+16,earth orb,key item,
+17,wind jade,key item,
+18,water jewel,key item,
+19,fire ruby,key item,
+1a,eletale book,key item,
+1b,dark gaol key,key item,
+1c,warrior's badge,key item,random battles come half as often
+1d,warrior's staff,key item,attack x 1.5
+1e,warrior's cape,key item,defence x 1.5
+1f,orchestra,key item,sound mode: play any tune

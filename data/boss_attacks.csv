@@ -1,0 +1,24 @@
+address,used_by,element,count,power,second_part,hits,routine
+10:752f,dragon,fire,3,20,,"on contact, 3 rounds",12:4ad4
+10:754e,dragon,water,1,30,6 x power 14,on contact; the second part only comes if it hits,12:4b68
+10:756d,dragon,water,1,29,,up to 6 times while you stand in the wave,12:4c90
+10:758c,dragon,fire,6,27,,"on contact, 3 rounds",12:4ad4
+10:75ab,leonardo,wind,6,28,,"on contact, 3 rounds, bounces off the edges",12:4ec0
+10:75ca,kiliac,wind,1,42,,on contact,12:4f86
+10:75e9,kiliac,wind,1,42,6 x power 14,on contact; breaks into the second part at the edge,12:501d
+10:7608,shilf (below 300 HP),earth,6,,8 x power 27,"on contact, 5 rounds",12:51ea
+10:7627,shilf,earth,3,30,,"on contact, 5 rounds",12:5361
+10:7646,shilf,fire,4,31,,on contact,10:5161
+10:7665,mammon (1 turn in 4),fire,1,24,,up to 8 times while you stand in the beam,12:5450
+10:7684,mammon (1 turn in 4),fire,1,,6 x power 24,on contact,12:574c
+10:76a3,mammon (2 turns in 4),water,1,,3 x power 22,up to 7 times while you stay,12:58de
+10:76c2,solvaring,earth,1,30,,"on contact, 3 strikes",11:4000
+10:76e1,nepty,earth,1,45,,"about once a second while it covers you, and always once at the end",11:4287
+10:7700,zelse,earth,1,23,,every 30 frames while it touches you,11:44f3
+10:771f,fargo,earth,1,30,,"on contact, 5-8 shots",11:45fa
+10:773e,beigis,wind,1,35,,"on contact, 5 shots",11:478a
+10:775d,beigis,wind,1,36,,"grabs you on contact, then 11 hits in all",11:4969
+10:777c,lavaar,fire,1,1,,every frame while it touches you,11:4eb2
+10:779b,lavaar,water,1,1,,every frame while it touches you,11:50b9
+10:77ba,guilty,fire,1,38,,always,10:53a7
+10:77d9,guilty,fire,1,41,,every 16 frames while it touches you,11:5254

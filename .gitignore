@@ -1,0 +1,23 @@
+# Nothing from the ROM goes into the repository. All of this is made from your own copy.
+/rom/*
+!/rom/README.md
+*.gb
+*.gbc
+*.sav
+*.state
+/disassembly*/
+/test_rom/
+/labels/quest.sym
+/labels/charmap.asm
+/data/dialogue.txt
+/data/events.txt
+/data/maps/
+/data/monsters/
+/data/music/
+/tests/work/
+/mgbdis-3.0/
+__pycache__/
+venv/
+.venv/
+/work/
+/data/graphics/

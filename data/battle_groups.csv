@@ -1,0 +1,140 @@
+kind,area,slot,background,can_run,monsters,ids,address
+random,00,0,2,yes,"hell hound, hell hound",2 2,08:4645
+random,00,1,2,yes,"man eater, big mouth",7 4,08:4651
+random,00,2,2,yes,"were hare, were hare",10 10,08:465d
+random,00,3,2,yes,"were hare, were hare, were hare",10 10 10,08:4669
+random,00,4,2,yes,"parassault, bumbershoot",5 1,08:4679
+random,00,5,2,yes,big mouth,4,08:4685
+random,00,6,2,yes,"man eater, were hare",7 10,08:468d
+random,00,7,2,yes,"man eater, man eater",7 7,08:4699
+random,01,0,4,yes,"frog knight, frog knight",21 21,08:46b5
+random,01,1,4,yes,"kobold, marionasty",13 24,08:46c1
+random,01,2,4,yes,"bat, bat, bat",17 17 17,08:46cd
+random,01,3,4,yes,"man trap, man trap",26 26,08:46dd
+random,01,4,4,yes,"kobold, kobold, kobold",13 13 13,08:46e9
+random,01,5,4,yes,marionasty,24,08:46f9
+random,01,6,4,yes,"kobold, bat, bat",13 17 17,08:4701
+random,01,7,4,yes,"kobold, frog knight",13 21,08:4711
+random,02,0,2,yes,"frog king, frog king",20 20,08:472d
+random,02,1,2,yes,"death hugger, death hugger, mad doll",18 18 23,08:4739
+random,02,2,2,yes,hot lips,19,08:4749
+random,02,3,2,yes,"apophis, apophis",12 12,08:4751
+random,02,4,2,yes,"goblin, goblin, goblin",16 16 16,08:475d
+random,02,5,2,yes,"mad doll, mad doll",23 23,08:476d
+random,02,6,2,yes,"goblin, death hugger, death hugger",16 18 18,08:4779
+random,02,7,2,yes,"frog knight, frog king, frog king",21 20 20,08:4789
+random,03,0,2,yes,"merrow, merrow, merrow",0 0 0,08:47a9
+random,03,1,2,yes,"ork jr., gremlin",8 6,08:47b9
+random,03,2,2,yes,"ghost hound, ghost hound, ghost hound",3 3 3,08:47c5
+random,03,3,2,yes,"skeleton, skeleton",9 9,08:47d5
+random,03,4,2,yes,"ork jr., ork jr., ork jr.",8 8 8,08:47e1
+random,03,5,2,yes,"wolf goat, wolf goat",11 11,08:47f1
+random,03,6,2,yes,"ork jr., were hare, were hare",8 10 10,08:47fd
+random,03,7,2,yes,"merrow, ork jr., gremlin",0 8 6,08:480d
+random,04,0,4,yes,"arachnoid, arachnoid, arachnoid",57 57 57,08:48ad
+random,04,1,4,yes,"giant ant, giant ant",49 49,08:48bd
+random,04,2,4,yes,"jack-o'-lantern, jack-o'-lantern, jack-o'-lantern",54 54 54,08:48cd
+random,04,3,4,yes,"sprite, jack-o'-lantern",59 54,08:48dd
+random,04,4,4,yes,"ork, ork, ork",55 55 55,08:48ed
+random,04,5,4,yes,"sprite, sprite, sprite",59 59 59,08:48fd
+random,04,6,4,yes,"giant ant, giant ant",49 49,08:48bd
+random,04,7,4,yes,treant,22,08:490d
+random,05,0,11,yes,"skele bat, skele bat",27 27,08:482d
+random,05,1,11,yes,"blood jell, blood jell, blood jell",29 29 29,08:4839
+random,05,2,11,yes,"scare crow, scare crow, scare crow",28 28 28,08:4849
+random,05,3,11,yes,"skele bat, wyvern",27 37,08:4859
+random,05,4,11,yes,"blood jell, scare crow, blood jell",29 28 29,08:4869
+random,05,5,11,yes,"wyvern, wyvern",37 37,08:4879
+random,05,6,11,yes,"skele bat, blood jell, skele bat",27 29 27,08:4885
+random,05,7,11,yes,lamia,50,08:4895
+random,06,0,12,yes,"multi optics, multi optics, multi optics",36 36 36,08:4925
+random,06,1,12,yes,"scorpion, crowler, scorpion",35 31 35,08:4935
+random,06,2,12,yes,"mimic, mimic",34 34,08:4945
+random,06,3,12,yes,"skele bat, skele bat",27 27,08:4951
+random,06,4,12,yes,"scorpion, scorpion, scorpion",35 35 35,08:4961
+random,06,5,12,yes,"crowler, crowler, crowler",31 31 31,08:4971
+random,06,6,12,yes,"scorpion, crowler, scorpion",35 31 35,08:4935
+random,06,7,12,yes,"mimic, mimic",34 34,08:4945
+random,07,0,2,yes,"pixie, giant ant",53 49,08:4991
+random,07,1,2,yes,"pixie, pixie, pixie",53 53 53,08:49a1
+random,07,2,2,yes,"grangach, grangach, grangach",51 51 51,08:49b1
+random,07,3,2,yes,"giant ant, giant ant",49 49,08:49c1
+random,07,4,2,yes,"thunder jell, thunder jell, thunder jell",56 56 56,08:49d1
+random,07,5,2,yes,"pixie, giant ant",53 49,08:4991
+random,07,6,2,yes,"pixie, pixie, pixie",53 53 53,08:49a1
+random,07,7,2,yes,"grangach, grangach, grangach",51 51 51,08:49b1
+random,08,0,2,yes,"fish man, fish man, cryshell",30 30 33,08:49f1
+random,08,1,2,yes,"blood jell, blood jell, blood jell",29 29 29,08:4a01
+random,08,2,2,yes,"scare crow, scare crow, scare crow",28 28 28,08:4a11
+random,08,3,2,yes,cockatrice,14,08:4a21
+random,08,4,2,yes,"caterpillar, caterpillar, caterpillar",32 32 32,08:4a29
+random,08,5,2,yes,"fish man, fish man, fish man",30 30 30,08:4a39
+random,08,6,2,yes,"cryshell, cryshell, cryshell",33 33 33,08:4a49
+random,08,7,2,yes,"wyvern, blood jell",37 29,08:4a59
+random,09,0,10,yes,"will-o'-wisp, will-o'-wisp, will-o'-wisp",61 61 61,08:4a79
+random,09,1,10,yes,"giant ant, ghost, giant ant",49 52 49,08:4a89
+random,09,2,10,yes,"sprite, sprite, sprite",58 58 58,08:4a99
+random,09,3,10,yes,"ghost, ghost, ghost",52 52 52,08:4aa9
+random,09,4,10,yes,"ghost, ghost, will-o'-wisp",52 52 61,08:4ab9
+random,09,5,10,yes,"sprite, sprite",58 58,08:4ac9
+random,09,6,10,yes,"giant ant, ghost, giant ant",49 52 49,08:4a89
+random,09,7,10,yes,"dark goblin, dark goblin, dark goblin",15 15 15,08:4ad5
+random,0a,0,7,yes,"blue man, blue man, blue man",39 39 39,08:4af5
+random,0a,1,7,yes,"blue man, sand man, blue man",39 48 39,08:4b05
+random,0a,2,7,yes,"nightmare, nightmare, nightmare",46 46 46,08:4b15
+random,0a,3,7,yes,"nightmare, blue man, nightmare",46 39 46,08:4b25
+random,0a,4,7,yes,"magma fish, magma fish, magma fish",41 41 41,08:4b35
+random,0a,5,7,yes,"were cat, were cat, were cat",40 40 40,08:4b45
+random,0a,6,7,yes,"magma fish, were cat, magma fish",41 40 41,08:4b55
+random,0a,7,7,yes,"sand man, nightmare, nightmare",48 46 46,08:4b65
+random,0b,0,13,yes,"flamed mane, flamed mane",44 44,08:4b85
+random,0b,1,13,yes,"magma fish, nightmare, magma fish",41 46 41,08:4b91
+random,0b,2,13,yes,"nightmare, nightmare, nightmare",46 46 46,08:4ba1
+random,0b,3,13,yes,"rocky, rocky",43 43,08:4bb1
+random,0b,4,13,yes,"magma fish, red wyvern, magma fish",41 38 41,08:4bbd
+random,0b,5,13,yes,ghost stalker,25,08:4bcd
+random,0b,6,13,yes,"rocky, rocky, rocky",43 43 43,08:4bd5
+random,0b,7,13,yes,"red wyvern, red wyvern",38 38,08:4be5
+random,0c,0,16,yes,"ogre, rocky",47 43,08:4c01
+random,0c,1,16,yes,white rose knight,66,08:4c0d
+random,0c,2,16,yes,"rocky, rocky, rocky",43 43 43,08:4c15
+random,0c,3,16,yes,"red rose knight, red rose knight, red rose knight",65 65 65,08:4c25
+random,0c,4,16,yes,"ogre, rocky",47 43,08:4c01
+random,0c,5,16,yes,white rose knight,66,08:4c0d
+random,0c,6,16,yes,"rocky, rocky, rocky",43 43 43,08:4c15
+random,0c,7,16,yes,"red rose knight, red rose knight, red rose knight",65 65 65,08:4c25
+random,0d,0,5,yes,"gloom wing, winged sunfish, winged sunfish",45 42 42,08:4c45
+random,0d,1,5,yes,"white rose knight, white rose knight, white rose knight",66 66 66,08:4c55
+random,0d,2,5,yes,"red rose knight, red rose knight, red rose knight",65 65 65,08:4c65
+random,0d,3,5,yes,"rocky, rocky",43 43,08:4c75
+random,0d,4,5,yes,"winged sunfish, ogre, winged sunfish",42 47 42,08:4c81
+random,0d,5,5,yes,"gloom wing, winged sunfish, winged sunfish",45 42 42,08:4c45
+random,0d,6,5,yes,"white rose knight, white rose knight, white rose knight",66 66 66,08:4c55
+random,0d,7,5,yes,"red rose knight, red rose knight, red rose knight",65 65 65,08:4c65
+random,0e,0,14,yes,"pin head, pin head, pin head",62 62 62,08:4ca1
+random,0e,1,14,yes,"spriggan, spriggan",64 64,08:4cb1
+random,0e,2,14,yes,"pin head, pin head",62 62,08:4cbd
+random,0e,3,14,yes,"pale rider, pale rider, pale rider",63 63 63,08:4cc9
+random,0e,4,14,yes,"judgment, judgment, judgment",60 60 60,08:4cd9
+random,0e,5,14,yes,"judgment, judgment",60 60,08:4ce9
+random,0e,6,14,yes,"pin head, pin head, judgment",62 62 60,08:4cf5
+random,0e,7,14,yes,"pale rider, judgment, pale rider",63 60 63,08:4d05
+scripted,,1,3,no,were hare,10,08:454d
+scripted,,2,3,no,tim,67,08:4555
+scripted,,3,5,no,"kobold, goblin, kobold",13 16 13,08:455d
+scripted,,4,10,no,solvaring,78,08:456d
+scripted,,5,6,no,kiliac,68,08:4575
+scripted,,6,0,no,"dragon, dragon, dragon, dragon, dragon",69 70 70 70 71,08:457d
+scripted,,7,15,no,leonardo,72,08:4595
+scripted,,8,4,no,zelse,79,08:459d
+scripted,,9,6,no,winged sunfish,42,08:45a5
+scripted,,10,17,no,nepty,80,08:45ad
+scripted,,11,10,no,lavaar,83,08:45b5
+scripted,,12,10,no,fargo,81,08:45bd
+scripted,,13,9,no,lavaar,84,08:45c5
+scripted,,14,8,no,shilf,73,08:45cd
+scripted,,15,0,no,"dragon, dragon, dragon, dragon, dragon",74 70 70 70 71,08:45d5
+scripted,,16,5,no,guilty,85,08:45ed
+scripted,,17,5,no,beigis,82,08:45f5
+scripted,,18,1,no,"mammon, mammon, mammon",75 76 77,08:45fd
+scripted,,19,9,no,lavaar,83,08:460d

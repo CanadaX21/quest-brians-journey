@@ -1,0 +1,24 @@
+number,plays,maps,battles,other,intro_seconds,loop_seconds,channels,silent_by_mistake,address
+81,,10 26 59 62 63 159 162 165 200,,event 05; event 1a; event 1b; event 1c,0.0,48.2,"square 1, square 2, wave, drums",,01:48e8
+82,,40 41 42 43 44 45 46 47 48 49 50 51 145 146 147 148 149 150 151 152 153 154 155 156 157 158 203,,,0.0,32.1,"square 1, square 2, wave",,01:4cdf
+83,normal battles,,random; 1 5 7 9,,0.0,47.1,"square 1, square 2, wave, drums",,01:4e58
+84,,11 27 28 60 61 64 65 66 160 161 163 164 166 167,,,0.0,65.5,"square 1, square 2, wave",,01:555c
+85,,136 137 138,,,0.0,67.5,"square 1, square 2, wave",,01:5841
+86,the title screen,,,code 06:58ba; code 07:420f,25.9,32.1,"square 1, square 2, wave, drums",,01:59f7
+87,the load-game screen,,,code 00:12f9,0.0,38.6,"square 1, square 2, wave, drums",,01:5ed5
+88,,,,event 11; event 19,0.0,55.7,"square 1, square 2, wave",,01:5ff2
+89,,127 128 130 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 207,,,0.5,30.0,"square 1, square 2, wave, drums",,01:6213
+8a,,180,,,0.0,36.6,"square 1, square 2, wave",,01:6498
+8b,the battle with Mammon,,18,,4.8,64.3,"square 1, square 2, wave, drums",,01:6756
+8c,the ending and credits,,,event 19; event 1d,0.0,101.8,"square 1, square 2, wave",,02:4000
+8d,boss battles,,2 3 4 6 8 10 11 12 13 14 15 16 17 19,,0.0,21.3,"square 1, square 2, wave, drums",,02:43f4
+8e,,12 13 14 15 16 17 18 19 20 21 22 23 24 25 199,,event 00,0.0,61.9,"square 1, square 2, wave",,02:471c
+8f,,29 30 31 32 33 34 35 36 37 38 39 67 68 69 70 71 72 73 77 78 79 168 169 170 171 202,,,0.0,119.3,"square 1, square 2, wave, drums",,02:48db
+90,,0 1 2 3 4 5 6 7 8 9 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 201 206,,,25.7,25.7,"square 1, square 2, wave, drums",,02:4ea9
+91,,54 55 56 57 58 80 81 82 83 84 85 86 87 88 89 172 173 174 175 176 177 178 179 205,,event 05,0.0,38.6,"square 1, square 2",wave,02:4fec
+92,,52 121 129 204,,event 03; event 0c; event 0f; event 15,0.0,15.0,"square 1, square 2, wave",,02:5331
+93,,74 75 76 117 118 119 125 126 131 181,,event 00; event 01,0.0,30.0,"square 1, square 2, wave",,02:5392
+94,,53 120 122 123 124,,event 0f,0.0,38.6,"square 1, square 2, wave",,02:5447
+95,,139 140 141,,event 19,0.0,36.4,"square 1, square 2",,02:56ed
+96,,142 143 144,,,0.9,30.0,"square 1, square 2",,02:5976
+97,,132 133 134 135,,event 05; event 0c; event 15; event 1a; event 1b; event 1c,0.0,36.2,"square 1, square 2, wave, drums",,02:5ad9

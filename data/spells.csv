@@ -1,0 +1,61 @@
+id,name,presses,mp,fire_level,wind_level,water_level,earth_level,element,use,count,power,effect,works,routine,record,frames,wait,speed,interval,odds_mask,width,height,sound,tiles,sprites
+0,fire ball lv1,fire,1,1,,,,fire,battle,1,20,"damage, power 20",on contact,10:5161,10:6d75,32,4,5,16,64,16,16,0e,8,2
+1,fire ball lv2,fire + fire,2,4,,,,fire,battle,2,16,"damage, power 16",on contact,10:5161,10:6d94,32,4,5,16,64,16,16,0e,8,2
+2,fire ball lv3,fire + fire + fire,3,16,,,,fire,battle,3,14,"damage, power 14",on contact,10:5161,10:6db3,32,4,5,16,64,16,16,0e,8,2
+3,homing arrow lv1,fire + wind,2,5,5,,,fire,battle,3,14,"damage, power 14",on contact,10:5161,10:6dd2,120,2,6,8,64,16,16,0d,12,2
+4,homing arrow lv2,fire + wind + wind,3,14,14,,,fire,battle,6,12,"damage, power 12",on contact,10:5161,10:6df1,120,2,6,8,64,16,16,0d,12,2
+5,hot steam lv1,fire + water,2,7,,6,,fire,battle,5,32,"damage, power 32",whoever stands where it lands,10:5251,10:6e10,6,0,16,6,64,24,32,0d,12,4
+6,hot steam lv2,fire + water + water,3,22,,22,,fire,battle,8,35,"damage, power 35",whoever stands where it lands,10:5251,10:6e2f,6,0,16,6,64,24,32,0d,12,4
+7,power staff lv1,fire + earth,2,4,,,3,fire,battle,1,,raises your attack by 25% for 4-11 turns,always,10:6497,10:6e4e,90,0,0,0,64,32,32,0f,2,2
+8,power staff lv2,fire + earth + earth,3,11,,,11,fire,battle,1,,raises your attack by 50% for 4-11 turns,always,10:6497,10:6e6d,90,0,0,0,64,32,32,0f,2,2
+9,vanpire's touch,fire + water + earth or fire + earth + water,3,11,,10,11,fire,battle,1,,heals you by 1/8 of the damage of your staff hits for 8-15 turns,always,10:6af5,10:6e8c,90,0,0,0,00,32,32,0d,2,2
+10,fire bomb,fire + fire + earth or fire + earth + fire,3,15,,,15,fire,battle,1,35,"damage, power 35",whoever stands where it lands,10:5571,10:6eab,96,0,1,0,64,64,32,0e,16,8
+11,extinction,fire + wind + water or fire + water + wind,3,15,13,13,,fire,battle,1,,defeats the target at once,1 in 8,10:5ef9,10:6eca,40,0,0,0,07,32,48,0e,12,12
+12,magma ball,fire + wind + earth or fire + earth + wind,3,12,12,,12,fire,battle,1,28,"damage, power 28",hits every enemy,10:53a7,10:6ee9,201,0,1,0,64,16,16,0e,12,0
+13,compression,fire + fire + wind or fire + wind + fire,3,10,9,,,fire,battle,1,,shrinks the target and halves its attack for the rest of the battle,1 in 8,10:52b0,10:6f08,90,0,0,0,07,64,64,12,8,2
+14,fire pillar,fire + fire + water or fire + water + fire,3,12,,12,,fire,battle,1,42,"damage, power 42",whoever stands where it lands,10:54e3,10:6f27,50,0,0,0,64,24,64,0e,10,12
+15,wind cutter lv1,wind,1,,1,,,wind,battle,1,10,"damage, power 10",on contact,10:5161,10:6f46,120,2,8,4,64,8,16,0d,2,1
+16,wind cutter lv2,wind + wind,2,,4,,,wind,battle,4,8,"damage, power 8",on contact,10:5161,10:6f65,120,2,8,4,64,8,16,0d,2,1
+17,wind cutter lv3,wind + wind + wind,3,,12,,,wind,battle,8,5,"damage, power 5",on contact,10:5161,10:6f84,120,2,8,4,64,8,16,0d,2,1
+18,restriction lv1,wind + fire,2,3,3,,,wind,battle,1,,stops the target moving or acting for 2-5 turns,1 in 2,10:62d9,10:6fa3,163,0,0,0,04,24,8,0d,6,2
+19,restriction lv2,wind + fire + fire,3,8,8,,,wind,battle,all,,stops the target moving or acting for 2-5 turns,1 in 2,10:62d9,10:6fc2,163,0,0,0,04,24,8,0d,6,2
+20,evade lv1,wind + water,2,,4,4,,wind,battle,1,,raises your agility by 25% for 4-11 turns,7 in 8,10:64ee,10:6fe1,90,0,0,0,07,32,32,0d,2,2
+21,evade lv2,wind + water + water,3,,12,12,,wind,battle,1,,raises your agility by 50% for 4-11 turns,7 in 8,10:64ee,10:7000,90,0,0,0,07,32,32,0d,2,2
+22,silence lv1,wind + earth,2,,5,,5,wind,battle,1,,stops the target casting for 2-5 turns,3 in 4,10:620c,10:701f,1,0,2,0,03,32,32,22,8,2
+23,silence lv2,wind + earth + earth,3,,21,,21,wind,battle,all,,stops the target casting for 2-5 turns,3 in 4,10:620c,10:703e,1,0,2,0,03,32,32,22,8,2
+24,large cutter,wind + fire + wind or wind + wind + fire,3,6,7,,,wind,battle,1,42,"damage, power 42",on contact,10:59e6,10:705d,120,1,8,1,64,16,64,0d,8,8
+25,wind bomb,wind + wind + water or wind + water + wind,3,,10,10,,wind,battle,12,20,"damage, power 20",on contact,10:5f7b,10:707c,16,0,2,4,64,16,16,0d,8,1
+26,wind walk,wind + water + earth or wind + earth + water,3,,13,12,12,wind,battle,1,,lets you move as far as you like for 3-6 turns,3 in 4,10:6a99,10:709b,90,0,0,0,03,32,32,0d,2,2
+27,slow enemy,wind + fire + earth or wind + earth + fire,3,11,11,,10,wind,battle,1,,halves the target's agility for 4-11 turns,7 in 8,10:65b6,10:70ba,90,0,0,0,07,32,32,0d,2,2
+28,cyclone,wind + wind + earth or wind + earth + wind,3,,14,,14,wind,battle,1,35,"damage, power 35",on contact,10:5462,10:70d9,120,1,4,1,64,32,32,0d,16,8
+29,ultimate wind,wind + fire + water or wind + water + fire,3,16,16,16,,wind,battle,all,28,"damage, power 28",always hits its target,10:563c,10:70f8,78,0,0,0,64,16,32,0d,16,4
+30,water pillar lv1,water,1,,,1,,water,battle,1,33,"damage, power 33",whoever stands where it lands,10:54e3,10:7117,24,0,0,0,64,16,48,0b,4,6
+31,water pillar lv2,water + water,2,,,4,,water,battle,1,36,"damage, power 36",whoever stands where it lands,10:54e3,10:7136,50,0,0,0,64,16,64,0b,4,8
+32,water pillar lv3,water + water + water,3,,,13,,water,battle,1,39,"damage, power 39",whoever stands where it lands,10:54e3,10:7155,50,0,0,0,64,24,64,0b,8,12
+33,soul searcher lv1,water + fire,2,5,,5,,water,battle,1,,"shows the target's HP, attack, defence, agility and element for 8-15 turns",3 in 4,10:60e8,10:7174,52,0,0,0,03,16,16,0d,12,2
+34,soul searcher lv2,water + fire + fire,3,16,,17,,water,battle,all,,"shows the target's HP, attack, defence, agility and element for 8-15 turns",3 in 4,10:60e8,10:7193,52,0,0,0,03,16,16,0d,12,2
+35,healing lv1,water + earth,2,,,4,3,water,both,1,,"restores 1/4 of your maximum HP, plus 0-7",always,10:69bb,10:71b2,90,0,0,0,00,32,32,1a,2,3
+36,healing lv2,water + earth + earth,3,,,13,12,water,both,1,,"restores 1/2 of your maximum HP, plus 0-7",always,10:69bb,10:71d1,90,0,0,0,00,32,32,1a,2,3
+37,exit,water + wind,2,,9,10,,water,outside battle,1,,"in a dungeon, takes you back to where you came in",always,10:6a7e,10:71f0,90,0,0,0,00,32,32,0d,2,3
+38,return,water + wind + wind,3,,12,12,,water,outside battle,1,,"on the field, takes you back to where you last left a town",always,10:6a8c,10:720f,90,0,0,0,00,32,32,0d,2,3
+39,escape,water + wind + earth or water + earth + wind,3,,8,8,7,water,battle,1,,ends the battle (not scripted ones),1 in 2,10:6906,10:722e,90,0,0,0,01,32,32,0d,2,2
+40,ice knife,water + wind + water or water + water + wind,3,,8,9,,water,battle,1,55,"damage, power 55",always hits its target,10:563c,10:724d,42,0,0,0,64,16,32,0b,16,4
+41,ice wall,water + water + earth or water + earth + water,3,,,8,7,water,battle,1,28,"damage, power 28",hits every enemy,10:5ff3,10:726c,153,0,0,0,64,32,32,0b,2,0
+42,invalidity,water + fire + wind or water + wind + fire,3,15,15,16,,water,battle,1,,ends every timed effect on you,3 in 4,10:6967,10:728b,90,0,0,0,03,32,32,0d,2,2
+43,walking water,water + fire + water or water + water + fire,3,17,,18,,water,battle,1,25,"damage, power 25",whoever stands where it lands,10:5e3c,10:72aa,84,12,16,0,64,24,64,0b,8,12
+44,drain magic,water + fire + earth or water + earth + fire,3,13,,14,13,water,battle,1,,restores MP equal to 1/8 of the target's HP; the target is not hurt,7 in 8,10:615e,10:72c9,140,0,0,0,07,16,16,0d,12,2
+45,rock lv1,earth,1,,,,1,earth,battle,1,35,"damage, power 35",whoever stands where it lands,10:56b9,10:72e8,35,0,1,0,64,16,16,0c,6,2
+46,rock lv2,earth + earth,2,,,,4,earth,battle,1,40,"damage, power 40",whoever stands where it lands,10:56b9,10:7307,35,0,1,1,64,32,32,0c,10,8
+47,rock lv3,earth + earth + earth,3,,,,16,earth,battle,1,45,"damage, power 45",whoever stands where it lands,10:5a72,10:7326,35,0,1,2,64,48,64,0c,14,12
+48,rolling rock lv1,earth + fire,2,5,,,5,earth,battle,2,30,"damage, power 30",on contact,10:5d4e,10:7345,60,0,4,0,64,32,32,0c,8,8
+49,rolling rock lv2,earth + fire + fire,3,19,,,20,earth,battle,3,32,"damage, power 32",on contact,10:5d4e,10:7364,60,0,4,0,64,32,32,0c,8,4
+50,weakness lv1,earth + wind,2,,6,,7,earth,battle,1,,lowers the target's defence by 25% for 4-11 turns,3 in 4,10:663c,10:7383,90,0,0,0,03,32,32,0d,2,2
+51,weakness lv2,earth + wind + water or earth + water + wind,3,,10,10,11,earth,battle,1,,lowers the target's defence by 50% for 4-11 turns,3 in 4,10:663c,10:73a2,90,0,0,0,03,32,32,0d,2,2
+52,spirit armor lv1,earth + water,2,,,3,4,earth,battle,1,,raises your defence by 25% for 4-11 turns,7 in 8,10:6552,10:73c1,90,0,0,0,07,32,32,0d,2,2
+53,spirit armor lv2,earth + water + water,3,,,10,11,earth,battle,1,,raises your defence by 50% for 4-11 turns,7 in 8,10:6552,10:73e0,90,0,0,0,07,32,32,0d,2,2
+54,avalanche,earth + fire + earth or earth + earth + fire,3,12,,,12,earth,battle,6,25,"damage, power 25",whoever stands where it lands,10:5910,10:73ff,48,0,1,8,64,16,16,0c,6,2
+55,rock shower,earth + wind + earth or earth + earth + wind,3,,17,,17,earth,battle,12,28,"damage, power 28",hits every enemy,10:583c,10:741e,120,1,10,8,64,16,16,0d,6,1
+56,magnet rock,earth + water + earth or earth + earth + water,3,,,9,10,earth,battle,2,52,"damage, power 52",always hits its target,10:5c28,10:743d,40,0,1,0,64,32,32,0c,8,4
+57,confusion,earth + fire + water or earth + water + fire,3,9,,9,9,earth,battle,1,,damage you take is added to your MP for 5-12 turns,3 in 4,10:6b9a,10:745c,90,0,0,0,03,32,32,0d,2,2
+58,magic barrier,earth + fire + wind or earth + wind + fire,3,12,12,,12,earth,battle,1,,blocks enemy spells for 2-5 turns,1 in 4,10:6b40,10:747b,90,0,0,0,03,32,32,0d,2,2
+59,weaken all,earth + wind + wind,3,,21,,22,earth,battle,all,,lowers the defence of every target by 25% for 2-5 turns,3 in 4,10:66e7,10:749a,90,0,0,0,03,32,32,0d,2,2
