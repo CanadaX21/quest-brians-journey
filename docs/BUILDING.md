@@ -34,8 +34,11 @@ each subject, such as [MONSTERS.md](MONSTERS.md), [TEXT.md](TEXT.md) and [SAVE.m
 6. For the web page, in this order: `python tools/script_dump.py` (the dialogue), `python tests/make_state.py` and
    `python tests/photograph_monsters.py` (the enemy pictures, taken in an emulator), then `python tools/build_site.py`.
    Without the two scripts from `tests/`, the page is built without enemy pictures and says so.
+   `python tools/build_site.py --with-music` writes `index_with_music.html` instead, which has a player for every song.
+   It uses the recordings in `data/music/`, so it only works in this folder.
 
-`rom/`, `disassembly/`, `mgbdis-3.0/` and the extracted pictures, music and scripts are in `.gitignore`.
+`rom/`, `disassembly/`, `mgbdis-3.0/`, `index_with_music.html` and the extracted pictures, music and scripts are in
+`.gitignore`.
 
 ## Editing and rebuilding
 

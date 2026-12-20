@@ -3,6 +3,11 @@
 What changed in this repository, newest first. Every state listed rebuilds the byte-identical US ROM (SHA-1
 `deef2b6ba0c4e468b90e32ad28f62a32f56db413`).
 
+## Snapshot 8, 2026-12-20: A web page with music, for your own use
+
+- **`python tools/build_site.py --with-music`** writes a second page, `index_with_music.html`, with a player for every
+  song. It uses the recordings that `tools/extract_music.py` makes from your own ROM, and Git ignores it.
+
 ## Snapshot 7, 2026-12-20: The web page without music players
 
 - **The web page has no music players any more.** It still lists every song and where it plays. `tools/extract_music.py`

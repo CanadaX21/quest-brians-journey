@@ -1,9 +1,12 @@
 """Put everything into one web page: python tools/build_site.py   (writes index.html)
 
+    python tools/build_site.py --with-music      writes index_with_music.html instead, with a player for every song
+
 Reads docs/ and data/. It also needs what the other tools make from your ROM: data/dialogue.txt, data/maps/, data/monsters/ and data/graphics/.
 Pictures are inside the page. Enemies whose picture is not in data/monsters/ are shown without one.
+The players use the recordings in data/music/, which tools/extract_music.py makes, so that page only works next to them.
 """
-import base64, collections, csv, html, io, pathlib, re
+import base64, collections, csv, html, io, pathlib, re, sys
 from PIL import Image
 
 from places import MAPS, OLD, PLACES, label, place_of
@@ -12,6 +15,8 @@ from rom import ROOT
 A = DOCS = ROOT / 'docs'; N = DOCS / 'research'
 R = lambda n: list(csv.DictReader(open(ROOT / 'data' / (n + '.csv'), encoding='utf-8')))
 esc = html.escape
+MUSIC = '--with-music' in sys.argv
+if MUSIC and not (ROOT / 'data' / 'music' / 'song_81.wav').exists(): sys.exit('There are no recordings in data/music/. Make them with python tools/extract_music.py, which needs NumPy.')
 NAMES = 'brian bart shannon lavaar gabriel cerius abbott flora solvaring clay leila epona chappy colleen kiliac leonardo zelse nepty fargo deanna william beigis dinaldo guilty shilf mammon morague tim dorley scottfort melrode dondoran larapool normoon limelin brannoch greenoch carmagh baragoon celtland connor kilderey skye nord kennishire eletale zonne donovan elgin roy opal coral margaret margeret frank billy rocks edgar lenon crystal'.split()
 TITLE = lambda s: ' '.join(re.sub(r"(^|-)([a-z])", lambda m: m[1] + m[2].upper(), w) for w in s.split()).replace(" O' Lantern", " o' Lantern")
 
@@ -284,11 +289,15 @@ def item_html():
     return '\n'.join(o)
 
 
+player = lambda name: '<audio controls preload="none" src="data/music/%s.wav"></audio>' % name
+
+
 def music_html():
     t = (DOCS / 'AUDIO.md').read_text(encoding='utf-8'); rows = []
     for m in re.finditer(r'^\| ([0-9a-f]{2}) \| ([^|]+) \| ([^|]+) \| ([^|]+) \|$', t, re.M):
-        n = m.group(1); rows.append('<tr data-search="Song %s"><td><b>%s</b></td><td>%s</td><td>%s</td></tr>' % (n, n, inline(re.sub(r' ?\(maps? [^)]*\)| ?\(\d[^)]*\)', '', m.group(2))), esc(m.group(3))) if int(n, 16) > 0x40 else '')
-    return '<p>The game numbers its songs but gives them no titles. This page has no recordings. <code>tools/extract_music.py</code> makes them from your own ROM.</p><div class="scroll"><table><thead><tr><th>Song</th><th>Where you hear it</th><th>Loop</th></tr></thead><tbody>%s</tbody></table></div>' % ''.join(rows)
+        n = m.group(1); rows.append('<tr data-search="Song %s"><td><b>%s</b></td><td>%s</td><td>%s</td>%s</tr>' % (n, n, inline(re.sub(r' ?\(maps? [^)]*\)| ?\(\d[^)]*\)', '', m.group(2))), esc(m.group(3)), '<td>%s</td>' % (player('song_' + n) + ('<br><small>With the missing bass:</small><br>' + player('song_91_with_missing_bass') if n == '91' else '')) if MUSIC else '') if int(n, 16) > 0x40 else '')
+    return '<p>The game numbers its songs but gives them no titles. %s</p><div class="scroll"><table><thead><tr><th>Song</th><th>Where you hear it</th><th>Loop</th>%s</tr></thead><tbody>%s</tbody></table></div>' % (
+        'The players use the recordings in <code>data/music/</code>, next to this page.' if MUSIC else 'This page has no recordings. <code>tools/extract_music.py</code> makes them from your own ROM.', '<th>Listen</th>' if MUSIC else '', ''.join(rows))
 
 
 def rd(p):
@@ -324,10 +333,10 @@ SECTIONS = [
     ('claims', 'What players say, checked', markdown(rd(N / 'CLAIMS.md'), 'claims')), ('background', 'Background and reviews', markdown(rd(N / 'BACKGROUND.md'), 'background')),
     ('technical', 'Decomp notes', '<p>How the ROM works, one part at a time, with addresses. Click to open.</p>' + '\n'.join('<details class="doc" id="doc-%s"><summary>%s</summary>%s</details>' % (slug(f), esc(title(f)), markdown(rd(DOCS / (f + '.md')), 'doc-' + slug(f))) for f in TECHNICAL)),
     ('about', 'About this page', ABOUT)]
-CSS = rd(ROOT / 'tools' / 'site.css'); JS = rd(ROOT / 'tools' / 'site.js')
+CSS = rd(ROOT / 'tools' / 'site.css') + ('audio{height:34px;max-width:260px}\n' if MUSIC else ''); JS = rd(ROOT / 'tools' / 'site.js')
 page = '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quest: Brian\'s Journey - Complete Guide</title><style>%s</style></head><body><nav><a class="brand" href="#top">Quest: Brian\'s Journey</a><div class="find"><input id="q" type="search" placeholder="Find a place, enemy, spell..." aria-label="Search" autocomplete="off"><ul id="hits"></ul></div>%s</nav><main id="top"><header><h1>Quest: Brian\'s Journey</h1><p>Everything this project knows about the game in one place: the story, the route, the rules and the secrets. <strong>Full spoilers.</strong></p><p class="note">Unofficial and AI-assisted: <a href="#about">about this page</a>.</p></header>%s</main><script>%s</script></body></html>\n' % (
     CSS, ''.join('<a href="#%s">%s</a>' % (i, esc(t)) for i, t, _ in SECTIONS), '\n'.join('<section class="part" id="%s"><h2>%s</h2>%s</section>' % (i, esc(t), b) for i, t, b in SECTIONS), JS)
-out = ROOT / 'index.html'; out.write_text(page, encoding='utf-8', newline='\n')
+out = ROOT / ('index_with_music.html' if MUSIC else 'index.html'); out.write_text(page, encoding='utf-8', newline='\n')
 ids = re.findall(r' id="([^"]+)"', page); links = set(re.findall(r'href="#([^"]+)"', page))
 print('%.1f MB | links without a target: %s | ids used twice: %s' % (len(page) / 1e6, sorted(links - set(ids))[:20], [i for i, n in collections.Counter(ids).items() if n > 1][:10]))
 no_picture = [m['id'] for m in MON if m['id'] not in monster_picture and m['id'] not in ('70', '71', '76', '77')]      # those four are only body parts, and never have one

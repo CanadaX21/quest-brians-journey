@@ -69,4 +69,4 @@ and NumPy as well.
 |---|---|
 | `python tools/make_indexes.py` | writes [FUNCTIONS.md](FUNCTIONS.md) and the long tables in [MEMORY.md](MEMORY.md), [MONSTERS.md](MONSTERS.md) and [WORLD.md](WORLD.md) |
 | `python tools/docs_format.py` | gives every page the same layout; with `--check` it reports broken links, tables without a header row, and wording instead |
-| `python tools/build_site.py` | puts everything into `index.html` |
+| `python tools/build_site.py` | puts everything into `index.html`. With `--with-music` it writes `index_with_music.html`, which can also play the songs |
