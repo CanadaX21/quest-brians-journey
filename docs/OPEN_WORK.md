@@ -15,6 +15,8 @@ done](#not-done)
 - Whether bytes 3 and 32 of a map's header ever meant anything. No known code reads them.
 - What a new cartridge had in its save memory. If it was all zeros, the game would offer three empty saves ([bug
   20](BUGS.md)).
+- How the Japanese version differs. The Cutting Room Floor names a Super Game Boy border, a button to run and another
+  title screen. Only the North American ROM was read.
 - How the game looks and plays on an original Game Boy. The code for it is there.
 
 ## Read from the code, not tested
@@ -30,5 +32,5 @@ done](#not-done)
   and a description.
 - **Pointers are plain numbers,** so text and data can only be changed in place. Turning the pointer tables into symbols
   would be the next step for anyone who wants to change the game.
-- **Several online sources were not read,** because they block automated reading
+- **Several online sources were not read,** because they block automated reading and no archived copy was found
   ([CREDITS.md](../CREDITS.md#found-but-not-read)).

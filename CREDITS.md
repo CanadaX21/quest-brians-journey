@@ -23,6 +23,8 @@ without your own copy of the game.
 - **Matt Currie**: [mgbdis](https://github.com/mattcurrie/mgbdis), which makes the disassembly.
 - **The RGBDS project**: [RGBDS](https://rgbds.gbdev.io), which rebuilds the ROM.
 - **Mads Ynddal and the PyBoy contributors**: [PyBoy](https://github.com/Baekalfen/PyBoy), which runs the tests.
+- **The Internet Archive**: the [Wayback Machine](https://web.archive.org), whose copies were read where a site blocks
+  automated reading.
 - **Lior Halphon**: [SameBoy](https://sameboy.github.io), in which the repaired copy was played.
 
 ## The Nintendo 64 game
@@ -43,10 +45,15 @@ checked](docs/research/CLAIMS.md) says what each showed.
 | [Game Boy Roulette, episode 314](https://www.youtube.com/watch?v=ugXpke4WoRg) | a first-time player's view |
 | [HonestGamers review](https://www.honestgamers.com/1118/game-boy-color/quest-brian-s-journey/review.html) by ratking (2003) | opinion |
 | [sasquatchbill's blog](https://sasquatchbilly.wordpress.com/2020/08/20/quest-review-both-versions/) (2020) | comparison with *Quest 64* |
+| Joss Card's [leveling guide](https://gamefaqs.gamespot.com/gbc/575868-quest-brians-journey/faqs/73748) on GameFAQs (2016) | how each stat grows, measured in the game's memory |
+| [Review](https://gamefaqs.gamespot.com/gbc/575868-quest-brians-journey/reviews/95742) by Combat Crustacean on GameFAQs (2005) | opinion, healing and MP |
+| [IGN review](https://www.ign.com/articles/2000/02/16/quest-brians-journey) by Nix (2000) | opinion |
+| Threads in [r/Gameboy](https://www.reddit.com/r/Gameboy/comments/3c1hbx/) and [r/JRPG](https://www.reddit.com/r/JRPG/comments/14o8i7a/) | players' opinions |
+| [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/QuestBriansJourney) | changes from *Quest 64*, claims about growth |
+| [The Cutting Room Floor](https://tcrf.net/Quest_RPG:_Brian%27s_Journey) | differences of the Japanese version |
 | [Wikipedia](https://en.wikipedia.org/wiki/Quest:_Brian%27s_Journey) | release facts |
 
 ## Found but not read
 
-These sites block automated reading: the leveling guide, a review and a thread on GameFAQs, TV Tropes, two Reddit
-threads, IGN, Backloggd, HowLongToBeat, two YouTube playthroughs and [The Cutting Room
-Floor](https://tcrf.net/Quest_RPG:_Brian%27s_Journey).
+These block automated reading, and no archived copy was found: a thread on GameFAQs, a review on Backloggd, the reviews
+on HowLongToBeat and two YouTube playthroughs.

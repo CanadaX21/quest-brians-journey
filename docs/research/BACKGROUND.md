@@ -9,7 +9,8 @@ places.
 [CREDITS.md](../../CREDITS.md#players) lists the sources.
 
 **On this page:** [Release facts](#release-facts) · [Compared with Quest 64](#compared-with-quest-64) · [What people
-think of it](#what-people-think-of-it) · [Place names](#place-names)
+think of it](#what-people-think-of-it) · [Opinions and the numbers](#opinions-and-the-numbers) · [Place
+names](#place-names)
 
 ## Release facts
 
@@ -48,15 +49,36 @@ side.
 | Source | Verdict |
 |---|---|
 | HonestGamers (ratking, 2003) | 48 out of 100. Likes the magic, finds the rest repetitive and too close to *Quest 64* |
-| IGN (2000, as quoted by Wikipedia) | 4 out of 10. Likes the battle system, finds the story bland |
+| IGN (Nix, 2000) | 4 out of 10. Calls the battle system innovative, but finds the story and the characters as generic as can be, and the random battles too many |
+| GameFAQs (Combat Crustacean, 2005) | 2.5 out of 5. More fun to fight in than *Quest 64*, but easy, linear and hard on the ears |
+| r/Gameboy | Split. One long post praises the magic and finds the story, the pictures and the music bland. Replies call it a hidden gem, far better than *Quest 64* |
+| r/JRPG | Better than *Quest 64* for one, not for another, who misses the 3D world. Serviceable rather than good |
+| TV Tropes | Lists changes for the better: scenes, clearer menus, saving anywhere, a story that is easier to follow |
 | sasquatchbill (2020) | Better than *Quest 64*, and better balanced |
 | Game Boy Roulette | Just about recommended. Bored by the opening, won over by the combat |
 | Jedi276 (2000) | A fan who thinks it is well worth the price |
 
 The pattern: **the battles and magic are what people like; the slow start and simple story are what they do not like.**
-Opinions on the music differ. The blog calls it a faithful version, HonestGamers finds it repetitive, and one Reddit
-thread title calls it awful. One mistake in the game may be part of it: one song, number 91, is missing its bass line
-(see [Sound and music](../AUDIO.md#a-missing-bass-line)).
+Opinions on the music differ. The blog calls it a faithful version, HonestGamers finds it repetitive, one Reddit thread
+title calls it awful, and a reply there says that it grows on you.
+
+## Opinions and the numbers
+
+What the game's code and data say about the points that come up most. The link between an opinion and a number is an
+interpretation.
+
+| What people say | What the game has |
+|---|---|
+| The battles are the best part | No attack misses by chance: where you stand decides whether it hits ([Battles](../BATTLE.md#do-attacks-miss)). In *Quest 64* agility decides it |
+| The opening is slow | The opening story scrolls for 95 seconds and cannot be skipped. Holding A makes it 8 times as fast. A long scene without control follows |
+| The first hours are deadly, later it is too easy | The [script](../PLAYTHROUGH.md) that played the whole game lost 17 battles, none of them after Kiliac, about 3 hours in. A second run lost two after him |
+| There are too many random battles | One every 28 to 43 steps on the fields and in dungeons. The Warrior's Badge, a lottery prize, halves them |
+| It is too close to *Quest 64* | The same 60 spells and 66 of its 67 ordinary monsters ([Compared](QUEST64.md)) |
+| It is better balanced than *Quest 64* | Most strong spells need levels in two or three elements, so one element alone does not go far |
+| The music is grating or repetitive | Songs repeat after 15 to 119 seconds: the battle theme after 47, boss battles after 21 |
+
+The one mistake in the music, the [missing bass of song 91](../AUDIO.md#a-missing-bass-line), does not explain the
+complaints well. The only song that a review names is the battle theme, and that has all its parts.
 
 ## Place names
 

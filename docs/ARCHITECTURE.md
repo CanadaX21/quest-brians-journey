@@ -130,5 +130,5 @@ numbers in between.
 
 - **An original Game Boy** can run the game: the header allows it (00:0143 = `80`), the game checks which console it is
   on (fffe), and fades have grey versions. This has not been tried.
-- **The Super Game Boy** was planned too. Its code and border are still in the ROM, but unused
+- **The Super Game Boy** is not supported. Code and a border for it are in the ROM, but unused
   ([Leftovers](LEFTOVERS.md#super-game-boy-support)).

@@ -3,6 +3,20 @@
 What changed in this repository, newest first. Every state listed rebuilds the byte-identical US ROM (SHA-1
 `deef2b6ba0c4e468b90e32ad28f62a32f56db413`).
 
+## Snapshot 9, 2026-12-20: More of what players say, and a correction
+
+Seven more sources were read from archived copies: IGN, a review and the leveling guide on GameFAQs, two Reddit threads,
+TV Tropes and The Cutting Room Floor.
+
+- **[Opinions and the numbers](docs/research/BACKGROUND.md#opinions-and-the-numbers)** is new: what people like and
+  dislike, beside what the game's code and data say about it.
+- **[What players say, checked](docs/research/CLAIMS.md)** has their claims, right and wrong.
+- **A correction:** the notes called the unused Super Game Boy border a joke that nobody was meant to see. The Japanese
+  version is said to show a border, so it was probably a stand-in ([Unused
+  content](docs/LEFTOVERS.md#super-game-boy-support)).
+- **A correction:** the missing bass of song 91 was given as a possible reason why people dislike the music. The only
+  song that a review names is the battle theme, which is complete.
+
 ## Snapshot 8, 2026-12-20: A web page with music, for your own use
 
 - **`python tools/build_site.py --with-music`** writes a second page, `index_with_music.html`, with a player for every

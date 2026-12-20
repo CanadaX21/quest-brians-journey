@@ -60,8 +60,8 @@ works, and it is handy for exploring.
 
 ## Left over in the ROM
 
-- **Support for the Super Game Boy,** with a border that was clearly a joke: rows of crude heads that look like Brian
-  and Princess Flora.
+- **Support for the Super Game Boy,** with a border that this version never shows: rows of crude heads that look like
+  Brian and Princess Flora. The Japanese version is said to show a different one.
 - Japanese text at the end of the menus. It says the same as the English text that replaced it. The letters Ä, Ö, Ü and
   ß are there too, perhaps for a German version.
 - A routine that erases all three saves, and an older version of the valuables page.

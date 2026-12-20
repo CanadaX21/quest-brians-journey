@@ -34,9 +34,15 @@ Bank 24 begins with complete support for the Super Game Boy, the adapter that pl
 the code (24:4000), its commands (24:4233) and a border picture (24:43c0-6c1f). Nothing calls it, and the header says
 the game does not support it (00:0146 = 00).
 
-The border was clearly never meant to be seen. It shows rows of crude, flat-faced heads, with red balls above and below.
-The ones on the left look like Brian, the ones on the right like Princess Flora. `tools/extract_graphics.py` draws it as
+The border shows rows of crude, flat-faced heads, with red balls above and below. The ones on the left look like Brian,
+the ones on the right like Princess Flora. `tools/extract_graphics.py` draws it as
 `data/graphics/screens/super_game_boy_border.png`.
+
+**The Japanese version does show a border,** according to [The Cutting Room
+Floor](https://tcrf.net/Quest_RPG:_Brian%27s_Journey). [TV
+Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/QuestBriansJourney) describes one with copies of the game's
+logo and two pictures of Brian. That is not this picture, so this one was probably a stand-in from before the final
+border was drawn. The Japanese ROM was not looked at.
 
 ## Japanese text
 
